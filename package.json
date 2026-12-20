@@ -1,7 +1,7 @@
 {
 	"name": "@fractaldesign/fractalsvelte-ui",
-	"version": "2.0.0",
-	"description": "Accessible Svelte 5 UI component library built on bits-ui and styled exclusively with fractalstyler.",
+	"version": "3.0.0",
+	"description": "Zero-CSS accessible Svelte 5 compound component library built on Bits UI and styled strictly with Fractalstyler.",
 	"license": "MIT",
 	"author": "Fractalmandala",
 	"keywords": [
@@ -20,13 +20,7 @@
 		"!dist/**/*.spec.*"
 	],
 	"type": "module",
-	"imports": {
-		"#lib": "./src/lib/index.js",
-		"#lib/*": "./src/lib/*"
-	},
-	"sideEffects": [
-		"**/*.css"
-	],
+	"sideEffects": false,
 	"types": "./dist/index.d.ts",
 	"svelte": "./dist/index.js",
 	"exports": {
@@ -35,7 +29,260 @@
 			"svelte": "./dist/index.js",
 			"default": "./dist/index.js"
 		},
-		"./styles": "./dist/styles/component-props.css",
+		"./tokens": {
+			"types": "./dist/tokens.d.ts",
+			"default": "./dist/tokens.js"
+		},
+		"./accordion": {
+			"types": "./dist/components/accordion/index.d.ts",
+			"svelte": "./dist/components/accordion/index.js",
+			"default": "./dist/components/accordion/index.js"
+		},
+		"./alert": {
+			"types": "./dist/components/alert/index.d.ts",
+			"svelte": "./dist/components/alert/index.js",
+			"default": "./dist/components/alert/index.js"
+		},
+		"./alert-dialog": {
+			"types": "./dist/components/alert-dialog/index.d.ts",
+			"svelte": "./dist/components/alert-dialog/index.js",
+			"default": "./dist/components/alert-dialog/index.js"
+		},
+		"./aspect-ratio": {
+			"types": "./dist/components/aspect-ratio/index.d.ts",
+			"svelte": "./dist/components/aspect-ratio/index.js",
+			"default": "./dist/components/aspect-ratio/index.js"
+		},
+		"./avatar": {
+			"types": "./dist/components/avatar/index.d.ts",
+			"svelte": "./dist/components/avatar/index.js",
+			"default": "./dist/components/avatar/index.js"
+		},
+		"./badge": {
+			"types": "./dist/components/badge/index.d.ts",
+			"svelte": "./dist/components/badge/index.js",
+			"default": "./dist/components/badge/index.js"
+		},
+		"./button": {
+			"types": "./dist/components/button/index.d.ts",
+			"svelte": "./dist/components/button/index.js",
+			"default": "./dist/components/button/index.js"
+		},
+		"./calendar": {
+			"types": "./dist/components/calendar/index.d.ts",
+			"svelte": "./dist/components/calendar/index.js",
+			"default": "./dist/components/calendar/index.js"
+		},
+		"./card": {
+			"types": "./dist/components/card/index.d.ts",
+			"svelte": "./dist/components/card/index.js",
+			"default": "./dist/components/card/index.js"
+		},
+		"./checkbox": {
+			"types": "./dist/components/checkbox/index.d.ts",
+			"svelte": "./dist/components/checkbox/index.js",
+			"default": "./dist/components/checkbox/index.js"
+		},
+		"./collapsible": {
+			"types": "./dist/components/collapsible/index.d.ts",
+			"svelte": "./dist/components/collapsible/index.js",
+			"default": "./dist/components/collapsible/index.js"
+		},
+		"./combobox": {
+			"types": "./dist/components/combobox/index.d.ts",
+			"svelte": "./dist/components/combobox/index.js",
+			"default": "./dist/components/combobox/index.js"
+		},
+		"./command": {
+			"types": "./dist/components/command/index.d.ts",
+			"svelte": "./dist/components/command/index.js",
+			"default": "./dist/components/command/index.js"
+		},
+		"./context-menu": {
+			"types": "./dist/components/context-menu/index.d.ts",
+			"svelte": "./dist/components/context-menu/index.js",
+			"default": "./dist/components/context-menu/index.js"
+		},
+		"./date-field": {
+			"types": "./dist/components/date-field/index.d.ts",
+			"svelte": "./dist/components/date-field/index.js",
+			"default": "./dist/components/date-field/index.js"
+		},
+		"./date-picker": {
+			"types": "./dist/components/date-picker/index.d.ts",
+			"svelte": "./dist/components/date-picker/index.js",
+			"default": "./dist/components/date-picker/index.js"
+		},
+		"./date-range-field": {
+			"types": "./dist/components/date-range-field/index.d.ts",
+			"svelte": "./dist/components/date-range-field/index.js",
+			"default": "./dist/components/date-range-field/index.js"
+		},
+		"./date-range-picker": {
+			"types": "./dist/components/date-range-picker/index.d.ts",
+			"svelte": "./dist/components/date-range-picker/index.js",
+			"default": "./dist/components/date-range-picker/index.js"
+		},
+		"./dialog": {
+			"types": "./dist/components/dialog/index.d.ts",
+			"svelte": "./dist/components/dialog/index.js",
+			"default": "./dist/components/dialog/index.js"
+		},
+		"./dropdown-menu": {
+			"types": "./dist/components/dropdown-menu/index.d.ts",
+			"svelte": "./dist/components/dropdown-menu/index.js",
+			"default": "./dist/components/dropdown-menu/index.js"
+		},
+		"./field": {
+			"types": "./dist/components/field/index.d.ts",
+			"svelte": "./dist/components/field/index.js",
+			"default": "./dist/components/field/index.js"
+		},
+		"./input": {
+			"types": "./dist/components/input/index.d.ts",
+			"svelte": "./dist/components/input/index.js",
+			"default": "./dist/components/input/index.js"
+		},
+		"./kbd": {
+			"types": "./dist/components/kbd/index.d.ts",
+			"svelte": "./dist/components/kbd/index.js",
+			"default": "./dist/components/kbd/index.js"
+		},
+		"./label": {
+			"types": "./dist/components/label/index.d.ts",
+			"svelte": "./dist/components/label/index.js",
+			"default": "./dist/components/label/index.js"
+		},
+		"./link-preview": {
+			"types": "./dist/components/link-preview/index.d.ts",
+			"svelte": "./dist/components/link-preview/index.js",
+			"default": "./dist/components/link-preview/index.js"
+		},
+		"./menubar": {
+			"types": "./dist/components/menubar/index.d.ts",
+			"svelte": "./dist/components/menubar/index.js",
+			"default": "./dist/components/menubar/index.js"
+		},
+		"./meter": {
+			"types": "./dist/components/meter/index.d.ts",
+			"svelte": "./dist/components/meter/index.js",
+			"default": "./dist/components/meter/index.js"
+		},
+		"./navigation-menu": {
+			"types": "./dist/components/navigation-menu/index.d.ts",
+			"svelte": "./dist/components/navigation-menu/index.js",
+			"default": "./dist/components/navigation-menu/index.js"
+		},
+		"./pagination": {
+			"types": "./dist/components/pagination/index.d.ts",
+			"svelte": "./dist/components/pagination/index.js",
+			"default": "./dist/components/pagination/index.js"
+		},
+		"./pin-input": {
+			"types": "./dist/components/pin-input/index.d.ts",
+			"svelte": "./dist/components/pin-input/index.js",
+			"default": "./dist/components/pin-input/index.js"
+		},
+		"./popover": {
+			"types": "./dist/components/popover/index.d.ts",
+			"svelte": "./dist/components/popover/index.js",
+			"default": "./dist/components/popover/index.js"
+		},
+		"./progress": {
+			"types": "./dist/components/progress/index.d.ts",
+			"svelte": "./dist/components/progress/index.js",
+			"default": "./dist/components/progress/index.js"
+		},
+		"./provider": {
+			"types": "./dist/components/provider/index.d.ts",
+			"svelte": "./dist/components/provider/index.js",
+			"default": "./dist/components/provider/index.js"
+		},
+		"./radio-group": {
+			"types": "./dist/components/radio-group/index.d.ts",
+			"svelte": "./dist/components/radio-group/index.js",
+			"default": "./dist/components/radio-group/index.js"
+		},
+		"./range-calendar": {
+			"types": "./dist/components/range-calendar/index.d.ts",
+			"svelte": "./dist/components/range-calendar/index.js",
+			"default": "./dist/components/range-calendar/index.js"
+		},
+		"./rating-group": {
+			"types": "./dist/components/rating-group/index.d.ts",
+			"svelte": "./dist/components/rating-group/index.js",
+			"default": "./dist/components/rating-group/index.js"
+		},
+		"./scroll-area": {
+			"types": "./dist/components/scroll-area/index.d.ts",
+			"svelte": "./dist/components/scroll-area/index.js",
+			"default": "./dist/components/scroll-area/index.js"
+		},
+		"./select": {
+			"types": "./dist/components/select/index.d.ts",
+			"svelte": "./dist/components/select/index.js",
+			"default": "./dist/components/select/index.js"
+		},
+		"./separator": {
+			"types": "./dist/components/separator/index.d.ts",
+			"svelte": "./dist/components/separator/index.js",
+			"default": "./dist/components/separator/index.js"
+		},
+		"./slider": {
+			"types": "./dist/components/slider/index.d.ts",
+			"svelte": "./dist/components/slider/index.js",
+			"default": "./dist/components/slider/index.js"
+		},
+		"./spinner": {
+			"types": "./dist/components/spinner/index.d.ts",
+			"svelte": "./dist/components/spinner/index.js",
+			"default": "./dist/components/spinner/index.js"
+		},
+		"./switch": {
+			"types": "./dist/components/switch/index.d.ts",
+			"svelte": "./dist/components/switch/index.js",
+			"default": "./dist/components/switch/index.js"
+		},
+		"./tabs": {
+			"types": "./dist/components/tabs/index.d.ts",
+			"svelte": "./dist/components/tabs/index.js",
+			"default": "./dist/components/tabs/index.js"
+		},
+		"./textarea": {
+			"types": "./dist/components/textarea/index.d.ts",
+			"svelte": "./dist/components/textarea/index.js",
+			"default": "./dist/components/textarea/index.js"
+		},
+		"./time-field": {
+			"types": "./dist/components/time-field/index.d.ts",
+			"svelte": "./dist/components/time-field/index.js",
+			"default": "./dist/components/time-field/index.js"
+		},
+		"./time-range-field": {
+			"types": "./dist/components/time-range-field/index.d.ts",
+			"svelte": "./dist/components/time-range-field/index.js",
+			"default": "./dist/components/time-range-field/index.js"
+		},
+		"./toggle": {
+			"types": "./dist/components/toggle/index.d.ts",
+			"svelte": "./dist/components/toggle/index.js",
+			"default": "./dist/components/toggle/index.js"
+		},
+		"./toggle-group": {
+			"types": "./dist/components/toggle-group/index.d.ts",
+			"svelte": "./dist/components/toggle-group/index.js",
+			"default": "./dist/components/toggle-group/index.js"
+		},
+		"./toolbar": {
+			"types": "./dist/components/toolbar/index.d.ts",
+			"svelte": "./dist/components/toolbar/index.js",
+			"default": "./dist/components/toolbar/index.js"
+		},
+		"./tooltip": {
+			"types": "./dist/components/tooltip/index.d.ts",
+			"svelte": "./dist/components/tooltip/index.js",
+			"default": "./dist/components/tooltip/index.js"
+		},
 		"./package.json": "./package.json"
 	},
 	"scripts": {
@@ -44,26 +291,36 @@
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"prepack": "svelte-kit sync && svelte-package && publint",
-		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && pnpm lint",
+		"lint": "node node_modules/@fractaldesign/fractalstyler/lint/cli.ts .",
+		"gate": "node scripts/gate.ts",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && pnpm run lint && pnpm run gate",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
-		"lint": "fractalstyler-lint ./ --own src/lib/styles/component-props.css"
+		"verify": "pnpm run check && pnpm run prepack"
 	},
 	"peerDependencies": {
 		"@fractaldesign/fractalstyler": "^2.0.0",
+		"@internationalized/date": "^3.8.1",
 		"svelte": "^5.40.0"
+	},
+	"peerDependenciesMeta": {
+		"@internationalized/date": {
+			"optional": true
+		}
 	},
 	"dependencies": {
 		"@fractaldesign/icons": "^0.1.0",
-		"@internationalized/date": "^3.12.4",
 		"bits-ui": "^2.23.0"
 	},
 	"devDependencies": {
 		"@fractaldesign/fractalstyler": "link:../fractalstyler",
+		"@internationalized/date": "^3.12.4",
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/package": "^2.5.8",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
+		"@types/node": "^26.6.6",
 		"publint": "^0.3.21",
+		"sass": "^1.102.0",
 		"svelte": "^5.57.3",
 		"svelte-check": "^4.7.8",
 		"typescript": "^6.0.3",

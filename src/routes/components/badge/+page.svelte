@@ -1,46 +1,45 @@
 <script lang="ts">
-	import { axisProp, Badge, demoValues, hasDemo } from '#lib';
+	import { Badge } from '@fractaldesign/fractalsvelte-ui/badge';
+	import { CONTROL_SHAPES, TONES, type Variant } from '@fractaldesign/fractalsvelte-ui/tokens';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/badge/api.md?raw';
+	import comments from '../../../lib/components/badge/comments.md?raw';
 
+	const SAMPLE_VARIANTS: readonly Variant[] = ['primary', 'secondary', 'themed', 'outline', 'neutral'];
 </script>
 
-<h2 class="page-title text-xl">Badge</h2>
-<div class="box gap-md">
-	{#if hasDemo('badge', 'variant')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">variants</span>
-			<div class="row wrap gap-sm ycenter">
-				{#each demoValues('badge', 'variant') as variant (variant)}
-					<Badge {...axisProp('badge', 'variant', variant)}>{variant}</Badge>
-				{/each}
-			</div>
+<header class="page-header">
+	<h1 class="page-title">Badge</h1>
+	<p class="page-desc text-secondary">Compact pill for tags, counts, and status labels.</p>
+</header>
+
+<article class="page-content">
+	<PreviewStage demo="variants" title="Variants" description="Core badge variants." align="top">
+		<div class="row wrap xcenter ycenter gap-sm">
+			{#each SAMPLE_VARIANTS as variant (variant)}
+				<Badge.Root {variant}>{variant}</Badge.Root>
+			{/each}
 		</div>
-	{/if}
-	{#if hasDemo('badge', 'size')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">sizes</span>
-			<div class="row wrap gap-sm ycenter">
-				{#each demoValues('badge', 'size') as size (size)}
-					<Badge {...axisProp('badge', 'variant', 'primary')} {...axisProp('badge', 'size', size)}>
-						{size}
-					</Badge>
-				{/each}
-			</div>
+	</PreviewStage>
+
+	<PreviewStage demo="tones" title="Tones" description="Semantic status tones." align="top">
+		<div class="row wrap xcenter ycenter gap-sm">
+			{#each TONES as tone (tone)}
+				<Badge.Root {tone}>{tone}</Badge.Root>
+			{/each}
 		</div>
-	{/if}
-	{#if hasDemo('badge', 'shape')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">shapes</span>
-			<div class="row wrap gap-sm ycenter">
-				{#each demoValues('badge', 'shape') as shape (shape)}
-					<Badge
-						{...axisProp('badge', 'variant', 'outline')}
-						{...axisProp('badge', 'size', 'h-md')}
-						{...axisProp('badge', 'shape', shape)}
-					>
-						{shape}
-					</Badge>
-				{/each}
-			</div>
+	</PreviewStage>
+
+	<PreviewStage demo="shapes" title="Shapes" description="Control radius steps." align="top">
+		<div class="row wrap xcenter ycenter gap-sm">
+			{#each CONTROL_SHAPES as shape (shape)}
+				<Badge.Root variant="outline" {shape}>{shape}</Badge.Root>
+			{/each}
 		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+	<CommentsNotes source={comments} />
+</article>

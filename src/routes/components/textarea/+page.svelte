@@ -1,30 +1,26 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, Textarea } from '#lib';
+	import { Textarea } from '@fractaldesign/fractalsvelte-ui/textarea';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/textarea/api.md?raw';
+	import comments from '../../../lib/components/textarea/comments.md?raw';
 
-	let notes = $state('');
+	let bio = $state('');
 </script>
 
-<h2 class="page-title text-xl">Textarea</h2>
-<div class="box gap-md">
-	{#if hasDemo('textarea', 'states')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">states</span>
-			<div class="box gap-sm">
-				<Textarea bind:value={notes} placeholder="Type notes" aria-label="Bound" />
-				<Textarea placeholder="Disabled" disabled aria-label="Disabled" />
-				<Textarea value="Invalid content" invalid aria-label="Invalid" />
-				<p class="text-muted text-sm">Characters: {notes.length}</p>
-			</div>
+<header class="page-header">
+	<h1 class="page-title">Textarea</h1>
+	<p class="page-desc text-secondary">Multi-line text area styled with Fractalstyler field tokens.</p>
+</header>
+
+<article class="page-content">
+	<PreviewStage demo="basic" title="Basic" description="Bound textarea with rows and placeholder." align="top">
+		<div class="box gap-sm wfull measure-md">
+			<Textarea.Root bind:value={bio} rows={3} placeholder="Write a short bio..." />
 		</div>
-	{/if}
-	{#if hasDemo('textarea', 'shape')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">shapes</span>
-			<div class="box gap-sm">
-				{#each demoValues('textarea', 'shape') as shape (shape)}
-					<Textarea {...axisProp('textarea', 'shape', shape)} placeholder={shape} aria-label={shape} />
-				{/each}
-			</div>
-		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+	<CommentsNotes source={comments} />
+</article>

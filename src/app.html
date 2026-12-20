@@ -1,12 +1,20 @@
 <!doctype html>
-<html lang="en" data-mode="light" data-theme="fractalsvelte">
+<html lang="en" data-mode="light" data-theme="plain">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="text-scale" content="scale" />
+		<title>fractalsvelte-ui — Fractalstyler + Bits UI</title>
+		<script>
+			try {
+				const mode = localStorage.getItem('fractalsvelte-ui-mode');
+				if (mode === 'light' || mode === 'dark') document.documentElement.dataset.mode = mode;
+				const theme = localStorage.getItem('fractalsvelte-ui-theme');
+				if (theme) document.documentElement.dataset.theme = theme;
+			} catch {}
+		</script>
 		%sveltekit.head%
 	</head>
-	<body data-sveltekit-preload-data="hover">
-		<div style="display: contents">%sveltekit.body%</div>
+	<body>
+		<div class="contents">%sveltekit.body%</div>
 	</body>
 </html>

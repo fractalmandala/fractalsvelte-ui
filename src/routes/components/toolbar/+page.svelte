@@ -1,104 +1,174 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, toasts, Toolbar, ToolbarButton, ToolbarGroup } from '#lib';
+	import { Icon } from '@fractaldesign/icons';
+	import {
+		luAlignCenterVertical,
+		luAlignEndVertical,
+		luAlignStartVertical,
+		luBold,
+		luItalic,
+		luRedo2,
+		luUnderline,
+		luUndo2
+	} from '@fractaldesign/icons/lucide';
+	import { Separator } from '@fractaldesign/fractalsvelte-ui/separator';
+	import { Toolbar } from '@fractaldesign/fractalsvelte-ui/toolbar';
+	import { INLINE_SURFACES } from '@fractaldesign/fractalsvelte-ui/tokens';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/toolbar/api.md?raw';
+	import comments from '../../../lib/components/toolbar/comments.md?raw';
 
-	let align = $state('left');
-	const alignItems = [
-		{ value: 'left', label: 'Left' },
-		{ value: 'center', label: 'Center' },
-		{ value: 'right', label: 'Right' }
-	];
+	let textStyles = $state<string[]>(['bold']);
+	let alignment = $state('left');
+	let historyAction = $state('Ready');
 </script>
 
-<h2 class="page-title text-xl">Toolbar</h2>
-<div class="box gap-lg">
-	{#if hasDemo('toolbar', 'usage')}
-		<div class="box gap-xs">
-			<Toolbar label="Document tools">
-				<ToolbarButton onclick={() => toasts.show({ title: 'Saved', tone: 'success' })}>Save</ToolbarButton>
-				<ToolbarButton onclick={() => toasts.show({ title: 'Exported', tone: 'info' })}>Export</ToolbarButton>
-				<ToolbarGroup items={alignItems} bind:value={align} label="Alignment" />
-			</Toolbar>
-			<p class="text-muted text-sm">Alignment: {align}</p>
-		</div>
-	{/if}
+<header class="page-header">
+	<h1 class="page-title">Toolbar</h1>
+	<p class="page-desc text-secondary">
+		Roving-focus horizontal or vertical container grouping toggle items, buttons, and links.
+	</p>
+</header>
 
-	{#if hasDemo('toolbar', 'orientation')}
-		<div class="box gap-sm">
-			<span class="text-muted text-xs">orientations</span>
-			<div class="row wrap gap-md">
-				{#each demoValues('toolbar', 'orientation') as orientation (orientation)}
-					<div class="box gap-xs">
-						<span class="text-muted text-xs">{orientation}</span>
-						<Toolbar {...axisProp('toolbar', 'orientation', orientation)} label={orientation}>
-							<ToolbarButton>Cut</ToolbarButton>
-							<ToolbarButton>Copy</ToolbarButton>
-							<ToolbarButton>Paste</ToolbarButton>
-						</Toolbar>
-					</div>
-				{/each}
+<article class="page-content">
+	<PreviewStage
+		demo="editor-bar"
+		title="Editor Formatting Bar"
+		description="Combines a multiple-select style group, single-select alignment group, standalone buttons, and link."
+		align="top"
+	>
+		<div class="box gap-md xcenter">
+			<Toolbar.Root>
+				<Toolbar.Group type="multiple" bind:value={textStyles}>
+					<Toolbar.GroupItem value="bold" iconOnly aria-label="Toggle bold">
+						<Icon icon={luBold} size={15} />
+					</Toolbar.GroupItem>
+					<Toolbar.GroupItem value="italic" iconOnly aria-label="Toggle italic">
+						<Icon icon={luItalic} size={15} />
+					</Toolbar.GroupItem>
+					<Toolbar.GroupItem value="underline" iconOnly aria-label="Toggle underline">
+						<Icon icon={luUnderline} size={15} />
+					</Toolbar.GroupItem>
+				</Toolbar.Group>
+
+				<Separator.Root orientation="vertical" size="h-md" />
+
+				<Toolbar.Group type="single" bind:value={alignment}>
+					<Toolbar.GroupItem value="left" iconOnly aria-label="Align left">
+						<Icon icon={luAlignStartVertical} size={15} />
+					</Toolbar.GroupItem>
+					<Toolbar.GroupItem value="center" iconOnly aria-label="Align center">
+						<Icon icon={luAlignCenterVertical} size={15} />
+					</Toolbar.GroupItem>
+					<Toolbar.GroupItem value="right" iconOnly aria-label="Align right">
+						<Icon icon={luAlignEndVertical} size={15} />
+					</Toolbar.GroupItem>
+				</Toolbar.Group>
+
+				<Separator.Root orientation="vertical" size="h-md" />
+
+				<Toolbar.Button iconOnly aria-label="Undo" onclick={() => (historyAction = 'Undo step')}>
+					<Icon icon={luUndo2} size={15} />
+				</Toolbar.Button>
+				<Toolbar.Button iconOnly aria-label="Redo" onclick={() => (historyAction = 'Redo step')}>
+					<Icon icon={luRedo2} size={15} />
+				</Toolbar.Button>
+
+				<Separator.Root orientation="vertical" size="h-md" />
+
+				<Toolbar.Link href="#shortcuts" onclick={(e) => e.preventDefault()}>
+					Shortcuts
+				</Toolbar.Link>
+			</Toolbar.Root>
+
+			<div class="row wrap xcenter ycenter gap-sm text-xs font-mono text-secondary">
+				<span>formats: {textStyles.length ? textStyles.join(', ') : 'none'}</span>
+				<span>align: {alignment || 'none'}</span>
+				<span>action: {historyAction}</span>
 			</div>
 		</div>
-	{/if}
+	</PreviewStage>
 
-	{#if hasDemo('toolbar', 'surface')}
-		<div class="box gap-sm">
-			<span class="text-muted text-xs">surfaces</span>
-			{#each demoValues('toolbar', 'surface') as surface (surface)}
-				<div class="box gap-xs">
-					<span class="text-muted text-xs">{surface}</span>
-					<Toolbar {...axisProp('toolbar', 'surface', surface)} label={surface}>
-						<ToolbarButton>Cut</ToolbarButton>
-						<ToolbarButton>Copy</ToolbarButton>
-						<ToolbarButton>Paste</ToolbarButton>
-					</Toolbar>
+	<PreviewStage
+		demo="orientations"
+		title="Orientations"
+		description="Horizontal and vertical toolbars rendered together with axis-appropriate arrow navigation."
+		align="top"
+	>
+		<div class="row wrap xcenter ycenter gap-xl">
+			<div class="box gap-sm xcenter">
+				<span class="text-xs font-mono text-secondary">horizontal</span>
+				<Toolbar.Root orientation="horizontal">
+					<Toolbar.Button onclick={() => (historyAction = 'Bold')}>Bold</Toolbar.Button>
+					<Toolbar.Button onclick={() => (historyAction = 'Italic')}>Italic</Toolbar.Button>
+					<Toolbar.Button onclick={() => (historyAction = 'Code')}>Code</Toolbar.Button>
+				</Toolbar.Root>
+			</div>
+
+			<div class="box gap-sm xcenter">
+				<span class="text-xs font-mono text-secondary">vertical</span>
+				<Toolbar.Root orientation="vertical">
+					<Toolbar.Button iconOnly aria-label="Align start" onclick={() => (historyAction = 'Align Start')}>
+						<Icon icon={luAlignStartVertical} size={15} />
+					</Toolbar.Button>
+					<Toolbar.Button iconOnly aria-label="Align middle" onclick={() => (historyAction = 'Align Middle')}>
+						<Icon icon={luAlignCenterVertical} size={15} />
+					</Toolbar.Button>
+					<Toolbar.Button iconOnly aria-label="Align end" onclick={() => (historyAction = 'Align End')}>
+						<Icon icon={luAlignEndVertical} size={15} />
+					</Toolbar.Button>
+				</Toolbar.Root>
+			</div>
+		</div>
+	</PreviewStage>
+
+	<PreviewStage
+		demo="surfaces"
+		title="Surfaces"
+		description="All five inline Fractalstyler container surfaces applied to Toolbar.Root."
+		align="top"
+	>
+		<div class="row wrap xcenter ycenter gap-md">
+			{#each INLINE_SURFACES as surface (surface)}
+				<div class="box gap-sm xcenter">
+					<span class="text-xs font-mono text-secondary">{surface}</span>
+					<Toolbar.Root {surface}>
+						<Toolbar.Button>Cut</Toolbar.Button>
+						<Toolbar.Button>Copy</Toolbar.Button>
+						<Toolbar.Button>Paste</Toolbar.Button>
+					</Toolbar.Root>
 				</div>
 			{/each}
 		</div>
-	{/if}
+	</PreviewStage>
 
-	{#if hasDemo('toolbar', 'variant')}
-		<div class="box gap-sm">
-			<span class="text-muted text-xs">button variants</span>
-			{#each demoValues('toolbar', 'variant') as variant (variant)}
-				<div class="box gap-xs">
-					<span class="text-muted text-xs">{variant}</span>
-					<Toolbar label={variant}>
-						<ToolbarButton {...axisProp('toolbar-button', 'variant', variant)}>Cut</ToolbarButton>
-						<ToolbarButton {...axisProp('toolbar-button', 'variant', variant)}>Copy</ToolbarButton>
-					</Toolbar>
-				</div>
-			{/each}
-		</div>
-	{/if}
+	<PreviewStage
+		demo="disabled"
+		title="Disabled"
+		description="Enabled toolbar compared against disabled action controls and disabled group."
+		align="top"
+	>
+		<div class="row wrap xcenter ycenter gap-lg">
+			<div class="box gap-sm xcenter">
+				<span class="text-xs text-secondary">Enabled</span>
+				<Toolbar.Root>
+					<Toolbar.Button>Undo</Toolbar.Button>
+					<Toolbar.Button>Redo</Toolbar.Button>
+				</Toolbar.Root>
+			</div>
 
-	{#if hasDemo('toolbar', 'size')}
-		<div class="box gap-sm">
-			<span class="text-muted text-xs">sizes</span>
-			{#each demoValues('toolbar', 'size') as size (size)}
-				<div class="box gap-xs">
-					<span class="text-muted text-xs">{size}</span>
-					<Toolbar label={size}>
-						<ToolbarButton {...axisProp('toolbar-button', 'size', size)}>Cut</ToolbarButton>
-						<ToolbarButton {...axisProp('toolbar-button', 'size', size)}>Copy</ToolbarButton>
-						<ToolbarGroup items={alignItems} value="left" {...axisProp('toolbar-group', 'size', size)} label={size} />
-					</Toolbar>
-				</div>
-			{/each}
+			<div class="box gap-sm xcenter">
+				<span class="text-xs text-muted">Disabled Controls</span>
+				<Toolbar.Root>
+					<Toolbar.Button disabled>Undo</Toolbar.Button>
+					<Toolbar.Button disabled>Redo</Toolbar.Button>
+				</Toolbar.Root>
+			</div>
 		</div>
-	{/if}
+	</PreviewStage>
 
-	{#if hasDemo('toolbar', 'shape')}
-		<div class="box gap-sm">
-			<span class="text-muted text-xs">shapes</span>
-			{#each demoValues('toolbar', 'shape') as shape (shape)}
-				<div class="box gap-xs">
-					<span class="text-muted text-xs">{shape}</span>
-					<Toolbar {...axisProp('toolbar', 'shape', shape)} label={shape}>
-						<ToolbarButton {...axisProp('toolbar-button', 'shape', shape)}>Cut</ToolbarButton>
-						<ToolbarButton {...axisProp('toolbar-button', 'shape', shape)}>Copy</ToolbarButton>
-					</Toolbar>
-				</div>
-			{/each}
-		</div>
-	{/if}
-</div>
+	<ApiReference source={api} />
+
+	<CommentsNotes source={comments} />
+</article>

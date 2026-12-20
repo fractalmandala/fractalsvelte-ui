@@ -1,43 +1,33 @@
 <script lang="ts">
-	import { axisProp, Button, Card, demoValues, hasDemo } from '#lib';
+	import { Button } from '@fractaldesign/fractalsvelte-ui/button';
+	import { Card } from '@fractaldesign/fractalsvelte-ui/card';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/card/api.md?raw';
+	import comments from '../../../lib/components/card/comments.md?raw';
 </script>
 
-<h2 class="page-title text-xl">Card</h2>
-<div class="box gap-md">
-	{#if hasDemo('card', 'surface')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">surfaces</span>
-			<div class="row wrap gap-md">
-				{#each demoValues('card', 'surface') as surface (surface)}
-					<Card
-						{...axisProp('card', 'surface', surface)}
-						title={surface}
-						description={`Card using the ${surface} surface.`}
-					>
-						{#snippet footer()}
-							<Button {...axisProp('button', 'variant', 'outline')} {...axisProp('button', 'size', 'h-md')}>
-								Open
-							</Button>
-						{/snippet}
-					</Card>
-				{/each}
-			</div>
+<header class="page-header">
+	<h1 class="page-title">Card</h1>
+	<p class="page-desc text-secondary">Surface container for grouped content and actions.</p>
+</header>
+
+<article class="page-content">
+	<PreviewStage demo="surfaces" title="Surfaces" description="Elevated, outlined, and paneled card variants." align="top">
+		<div class="row wrap xcenter gap-md wfull">
+			{#each ['elevated', 'outlined', 'paneled'] as const as surface (surface)}
+				<Card.Root {surface} class="measure-md wfull">
+					<Card.Title>{surface}</Card.Title>
+					<Card.Description>Composable card built with Fractalstyler surface tokens.</Card.Description>
+					<Card.Footer class="xright">
+						<Button.Root variant="outline" size="h-md">Inspect</Button.Root>
+					</Card.Footer>
+				</Card.Root>
+			{/each}
 		</div>
-	{/if}
-	{#if hasDemo('card', 'shape')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">shapes</span>
-			<div class="row wrap gap-md">
-				{#each demoValues('card', 'shape') as shape (shape)}
-					<Card
-						{...axisProp('card', 'surface', 'outlined')}
-						{...axisProp('card', 'shape', shape)}
-						title={shape}
-					>
-						<p class="text-sm">Shape: {shape}</p>
-					</Card>
-				{/each}
-			</div>
-		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+	<CommentsNotes source={comments} />
+</article>

@@ -1,52 +1,77 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, RangeCalendar } from '#lib';
-	import { CalendarDate } from '@internationalized/date';
-	import type { DateRange } from 'bits-ui';
+	import { RangeCalendar } from '@fractaldesign/fractalsvelte-ui/range-calendar';
+	import { CalendarDate, isWeekend, type DateValue } from '@internationalized/date';
+	import CalendarView from '../../../workbench/CalendarView.svelte';
+	import Readout from '../../../workbench/Readout.svelte';
 
-	let range = $state<DateRange | undefined>({
-		start: new CalendarDate(2026, 12, 8),
-		end: new CalendarDate(2026, 12, 12)
-	});
-	const placeholder = new CalendarDate(2026, 12, 8);
-	const minValue = new CalendarDate(2026, 12, 1);
+	import type { DateRange } from '@fractaldesign/fractalsvelte-ui';
+
+	const format = (range: DateRange) => (range.start ? range.start.toString() + ' → ' + (range.end?.toString() ?? '…') : 'none');
+	const INLINE = ['elevated', 'outlined', 'paneled'] as const;
+
+	let basic = $state<DateRange>({ start: undefined, end: undefined });
+	let twoMonth = $state<DateRange>({ start: undefined, end: undefined });
+	let limited = $state<DateRange>({ start: undefined, end: undefined });
+	let surfaceValue = $state<DateRange>({ start: undefined, end: undefined });
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/range-calendar/api.md?raw';
+	import comments from '../../../lib/components/range-calendar/comments.md?raw';
 </script>
 
-<h2 class="page-title text-xl">RangeCalendar</h2>
-<div class="box gap-lg">
-	{#if hasDemo('range-calendar', 'usage')}
-		<div class="box gap-xs">
-			<RangeCalendar bind:value={range} {placeholder} {minValue} />
-			<p class="text-muted text-sm">
-				Range: {range?.start?.toString() ?? '—'} → {range?.end?.toString() ?? '—'}
-			</p>
-		</div>
-	{/if}
+<header class="page-header">
+	<h1 class="page-title">Range Calendar</h1>
+	<p class="page-desc text-secondary">Date grid for picking a start and end date with length limits.</p>
+</header>
 
-	{#if hasDemo('range-calendar', 'surface')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">surfaces</span>
-			<div class="row wrap gap-md">
-				{#each demoValues('range-calendar', 'surface') as surface (surface)}
-					<div class="box gap-xs">
-						<span class="text-muted text-xs">{surface}</span>
-						<RangeCalendar {...axisProp('range-calendar', 'surface', surface)} {placeholder} />
-					</div>
-				{/each}
-			</div>
+<article class="page-content">
+	<PreviewStage demo="basic-range" title="Basic Range" description="Click a start date then an end date." align="top">
+		<div class="box gap-md xcenter">
+			<RangeCalendar.Root bind:value={basic} placeholder={new CalendarDate(2026, 11, 1)} weekdayFormat="short" calendarLabel="Trip dates">
+				{#snippet children({ months, weekdays })}
+					<CalendarView ns={RangeCalendar} {months} {weekdays} />
+				{/snippet}
+			</RangeCalendar.Root>
+			<Readout label="Range:" value={format(basic)} />
 		</div>
-	{/if}
+	</PreviewStage>
 
-	{#if hasDemo('range-calendar', 'shape')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">shapes</span>
-			<div class="row wrap gap-md">
-				{#each demoValues('range-calendar', 'shape') as shape (shape)}
-					<div class="box gap-xs">
-						<span class="text-muted text-xs">{shape}</span>
-						<RangeCalendar {...axisProp('range-calendar', 'shape', shape)} {placeholder} />
-					</div>
-				{/each}
-			</div>
+	<PreviewStage demo="two-month-range" title="Two Month Range" description="Paged months let a range cross a month boundary." align="top">
+		<div class="box gap-md xcenter">
+			<RangeCalendar.Root bind:value={twoMonth} placeholder={new CalendarDate(2026, 11, 1)} numberOfMonths={2} pagedNavigation calendarLabel="Stay dates">
+				{#snippet children({ months, weekdays })}
+					<CalendarView ns={RangeCalendar} {months} {weekdays} />
+				{/snippet}
+			</RangeCalendar.Root>
+			<Readout label="Range:" value={format(twoMonth)} />
 		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<PreviewStage demo="min-max-days" title="Min And Max Days" description="Ranges must span between two and five days." align="top">
+		<div class="box gap-md xcenter">
+			<RangeCalendar.Root bind:value={limited} placeholder={new CalendarDate(2026, 11, 1)} minDays={2} maxDays={5} calendarLabel="Short stay">
+				{#snippet children({ months, weekdays })}
+					<CalendarView ns={RangeCalendar} {months} {weekdays} />
+				{/snippet}
+			</RangeCalendar.Root>
+			<Readout label="Range:" value={format(limited)} />
+		</div>
+	</PreviewStage>
+
+	<PreviewStage demo="surfaces" title="Surfaces" description="Elevated, outlined and paneled calendar surfaces." align="top">
+		<div class="row wrap gap-lg xcenter">
+			{#each INLINE as surface (surface)}
+				<RangeCalendar.Root bind:value={surfaceValue} placeholder={new CalendarDate(2026, 11, 1)} {surface} calendarLabel={surface}>
+					{#snippet children({ months, weekdays })}
+					<CalendarView ns={RangeCalendar} {months} {weekdays} />
+				{/snippet}
+				</RangeCalendar.Root>
+			{/each}
+		</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+
+	<CommentsNotes source={comments} />
+</article>

@@ -1,64 +1,130 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, RadioGroup } from '#lib';
+	import { Label } from '@fractaldesign/fractalsvelte-ui/label';
+	import { RadioGroup } from '@fractaldesign/fractalsvelte-ui/radio-group';
+	import type { Size } from '@fractaldesign/fractalsvelte-ui/tokens';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/radio-group/api.md?raw';
+	import comments from '../../../lib/components/radio-group/comments.md?raw';
 
-	let plan = $state('pro');
-	const items = [
-		{ value: 'free', label: 'Free' },
+	const DEMO_SIZES: readonly Size[] = ['h-sm', 'h-md', 'h-bs'];
+	const OPTIONS = [
+		{ value: 'starter', label: 'Starter' },
 		{ value: 'pro', label: 'Pro' },
-		{ value: 'team', label: 'Team', disabled: true }
-	];
-	const pair = [
-		{ value: 'a', label: 'Option A' },
-		{ value: 'b', label: 'Option B' }
-	];
+		{ value: 'team', label: 'Team' }
+	] as const;
+
+	const uid = $props.id();
+	let verticalPlan = $state('pro');
+	let horizontalPlan = $state('starter');
+	let sizedPlan = $state('pro');
 </script>
 
-<h2 class="page-title text-xl">RadioGroup</h2>
-<div class="box gap-lg">
-	{#if hasDemo('radio-group', 'usage')}
-		<div class="box gap-xs">
-			<RadioGroup {items} bind:value={plan} label="Plan" name="plan" />
-			<p class="text-muted text-sm">Selected: {plan}</p>
-		</div>
-	{/if}
+<header class="page-header">
+	<h1 class="page-title">Radio Group</h1>
+	<p class="page-desc text-secondary">
+		Single-choice option group with arrow-key navigation and vertical or horizontal layout.
+	</p>
+</header>
 
-	{#if hasDemo('radio-group', 'size')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">sizes</span>
-			<div class="row wrap gap-lg">
-				{#each demoValues('radio-group', 'size') as size (size)}
-					<div class="box gap-xs">
-						<span class="text-muted text-xs">{size}</span>
-						<RadioGroup
-							items={pair}
-							value="a"
-							{...axisProp('radio-group', 'size', size)}
-							label={size}
-							name={`size-${size}`}
-						/>
-					</div>
-				{/each}
+<article class="page-content">
+	<PreviewStage
+		demo="orientations"
+		title="Orientations"
+		description="Vertical and non-wrapping horizontal radio groups shown side by side."
+		align="top"
+	>
+		<div class="row wrap xcenter ytop gap-xl">
+			<div class="box gap-sm">
+				<div class="text-xs text-muted tt-u weight-600">Vertical ({verticalPlan})</div>
+				<RadioGroup.Root bind:value={verticalPlan} orientation="vertical" gap="gap-sm">
+					{#each OPTIONS as opt (opt.value)}
+						<div class="row ycenter gap-sm">
+							<RadioGroup.Item id={`${uid}-v-${opt.value}`} value={opt.value} />
+							<Label.Root for={`${uid}-v-${opt.value}`} textSize="text-md">{opt.label}</Label.Root>
+						</div>
+					{/each}
+				</RadioGroup.Root>
+			</div>
+
+			<div class="box gap-sm">
+				<div class="text-xs text-muted tt-u weight-600">Horizontal ({horizontalPlan})</div>
+				<RadioGroup.Root bind:value={horizontalPlan} orientation="horizontal" gap="gap-bs">
+					{#each OPTIONS as opt (opt.value)}
+						<div class="row ycenter gap-sm shrink-0">
+							<RadioGroup.Item id={`${uid}-h-${opt.value}`} value={opt.value} />
+							<Label.Root for={`${uid}-h-${opt.value}`} textSize="text-md">{opt.label}</Label.Root>
+						</div>
+					{/each}
+				</RadioGroup.Root>
 			</div>
 		</div>
-	{/if}
+	</PreviewStage>
 
-	{#if hasDemo('radio-group', 'shape')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">shapes</span>
-			<div class="row wrap gap-lg">
-				{#each demoValues('radio-group', 'shape') as shape (shape)}
-					<div class="box gap-xs">
-						<span class="text-muted text-xs">{shape}</span>
-						<RadioGroup
-							items={pair}
-							value="a"
-							{...axisProp('radio-group', 'shape', shape)}
-							label={shape}
-							name={`shape-${shape}`}
-						/>
-					</div>
-				{/each}
+	<PreviewStage
+		demo="sizes"
+		title="Sizes"
+		description="Supported radio indicator sizes from h-sm to h-bs."
+		align="top"
+	>
+		<RadioGroup.Root bind:value={sizedPlan} orientation="horizontal" gap="gap-xl">
+			{#each DEMO_SIZES as size (size)}
+				<div class="row ycenter gap-sm shrink-0">
+					<RadioGroup.Item id={`${uid}-sz-${size}`} value={size} {size} />
+					<Label.Root for={`${uid}-sz-${size}`} textSize="text-md">{size}</Label.Root>
+				</div>
+			{/each}
+		</RadioGroup.Root>
+	</PreviewStage>
+
+	<PreviewStage
+		demo="disabled"
+		title="Disabled"
+		description="Disabling the whole group compared with disabling a single option."
+		align="top"
+	>
+		<div class="row wrap xcenter ytop gap-xl">
+			<div class="box gap-sm">
+				<div class="text-xs text-muted tt-u weight-600">Whole Group Disabled</div>
+				<RadioGroup.Root value="pro" disabled gap="gap-sm">
+					{#each OPTIONS as opt (opt.value)}
+						<div class="row ycenter gap-sm">
+							<RadioGroup.Item id={`${uid}-dg-${opt.value}`} value={opt.value} />
+							<Label.Root for={`${uid}-dg-${opt.value}`} textSize="text-md" textColor="text-muted">
+								{opt.label}
+							</Label.Root>
+						</div>
+					{/each}
+				</RadioGroup.Root>
+			</div>
+
+			<div class="box gap-sm">
+				<div class="text-xs text-muted tt-u weight-600">Single Item Disabled</div>
+				<RadioGroup.Root value="starter" gap="gap-sm">
+					{#each OPTIONS as opt (opt.value)}
+						{@const isItemDisabled = opt.value === 'pro'}
+						<div class="row ycenter gap-sm">
+							<RadioGroup.Item
+								id={`${uid}-di-${opt.value}`}
+								value={opt.value}
+								disabled={isItemDisabled}
+							/>
+							<Label.Root
+								for={`${uid}-di-${opt.value}`}
+								textSize="text-md"
+								textColor={isItemDisabled ? 'text-muted' : 'text-primary'}
+							>
+								{opt.label}{isItemDisabled ? ' (disabled)' : ''}
+							</Label.Root>
+						</div>
+					{/each}
+				</RadioGroup.Root>
 			</div>
 		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+
+	<CommentsNotes source={comments} />
+</article>

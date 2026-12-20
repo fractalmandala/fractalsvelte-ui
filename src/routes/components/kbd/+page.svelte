@@ -1,45 +1,34 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, Kbd } from '#lib';
-
+	import { Kbd } from '@fractaldesign/fractalsvelte-ui/kbd';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/kbd/api.md?raw';
+	import comments from '../../../lib/components/kbd/comments.md?raw';
 </script>
 
-<h2 class="page-title text-xl">Kbd</h2>
-<div class="box gap-md">
-	{#if hasDemo('kbd', 'usage')}
-		<div class="row gap-sm ycenter">
-			<Kbd>⌘</Kbd>
-			<Kbd>K</Kbd>
-			<span class="text-sm">Open command palette</span>
+<header class="page-header">
+	<h1 class="page-title">Kbd</h1>
+	<p class="page-desc text-secondary">Keyboard shortcut keycap for menus, tooltips, and command bars.</p>
+</header>
+
+<article class="page-content">
+	<PreviewStage demo="shortcuts" title="Shortcuts" description="Modifier combinations and standalone keys." align="top">
+		<div class="row wrap xcenter ycenter gap-md">
+			<span class="row ycenter gap-xs"><Kbd.Root>⌘</Kbd.Root><Kbd.Root>K</Kbd.Root></span>
+			<span class="row ycenter gap-xs"><Kbd.Root>⇧</Kbd.Root><Kbd.Root>⌘</Kbd.Root><Kbd.Root>P</Kbd.Root></span>
+			<Kbd.Root>Esc</Kbd.Root>
 		</div>
-	{/if}
-	{#if hasDemo('kbd', 'surface')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">surfaces</span>
-			<div class="row wrap gap-sm ycenter">
-				{#each demoValues('kbd', 'surface') as surface (surface)}
-					<Kbd {...axisProp('kbd', 'surface', surface)}>{surface}</Kbd>
-				{/each}
-			</div>
+	</PreviewStage>
+
+	<PreviewStage demo="sizes" title="Sizes" description="Keycap height rungs." align="top">
+		<div class="row wrap xcenter ycenter gap-md">
+			<Kbd.Root size="h-xs">⌘1</Kbd.Root>
+			<Kbd.Root size="h-sm">⌘2</Kbd.Root>
+			<Kbd.Root size="h-md" textSize="text-sm">⌘3</Kbd.Root>
 		</div>
-	{/if}
-	{#if hasDemo('kbd', 'size')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">sizes</span>
-			<div class="row wrap gap-sm ycenter">
-				{#each demoValues('kbd', 'size') as size (size)}
-					<Kbd {...axisProp('kbd', 'size', size)}>{size}</Kbd>
-				{/each}
-			</div>
-		</div>
-	{/if}
-	{#if hasDemo('kbd', 'shape')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">shapes</span>
-			<div class="row wrap gap-sm ycenter">
-				{#each demoValues('kbd', 'shape') as shape (shape)}
-					<Kbd {...axisProp('kbd', 'size', 'h-md')} {...axisProp('kbd', 'shape', shape)}>{shape}</Kbd>
-				{/each}
-			</div>
-		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+	<CommentsNotes source={comments} />
+</article>

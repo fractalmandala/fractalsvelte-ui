@@ -1,19 +1,38 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, Spinner } from '#lib';
-
+	import { Spinner } from '@fractaldesign/fractalsvelte-ui/spinner';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/spinner/api.md?raw';
+	import comments from '../../../lib/components/spinner/comments.md?raw';
 </script>
 
-<h2 class="page-title text-xl">Spinner</h2>
-{#if hasDemo('spinner', 'size')}
-	<div class="box gap-xs">
-		<span class="text-muted text-xs">sizes</span>
-		<div class="row wrap gap-md ycenter">
-			{#each demoValues('spinner', 'size') as size (size)}
-				<div class="row ycenter gap-xs">
-					<Spinner {...axisProp('spinner', 'size', size)} />
-					<span class="text-muted text-xs">{size}</span>
-				</div>
-			{/each}
+<header class="page-header">
+	<h1 class="page-title">Spinner</h1>
+	<p class="page-desc text-secondary">Accessible indeterminate loading spinner.</p>
+</header>
+
+<article class="page-content">
+	<PreviewStage demo="sizes" title="Sizes" description="Spinner size steps." align="top">
+		<div class="row wrap xcenter ycenter gap-lg">
+			<Spinner.Root size="h-xs" />
+			<Spinner.Root size="h-sm" />
+			<Spinner.Root size="h-md" />
+			<Spinner.Root size="h-lg" />
+			<Spinner.Root size="h-xl" />
 		</div>
-	</div>
-{/if}
+	</PreviewStage>
+
+	<PreviewStage demo="tones" title="Tones" description="Status color tokens." align="top">
+		<div class="row wrap xcenter ycenter gap-lg">
+			<Spinner.Root textColor="text-primary" />
+			<Spinner.Root textColor="text-muted" />
+			<Spinner.Root textColor="text-info" />
+			<Spinner.Root textColor="text-success" />
+			<Spinner.Root textColor="text-danger" />
+		</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+	<CommentsNotes source={comments} />
+</article>

@@ -1,64 +1,151 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, ToggleGroup } from '#lib';
+	import { Icon } from '@fractaldesign/icons';
+	import { luBold, luItalic, luUnderline } from '@fractaldesign/icons/lucide';
+	import { Button } from '@fractaldesign/fractalsvelte-ui/button';
+	import { ToggleGroup } from '@fractaldesign/fractalsvelte-ui/toggle-group';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/toggle-group/api.md?raw';
+	import comments from '../../../lib/components/toggle-group/comments.md?raw';
 
-	let align = $state('left');
-	let marks = $state<string[]>(['bold']);
-	const alignItems = [
-		{ value: 'left', label: 'Left' },
-		{ value: 'center', label: 'Center' },
-		{ value: 'right', label: 'Right' }
-	];
-	const markItems = [
-		{ value: 'bold', label: 'Bold' },
-		{ value: 'italic', label: 'Italic' },
-		{ value: 'underline', label: 'Underline' }
-	];
+	const FORMAT_OPTIONS = ['bold', 'italic', 'underline'] as const;
+
+	let alignment = $state('left');
+	let formats = $state<string[]>(['bold']);
+	let horizontalAlign = $state('left');
+	let verticalAlign = $state('center');
 </script>
 
-<h2 class="page-title text-xl">ToggleGroup</h2>
-<div class="box gap-lg">
-	{#if hasDemo('toggle-group', 'usage')}
-		<div class="box gap-sm">
-			<ToggleGroup items={alignItems} bind:value={align} label="Alignment" />
-			<p class="text-muted text-sm">Single: {align}</p>
-			<ToggleGroup items={markItems} multiple bind:value={marks} label="Marks" />
-			<p class="text-muted text-sm">Multiple: {marks.join(', ') || 'none'}</p>
-		</div>
-	{/if}
+<header class="page-header">
+	<h1 class="page-title">Toggle Group</h1>
+	<p class="page-desc text-secondary">
+		Coordinated toggle buttons supporting single or multiple active choices.
+	</p>
+</header>
 
-	{#if hasDemo('toggle-group', 'variant')}
-		<div class="box gap-sm">
-			<span class="text-muted text-xs">variants</span>
-			{#each demoValues('toggle-group', 'variant') as variant (variant)}
-				<div class="box gap-xs">
-					<span class="text-muted text-xs">{variant}</span>
-					<ToggleGroup items={alignItems} value="left" {...axisProp('toggle-group', 'variant', variant)} label={variant} />
-				</div>
-			{/each}
-		</div>
-	{/if}
+<article class="page-content">
+	<PreviewStage
+		demo="single"
+		title="Single Selection"
+		description="Setting type='single' enforces at most one active button at a time."
+		align="top"
+	>
+		<div class="box gap-md xcenter">
+			<ToggleGroup.Root type="single" bind:value={alignment}>
+				<ToggleGroup.Item value="left" size="h-bs">Left</ToggleGroup.Item>
+				<ToggleGroup.Item value="center" size="h-bs">Center</ToggleGroup.Item>
+				<ToggleGroup.Item value="right" size="h-bs">Right</ToggleGroup.Item>
+			</ToggleGroup.Root>
 
-	{#if hasDemo('toggle-group', 'size')}
-		<div class="box gap-sm">
-			<span class="text-muted text-xs">sizes</span>
-			{#each demoValues('toggle-group', 'size') as size (size)}
-				<div class="box gap-xs">
-					<span class="text-muted text-xs">{size}</span>
-					<ToggleGroup items={alignItems} value="left" {...axisProp('toggle-group', 'size', size)} label={size} />
-				</div>
-			{/each}
+			<div class="row ycenter gap-sm text-sm text-secondary">
+				<span>Selected:</span>
+				<span class="px-sm py-xs round text-xs weight-500" data-tone="info">
+					{alignment || 'None'}
+				</span>
+			</div>
 		</div>
-	{/if}
+	</PreviewStage>
 
-	{#if hasDemo('toggle-group', 'shape')}
-		<div class="box gap-sm">
-			<span class="text-muted text-xs">shapes</span>
-			{#each demoValues('toggle-group', 'shape') as shape (shape)}
-				<div class="box gap-xs">
-					<span class="text-muted text-xs">{shape}</span>
-					<ToggleGroup items={alignItems} value="left" {...axisProp('toggle-group', 'shape', shape)} label={shape} />
-				</div>
-			{/each}
+	<PreviewStage
+		demo="multiple"
+		title="Multiple Selection"
+		description="Setting type='multiple' shares a string[] selection across buttons and actions."
+		align="top"
+	>
+		<div class="box gap-md xcenter">
+			<ToggleGroup.Root type="multiple" bind:value={formats}>
+				<ToggleGroup.Item value="bold" size="h-bs">
+					<Icon icon={luBold} size={14} />
+					<span>Bold</span>
+				</ToggleGroup.Item>
+				<ToggleGroup.Item value="italic" size="h-bs">
+					<Icon icon={luItalic} size={14} />
+					<span>Italic</span>
+				</ToggleGroup.Item>
+				<ToggleGroup.Item value="underline" size="h-bs">
+					<Icon icon={luUnderline} size={14} />
+					<span>Underline</span>
+				</ToggleGroup.Item>
+			</ToggleGroup.Root>
+
+			<div class="row wrap xcenter ycenter gap-sm">
+				<Button.Root
+					size="h-bs"
+					variant="outline"
+					onclick={() => (formats = [...FORMAT_OPTIONS])}
+				>
+					Select All
+				</Button.Root>
+				<Button.Root size="h-bs" variant="outline" onclick={() => (formats = [])}>
+					Clear
+				</Button.Root>
+			</div>
+
+			<div class="row wrap xcenter ycenter gap-sm text-sm text-secondary">
+				<span>Active:</span>
+				<span class="px-sm py-xs round text-xs weight-500" data-tone="neutral">
+					{formats.length > 0 ? formats.join(', ') : 'None'}
+				</span>
+			</div>
 		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<PreviewStage
+		demo="orientations"
+		title="Orientations"
+		description="Horizontal and vertical toggle groups shown side by side."
+		align="top"
+	>
+		<div class="row wrap xcenter ytop gap-xl">
+			<div class="box gap-sm xcenter">
+				<div class="text-xs text-muted tt-u weight-600">Horizontal ({horizontalAlign})</div>
+				<ToggleGroup.Root type="single" bind:value={horizontalAlign} orientation="horizontal">
+					<ToggleGroup.Item value="left" size="h-bs">Left</ToggleGroup.Item>
+					<ToggleGroup.Item value="center" size="h-bs">Center</ToggleGroup.Item>
+					<ToggleGroup.Item value="right" size="h-bs">Right</ToggleGroup.Item>
+				</ToggleGroup.Root>
+			</div>
+
+			<div class="box gap-sm xcenter">
+				<div class="text-xs text-muted tt-u weight-600">Vertical ({verticalAlign})</div>
+				<ToggleGroup.Root type="single" bind:value={verticalAlign} orientation="vertical">
+					<ToggleGroup.Item value="top" size="h-bs">Top</ToggleGroup.Item>
+					<ToggleGroup.Item value="center" size="h-bs">Center</ToggleGroup.Item>
+					<ToggleGroup.Item value="bottom" size="h-bs">Bottom</ToggleGroup.Item>
+				</ToggleGroup.Root>
+			</div>
+		</div>
+	</PreviewStage>
+
+	<PreviewStage
+		demo="disabled"
+		title="Disabled"
+		description="Disabling the whole toggle group compared with disabling a single item."
+		align="top"
+	>
+		<div class="row wrap xcenter ytop gap-xl">
+			<div class="box gap-sm xcenter">
+				<div class="text-xs text-muted tt-u weight-600">Whole Group Disabled</div>
+				<ToggleGroup.Root type="single" value="center" disabled>
+					<ToggleGroup.Item value="left" size="h-bs">Left</ToggleGroup.Item>
+					<ToggleGroup.Item value="center" size="h-bs">Center</ToggleGroup.Item>
+					<ToggleGroup.Item value="right" size="h-bs">Right</ToggleGroup.Item>
+				</ToggleGroup.Root>
+			</div>
+
+			<div class="box gap-sm xcenter">
+				<div class="text-xs text-muted tt-u weight-600">Single Item Disabled</div>
+				<ToggleGroup.Root type="single" value="left">
+					<ToggleGroup.Item value="left" size="h-bs">Left</ToggleGroup.Item>
+					<ToggleGroup.Item value="center" size="h-bs" disabled>Center</ToggleGroup.Item>
+					<ToggleGroup.Item value="right" size="h-bs">Right</ToggleGroup.Item>
+				</ToggleGroup.Root>
+			</div>
+		</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+
+	<CommentsNotes source={comments} />
+</article>

@@ -1,45 +1,35 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, Input } from '#lib';
+	import { Input } from '@fractaldesign/fractalsvelte-ui/input';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/input/api.md?raw';
+	import comments from '../../../lib/components/input/comments.md?raw';
 
-	let name = $state('');
+	let query = $state('');
 </script>
 
-<h2 class="page-title text-xl">Input</h2>
-<div class="box gap-md">
-	{#if hasDemo('input', 'states')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">states</span>
-			<div class="box gap-sm">
-				<Input bind:value={name} placeholder="Type here" aria-label="Bound" />
-				<Input placeholder="Disabled" disabled aria-label="Disabled" />
-				<Input value="Invalid value" invalid aria-label="Invalid" />
-				<p class="text-muted text-sm">Typed: {name || '—'}</p>
-			</div>
+<header class="page-header">
+	<h1 class="page-title">Input</h1>
+	<p class="page-desc text-secondary">Single-line text input using Fractalstyler field tokens.</p>
+</header>
+
+<article class="page-content">
+	<PreviewStage demo="basic" title="Basic & Invalid" description="Bound input and invalid state." align="top">
+		<div class="box gap-sm wfull measure-md">
+			<Input.Root bind:value={query} placeholder="Search library..." />
+			<Input.Root value="invalid-slug!" invalid />
 		</div>
-	{/if}
-	{#if hasDemo('input', 'size')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">sizes</span>
-			<div class="box gap-sm">
-				{#each demoValues('input', 'size') as size (size)}
-					<Input {...axisProp('input', 'size', size)} placeholder={size} aria-label={size} />
-				{/each}
-			</div>
+	</PreviewStage>
+
+	<PreviewStage demo="sizes" title="Sizes" description="Height steps from h-md to h-xl." align="top">
+		<div class="box gap-sm wfull measure-md">
+			<Input.Root size="h-md" placeholder="h-md" />
+			<Input.Root size="h-lg" placeholder="h-lg" />
+			<Input.Root size="h-xl" placeholder="h-xl" />
 		</div>
-	{/if}
-	{#if hasDemo('input', 'shape')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">shapes</span>
-			<div class="box gap-sm">
-				{#each demoValues('input', 'shape') as shape (shape)}
-					<Input
-						{...axisProp('input', 'size', 'h-lg')}
-						{...axisProp('input', 'shape', shape)}
-						placeholder={shape}
-						aria-label={shape}
-					/>
-				{/each}
-			</div>
-		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+	<CommentsNotes source={comments} />
+</article>

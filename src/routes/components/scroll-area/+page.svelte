@@ -1,48 +1,148 @@
 <script lang="ts">
-	import { axisProp, demoValues, hasDemo, ScrollArea } from '#lib';
+	import { ScrollArea, type ScrollAreaRootProps } from '@fractaldesign/fractalsvelte-ui/scroll-area';
+	import ApiReference from '../../../workbench/ApiReference.svelte';
+	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
+	import PreviewStage from '../../../workbench/PreviewStage.svelte';
+	import api from '../../../lib/components/scroll-area/api.md?raw';
+	import comments from '../../../lib/components/scroll-area/comments.md?raw';
 
-	const rows = Array.from({ length: 20 }, (_, i) => `Row ${i + 1}`);
+	const TAGS = Array.from({ length: 24 }, (_, idx) => `v0.1.${idx} — Release tag`);
+	const VISIBILITY_TYPES: readonly NonNullable<ScrollAreaRootProps['type']>[] = [
+		'hover',
+		'scroll',
+		'auto',
+		'always'
+	];
+	const HORIZONTAL_CARDS = Array.from({ length: 10 }, (_, idx) => `Module ${idx + 1}`);
 </script>
 
-<h2 class="page-title text-xl">ScrollArea</h2>
-<div class="box gap-lg">
-	{#if hasDemo('scroll-area', 'surface')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">surfaces</span>
-			<div class="row wrap gap-md">
-				{#each demoValues('scroll-area', 'surface') as surface (surface)}
-					<div class="box gap-xs measure-xs">
-						<span class="text-muted text-xs">{surface}</span>
-						<ScrollArea {...axisProp('scroll-area', 'surface', surface)} label={surface}>
-							<ul class="box gap-xs">
-								{#each rows as row (row)}
-									<li class="text-sm">{row}</li>
-								{/each}
-							</ul>
-						</ScrollArea>
-					</div>
-				{/each}
-			</div>
-		</div>
-	{/if}
+<header class="page-header">
+	<h1 class="page-title">Scroll Area</h1>
+	<p class="page-desc text-secondary">
+		Custom cross-browser scrollbar tracks and thumbs around native scrollable viewports.
+	</p>
+</header>
 
-	{#if hasDemo('scroll-area', 'shape')}
-		<div class="box gap-xs">
-			<span class="text-muted text-xs">shapes</span>
-			<div class="row wrap gap-md">
-				{#each demoValues('scroll-area', 'shape') as shape (shape)}
-					<div class="box gap-xs measure-xs">
-						<span class="text-muted text-xs">{shape}</span>
-						<ScrollArea {...axisProp('scroll-area', 'shape', shape)} label={shape}>
-							<ul class="box gap-xs">
-								{#each rows as row (row)}
-									<li class="text-sm">{row}</li>
-								{/each}
-							</ul>
-						</ScrollArea>
-					</div>
-				{/each}
+<article class="page-content">
+	<PreviewStage
+		demo="vertical"
+		title="Vertical"
+		description="Fixed-height scrollable list with a custom vertical track and thumb."
+		align="top"
+	>
+		<div class="relative wfull width-md border modern overflow-hidden bg-panel">
+			<div class="width-xs square pointer-none" aria-hidden="true"></div>
+			<div class="cover">
+				<ScrollArea.Root type="always" class="full">
+					<ScrollArea.Viewport>
+						<div class="box pad-md pr-lg">
+							{#each TAGS as tag, index (tag)}
+								<div
+									class={[
+										'py-sm text-sm text-primary',
+										index === TAGS.length - 1 ? '' : 'bb-sub'
+									]}
+								>
+									{tag}
+								</div>
+							{/each}
+						</div>
+					</ScrollArea.Viewport>
+					<ScrollArea.Scrollbar orientation="vertical" />
+				</ScrollArea.Root>
 			</div>
 		</div>
-	{/if}
-</div>
+	</PreviewStage>
+
+	<PreviewStage
+		demo="horizontal"
+		title="Horizontal"
+		description="Horizontally scrolling item strip with a custom bottom scrollbar."
+		align="top"
+	>
+		<div class="relative wfull width-md border modern overflow-hidden bg-panel">
+			<div class="box py-xl pointer-none" aria-hidden="true">
+				<div class="h-md"></div>
+			</div>
+			<div class="cover">
+				<ScrollArea.Root type="always" class="full">
+					<ScrollArea.Viewport>
+						<div class="row ycenter gap-sm pad-md pb-lg">
+							{#each HORIZONTAL_CARDS as card (card)}
+								<div class="pad-sm mincurved border bg-surface text-xs font-mono shrink-0">
+									{card}
+								</div>
+							{/each}
+						</div>
+					</ScrollArea.Viewport>
+					<ScrollArea.Scrollbar orientation="horizontal" />
+				</ScrollArea.Root>
+			</div>
+		</div>
+	</PreviewStage>
+
+	<PreviewStage
+		demo="both-axes"
+		title="Both Axes"
+		description="Two-dimensional scrolling matrix using vertical, horizontal, and corner tracks."
+		align="top"
+	>
+		<div class="relative wfull width-md border modern overflow-hidden bg-panel">
+			<div class="width-xs square pointer-none" aria-hidden="true"></div>
+			<div class="cover">
+				<ScrollArea.Root type="always" class="full">
+					<ScrollArea.Viewport>
+						<div class="box gap-sm pad-md pr-xl pb-xl wmax">
+							{#each Array.from({ length: 14 }, (_, rowIdx) => rowIdx) as rowIdx (rowIdx)}
+								<div class="row gap-sm">
+									{#each Array.from({ length: 10 }, (_, colIdx) => colIdx) as colIdx (colIdx)}
+										<div class="pad-sm mincurved border bg-surface text-xs font-mono shrink-0">
+											R{rowIdx + 1}:C{colIdx + 1}
+										</div>
+									{/each}
+								</div>
+							{/each}
+						</div>
+					</ScrollArea.Viewport>
+					<ScrollArea.Scrollbar orientation="vertical" />
+					<ScrollArea.Scrollbar orientation="horizontal" />
+					<ScrollArea.Corner />
+				</ScrollArea.Root>
+			</div>
+		</div>
+	</PreviewStage>
+
+	<PreviewStage
+		demo="visibility-types"
+		title="Scrollbar Visibility Modes"
+		description="Compare hover, scroll, auto, and always scrollbar visibility behaviors."
+		align="top"
+	>
+		<div class="row wrap xcenter ytop gap-lg wfull">
+			{#each VISIBILITY_TYPES as scrollType (scrollType)}
+				<div class="box gap-sm xcenter width-xs">
+					<span class="text-xs font-mono text-secondary">{scrollType}</span>
+					<div class="relative wfull border modern overflow-hidden bg-panel">
+						<div class="width-xs square pointer-none" aria-hidden="true"></div>
+						<div class="cover">
+							<ScrollArea.Root type={scrollType} class="full">
+								<ScrollArea.Viewport>
+									<div class="box pad-sm pr-lg gap-sm">
+										{#each TAGS.slice(0, 12) as item (item)}
+											<div class="text-xs text-primary">{item}</div>
+										{/each}
+									</div>
+								</ScrollArea.Viewport>
+								<ScrollArea.Scrollbar orientation="vertical" />
+							</ScrollArea.Root>
+						</div>
+					</div>
+				</div>
+			{/each}
+		</div>
+	</PreviewStage>
+
+	<ApiReference source={api} />
+
+	<CommentsNotes source={comments} />
+</article>
