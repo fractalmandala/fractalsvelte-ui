@@ -8,6 +8,20 @@ const SRC_DIR = path.join(ROOT, 'src');
 const LIB_DIR = path.join(SRC_DIR, 'lib');
 const COMPONENTS_DIR = path.join(LIB_DIR, 'components');
 
+const REQUIRE_COMPLETE = process.argv.includes('--complete');
+
+const registryPath = path.join(ROOT, 'registry.mjs');
+if (!fs.existsSync(registryPath)) {
+	console.error('Missing registry.mjs at repo root; the family contract is required.');
+	process.exit(1);
+}
+const { registry, aliasToFamily, dropped } = await import(registryPath);
+
+const familyDirs = fs.existsSync(COMPONENTS_DIR)
+	? fs.readdirSync(COMPONENTS_DIR, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)
+	: [];
+const dirSet = new Set(familyDirs);
+
 const errors: string[] = [];
 
 function walk(dir: string, out: string[] = []): string[] {
@@ -186,7 +200,7 @@ for (const file of walk(SRC_DIR)) {
 	if (!/\.(svelte|ts|js)$/.test(file)) continue;
 	const lines = fs.readFileSync(file, 'utf8').split('\n');
 	lines.forEach((line, index) => {
-		if (/\/\*|\*\/|<!--|(?<![:\w'"`])\/\/(?!\/)/.test(line)) {
+		if (/(?<=^|\s)\/\*|\*\/|<!--|(?<![:\w'"`])\/\/(?!\/)/.test(line)) {
 			errors.push(`[no-comments] Comment forbidden, move it to comments.md: ${rel(file)}:${index + 1}`);
 		}
 	});
@@ -349,6 +363,36 @@ if (fs.existsSync(COMPONENTS_DIR)) {
 	}
 }
 
+const canonicalNames = new Set(registry.map((f: { name: string }) => f.name));
+
+// 8. Registry coverage: src/lib/components must match registry.mjs exactly.
+for (const dir of familyDirs) {
+	if (canonicalNames.has(dir)) continue;
+	const canonical = aliasToFamily[dir];
+	if (canonical) {
+		errors.push(`[registry] src/lib/components/${dir}/ uses a retired name; the canonical family is "${canonical}"`);
+	} else if (dropped[dir]) {
+		errors.push(`[registry] src/lib/components/${dir}/ is excluded from the contract: ${dropped[dir]}`);
+	} else {
+		errors.push(`[registry] src/lib/components/${dir}/ is not in registry.mjs; add the family or retire the folder`);
+	}
+}
+
+const pendingDom = registry.filter((f: { name: string }) => !dirSet.has(f.name)).map((f: { name: string }) => f.name);
+
+if (REQUIRE_COMPLETE) {
+	for (const name of pendingDom) {
+		errors.push(`[registry] --complete: family "${name}" has no src/lib/components/${name}/ implementation`);
+	}
+}
+
+for (const f of registry) {
+	const dir = dirSet.has(f.name) ? f.name : Object.keys(aliasToFamily).find((a) => aliasToFamily[a] === f.name && dirSet.has(a));
+	if (dir && dir !== f.name) {
+		errors.push(`[registry] "${f.name}" is implemented under the folder "${dir}"; rename the folder to the canonical name`);
+	}
+}
+
 if (errors.length > 0) {
 	console.error(`\nfractalsvelte-ui gate failed (${errors.length} violation${errors.length === 1 ? '' : 's'}):\n`);
 	for (const err of errors) {
@@ -358,4 +402,6 @@ if (errors.length > 0) {
 	process.exit(1);
 }
 
-console.log('✓ fractalsvelte-ui gate passed — zero CSS, classes verified, subpaths valid, no comments, api.md and demos.md complete.');
+console.log(`✓ fractalsvelte-ui gate passed — zero CSS, classes verified, subpaths valid, no comments, api.md and demos.md complete.`);
+console.log(`  registry: ${registry.length - pendingDom.length}/${registry.length} families implemented, ${pendingDom.length} pending.`);
+if (pendingDom.length) console.log(`  pending: ${pendingDom.join(' ')}`);

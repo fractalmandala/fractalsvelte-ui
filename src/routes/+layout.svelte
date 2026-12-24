@@ -45,7 +45,9 @@
 				{ label: 'Separator', href: '/components/separator' },
 				{ label: 'Checkbox', href: '/components/checkbox' },
 				{ label: 'Switch', href: '/components/switch' },
-				{ label: 'Radio Group', href: '/components/radio-group' }
+				{ label: 'Radio Group', href: '/components/radio-group' },
+				{ label: 'Inline Edit', href: '/components/inline-edit' },
+				{ label: 'Mention Input', href: '/components/mention-input' }
 			]
 		},
 		{
@@ -55,7 +57,8 @@
 				{ label: 'Accordion', href: '/components/accordion' },
 				{ label: 'Collapsible', href: '/components/collapsible' },
 				{ label: 'Toggle', href: '/components/toggle' },
-				{ label: 'Toggle Group', href: '/components/toggle-group' }
+				{ label: 'Toggle Group', href: '/components/toggle-group' },
+				{ label: 'Theme Switch', href: '/components/theme-switch' }
 			]
 		},
 		{
@@ -67,7 +70,24 @@
 				{ label: 'Meter', href: '/components/meter' },
 				{ label: 'Slider', href: '/components/slider' },
 				{ label: 'Rating Group', href: '/components/rating-group' },
-				{ label: 'Scroll Area', href: '/components/scroll-area' }
+				{ label: 'Scroll Area', href: '/components/scroll-area' }, { label: 'Image', href: '/components/image' }, { label: 'Table', href: '/components/table' },
+				{ label: 'Tree', href: '/components/tree' },
+				{ label: 'Carousel', href: '/components/carousel' },
+				{ label: 'Video', href: '/components/video' },
+				{ label: 'Waveform', href: '/components/waveform' },
+				{ label: 'Waterfall', href: '/components/waterfall' },
+				{ label: 'Canvas', href: '/components/canvas' },
+				{ label: 'Before After', href: '/components/before-after' },
+				{ label: 'Image Cropper', href: '/components/image-cropper' },
+				{ label: 'Data Table', href: '/components/data-table' },
+				{ label: 'Animated Counter', href: '/components/animated-counter' },
+				{ label: 'Flow', href: '/components/flow' },
+				{ label: 'Graphs', href: '/components/graphs' },
+				{ label: 'Icon', href: '/components/icon' },
+				{ label: 'Stamp', href: '/components/stamp' },
+				{ label: 'Chat Bubble', href: '/components/chat-bubble' },
+				{ label: 'Tag', href: '/components/tag' },
+				{ label: 'Timeline', href: '/components/timeline' }
 			]
 		},
 		{
@@ -76,7 +96,9 @@
 				{ label: 'Alert Dialog', href: '/components/alert-dialog' },
 				{ label: 'Tooltip', href: '/components/tooltip' },
 				{ label: 'Popover', href: '/components/popover' },
-				{ label: 'Link Preview', href: '/components/link-preview' }
+				{ label: 'Link Preview', href: '/components/link-preview' },
+				{ label: 'Hover Card', href: '/components/hover-card' },
+				{ label: 'Drawer', href: '/components/drawer' }
 			]
 		},
 		{
@@ -86,7 +108,17 @@
 				{ label: 'Context Menu', href: '/components/context-menu' },
 				{ label: 'Menubar', href: '/components/menubar' },
 				{ label: 'Navigation Menu', href: '/components/navigation-menu' },
-				{ label: 'Toolbar', href: '/components/toolbar' }
+				{ label: 'Toolbar', href: '/components/toolbar' },
+				{ label: 'Segmented Control', href: '/components/segmented-control' },
+				{ label: 'Menu', href: '/components/menu' },
+				{ label: 'Split Button', href: '/components/split-button' },
+				{ label: 'App Shell', href: '/components/app-shell' },
+				{ label: 'Header', href: '/components/header' },
+				{ label: 'Top Nav', href: '/components/top-nav' },
+				{ label: 'Side Nav', href: '/components/side-nav' },
+				{ label: 'Bottom Nav', href: '/components/bottom-nav' },
+				{ label: 'Mobile Nav', href: '/components/mobile-nav' },
+				{ label: 'Breadcrumb', href: '/components/breadcrumb' }
 			]
 		},
 		{
@@ -96,7 +128,9 @@
 				{ label: 'Combobox', href: '/components/combobox' },
 				{ label: 'Command', href: '/components/command' },
 				{ label: 'Pin Input', href: '/components/pin-input' },
-				{ label: 'Pagination', href: '/components/pagination' }
+				{ label: 'Pagination', href: '/components/pagination' },
+				{ label: 'Listbox', href: '/components/listbox' },
+				{ label: 'Chip Group', href: '/components/chip-group' }
 			]
 		},
 		{
@@ -122,7 +156,52 @@
 				{ label: 'Input', href: '/components/input' },
 				{ label: 'Kbd', href: '/components/kbd' },
 				{ label: 'Spinner', href: '/components/spinner' },
-				{ label: 'Textarea', href: '/components/textarea' }
+				{ label: 'Textarea', href: '/components/textarea' },
+				{ label: 'Status', href: '/components/status' },
+				{ label: 'Autocomplete', href: '/components/autocomplete' },
+				{ label: 'Color Picker', href: '/components/color-picker' },
+				{ label: 'Search Field', href: '/components/search-field' },
+				{ label: 'Tag Input', href: '/components/tag-input' },
+				{ label: 'File Upload', href: '/components/file-upload' },
+				{ label: 'Number Field', href: '/components/number-field' },
+				{ label: 'Password Field', href: '/components/password-field' },
+				{ label: 'Phone Input', href: '/components/phone-input' },
+				{ label: 'Toast', href: '/components/toast' },
+				{ label: 'Skeleton', href: '/components/skeleton' },
+				{ label: 'Copy Button', href: '/components/copy-button' },
+				{ label: 'Notification Center', href: '/components/notification-center' },
+				{ label: 'Shortcut Recorder', href: '/components/shortcut-recorder' },
+				{ label: 'Banner', href: '/components/banner' },
+				{ label: 'Fader', href: '/components/fader' },
+				{ label: 'Range Slider', href: '/components/range-slider' },
+				{ label: 'Rotary Dial', href: '/components/rotary-dial' },
+				{ label: 'XY Pad', href: '/components/xypad' },
+				{ label: 'Swipe Actions', href: '/components/swipe-actions' },
+				{ label: 'Stepper', href: '/components/stepper' },
+				{ label: 'Empty State', href: '/components/empty-state' }
+			]
+		},
+		{
+			label: 'Wave 9 — Layout Primitives',
+			items: [
+				{ label: 'Container', href: '/components/container' },
+				{ label: 'Grid', href: '/components/grid' },
+				{ label: 'Stack', href: '/components/stack' },
+				{ label: 'Resizable', href: '/components/resizable' },
+				{ label: 'Frame', href: '/components/frame' }
+			]
+		},
+		{
+			label: 'Wave 10 — Typography',
+			items: [
+				{ label: 'Heading', href: '/components/heading' },
+				{ label: 'Text', href: '/components/text' },
+				{ label: 'Code', href: '/components/code' },
+				{ label: 'Blockquote', href: '/components/blockquote' },
+				{ label: 'Text Morph', href: '/components/text-morph' },
+				{ label: 'Text Reveal', href: '/components/text-reveal' },
+				{ label: 'Text Shimmer', href: '/components/text-shimmer' },
+				{ label: 'In View Title', href: '/components/in-view-title' }
 			]
 		}
 	] as const;

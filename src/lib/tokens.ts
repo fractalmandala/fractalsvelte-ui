@@ -56,7 +56,16 @@ export const GAPS = [
 export type Gap = (typeof GAPS)[number];
 export const defaultGap: Gap = 'gap-bs';
 
-export const PADS = ['pad-xs', 'pad-sm', 'pad-md', 'pad-bs', 'pad-lg', 'pad-xl', 'pad-2xl'] as const;
+export const PADS = [
+	'pad-none',
+	'pad-xs',
+	'pad-sm',
+	'pad-md',
+	'pad-bs',
+	'pad-lg',
+	'pad-xl',
+	'pad-2xl'
+] as const;
 export type Pad = (typeof PADS)[number];
 export const defaultPad: Pad = 'pad-bs';
 

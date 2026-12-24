@@ -48,10 +48,25 @@
 			"svelte": "./dist/components/alert-dialog/index.js",
 			"default": "./dist/components/alert-dialog/index.js"
 		},
+		"./animated-counter": {
+			"types": "./dist/components/animated-counter/index.d.ts",
+			"svelte": "./dist/components/animated-counter/index.js",
+			"default": "./dist/components/animated-counter/index.js"
+		},
+		"./app-shell": {
+			"types": "./dist/components/app-shell/index.d.ts",
+			"svelte": "./dist/components/app-shell/index.js",
+			"default": "./dist/components/app-shell/index.js"
+		},
 		"./aspect-ratio": {
 			"types": "./dist/components/aspect-ratio/index.d.ts",
 			"svelte": "./dist/components/aspect-ratio/index.js",
 			"default": "./dist/components/aspect-ratio/index.js"
+		},
+		"./autocomplete": {
+			"types": "./dist/components/autocomplete/index.d.ts",
+			"svelte": "./dist/components/autocomplete/index.js",
+			"default": "./dist/components/autocomplete/index.js"
 		},
 		"./avatar": {
 			"types": "./dist/components/avatar/index.d.ts",
@@ -63,6 +78,31 @@
 			"svelte": "./dist/components/badge/index.js",
 			"default": "./dist/components/badge/index.js"
 		},
+		"./banner": {
+			"types": "./dist/components/banner/index.d.ts",
+			"svelte": "./dist/components/banner/index.js",
+			"default": "./dist/components/banner/index.js"
+		},
+		"./before-after": {
+			"types": "./dist/components/before-after/index.d.ts",
+			"svelte": "./dist/components/before-after/index.js",
+			"default": "./dist/components/before-after/index.js"
+		},
+		"./blockquote": {
+			"types": "./dist/components/blockquote/index.d.ts",
+			"svelte": "./dist/components/blockquote/index.js",
+			"default": "./dist/components/blockquote/index.js"
+		},
+		"./bottom-nav": {
+			"types": "./dist/components/bottom-nav/index.d.ts",
+			"svelte": "./dist/components/bottom-nav/index.js",
+			"default": "./dist/components/bottom-nav/index.js"
+		},
+		"./breadcrumb": {
+			"types": "./dist/components/breadcrumb/index.d.ts",
+			"svelte": "./dist/components/breadcrumb/index.js",
+			"default": "./dist/components/breadcrumb/index.js"
+		},
 		"./button": {
 			"types": "./dist/components/button/index.d.ts",
 			"svelte": "./dist/components/button/index.js",
@@ -73,20 +113,50 @@
 			"svelte": "./dist/components/calendar/index.js",
 			"default": "./dist/components/calendar/index.js"
 		},
+		"./canvas": {
+			"types": "./dist/components/canvas/index.d.ts",
+			"svelte": "./dist/components/canvas/index.js",
+			"default": "./dist/components/canvas/index.js"
+		},
 		"./card": {
 			"types": "./dist/components/card/index.d.ts",
 			"svelte": "./dist/components/card/index.js",
 			"default": "./dist/components/card/index.js"
+		},
+		"./carousel": {
+			"types": "./dist/components/carousel/index.d.ts",
+			"svelte": "./dist/components/carousel/index.js",
+			"default": "./dist/components/carousel/index.js"
+		},
+		"./chat-bubble": {
+			"types": "./dist/components/chat-bubble/index.d.ts",
+			"svelte": "./dist/components/chat-bubble/index.js",
+			"default": "./dist/components/chat-bubble/index.js"
 		},
 		"./checkbox": {
 			"types": "./dist/components/checkbox/index.d.ts",
 			"svelte": "./dist/components/checkbox/index.js",
 			"default": "./dist/components/checkbox/index.js"
 		},
+		"./chip-group": {
+			"types": "./dist/components/chip-group/index.d.ts",
+			"svelte": "./dist/components/chip-group/index.js",
+			"default": "./dist/components/chip-group/index.js"
+		},
+		"./code": {
+			"types": "./dist/components/code/index.d.ts",
+			"svelte": "./dist/components/code/index.js",
+			"default": "./dist/components/code/index.js"
+		},
 		"./collapsible": {
 			"types": "./dist/components/collapsible/index.d.ts",
 			"svelte": "./dist/components/collapsible/index.js",
 			"default": "./dist/components/collapsible/index.js"
+		},
+		"./color-picker": {
+			"types": "./dist/components/color-picker/index.d.ts",
+			"svelte": "./dist/components/color-picker/index.js",
+			"default": "./dist/components/color-picker/index.js"
 		},
 		"./combobox": {
 			"types": "./dist/components/combobox/index.d.ts",
@@ -98,10 +168,25 @@
 			"svelte": "./dist/components/command/index.js",
 			"default": "./dist/components/command/index.js"
 		},
+		"./container": {
+			"types": "./dist/components/container/index.d.ts",
+			"svelte": "./dist/components/container/index.js",
+			"default": "./dist/components/container/index.js"
+		},
 		"./context-menu": {
 			"types": "./dist/components/context-menu/index.d.ts",
 			"svelte": "./dist/components/context-menu/index.js",
 			"default": "./dist/components/context-menu/index.js"
+		},
+		"./copy-button": {
+			"types": "./dist/components/copy-button/index.d.ts",
+			"svelte": "./dist/components/copy-button/index.js",
+			"default": "./dist/components/copy-button/index.js"
+		},
+		"./data-table": {
+			"types": "./dist/components/data-table/index.d.ts",
+			"svelte": "./dist/components/data-table/index.js",
+			"default": "./dist/components/data-table/index.js"
 		},
 		"./date-field": {
 			"types": "./dist/components/date-field/index.d.ts",
@@ -128,15 +213,95 @@
 			"svelte": "./dist/components/dialog/index.js",
 			"default": "./dist/components/dialog/index.js"
 		},
+		"./drawer": {
+			"types": "./dist/components/drawer/index.d.ts",
+			"svelte": "./dist/components/drawer/index.js",
+			"default": "./dist/components/drawer/index.js"
+		},
 		"./dropdown-menu": {
 			"types": "./dist/components/dropdown-menu/index.d.ts",
 			"svelte": "./dist/components/dropdown-menu/index.js",
 			"default": "./dist/components/dropdown-menu/index.js"
 		},
+		"./empty-state": {
+			"types": "./dist/components/empty-state/index.d.ts",
+			"svelte": "./dist/components/empty-state/index.js",
+			"default": "./dist/components/empty-state/index.js"
+		},
+		"./fader": {
+			"types": "./dist/components/fader/index.d.ts",
+			"svelte": "./dist/components/fader/index.js",
+			"default": "./dist/components/fader/index.js"
+		},
 		"./field": {
 			"types": "./dist/components/field/index.d.ts",
 			"svelte": "./dist/components/field/index.js",
 			"default": "./dist/components/field/index.js"
+		},
+		"./file-upload": {
+			"types": "./dist/components/file-upload/index.d.ts",
+			"svelte": "./dist/components/file-upload/index.js",
+			"default": "./dist/components/file-upload/index.js"
+		},
+		"./flow": {
+			"types": "./dist/components/flow/index.d.ts",
+			"svelte": "./dist/components/flow/index.js",
+			"default": "./dist/components/flow/index.js"
+		},
+		"./frame": {
+			"types": "./dist/components/frame/index.d.ts",
+			"svelte": "./dist/components/frame/index.js",
+			"default": "./dist/components/frame/index.js"
+		},
+		"./graphs": {
+			"types": "./dist/components/graphs/index.d.ts",
+			"svelte": "./dist/components/graphs/index.js",
+			"default": "./dist/components/graphs/index.js"
+		},
+		"./grid": {
+			"types": "./dist/components/grid/index.d.ts",
+			"svelte": "./dist/components/grid/index.js",
+			"default": "./dist/components/grid/index.js"
+		},
+		"./header": {
+			"types": "./dist/components/header/index.d.ts",
+			"svelte": "./dist/components/header/index.js",
+			"default": "./dist/components/header/index.js"
+		},
+		"./heading": {
+			"types": "./dist/components/heading/index.d.ts",
+			"svelte": "./dist/components/heading/index.js",
+			"default": "./dist/components/heading/index.js"
+		},
+		"./hover-card": {
+			"types": "./dist/components/hover-card/index.d.ts",
+			"svelte": "./dist/components/hover-card/index.js",
+			"default": "./dist/components/hover-card/index.js"
+		},
+		"./icon": {
+			"types": "./dist/components/icon/index.d.ts",
+			"svelte": "./dist/components/icon/index.js",
+			"default": "./dist/components/icon/index.js"
+		},
+		"./image": {
+			"types": "./dist/components/image/index.d.ts",
+			"svelte": "./dist/components/image/index.js",
+			"default": "./dist/components/image/index.js"
+		},
+		"./image-cropper": {
+			"types": "./dist/components/image-cropper/index.d.ts",
+			"svelte": "./dist/components/image-cropper/index.js",
+			"default": "./dist/components/image-cropper/index.js"
+		},
+		"./in-view-title": {
+			"types": "./dist/components/in-view-title/index.d.ts",
+			"svelte": "./dist/components/in-view-title/index.js",
+			"default": "./dist/components/in-view-title/index.js"
+		},
+		"./inline-edit": {
+			"types": "./dist/components/inline-edit/index.d.ts",
+			"svelte": "./dist/components/inline-edit/index.js",
+			"default": "./dist/components/inline-edit/index.js"
 		},
 		"./input": {
 			"types": "./dist/components/input/index.d.ts",
@@ -158,6 +323,21 @@
 			"svelte": "./dist/components/link-preview/index.js",
 			"default": "./dist/components/link-preview/index.js"
 		},
+		"./listbox": {
+			"types": "./dist/components/listbox/index.d.ts",
+			"svelte": "./dist/components/listbox/index.js",
+			"default": "./dist/components/listbox/index.js"
+		},
+		"./mention-input": {
+			"types": "./dist/components/mention-input/index.d.ts",
+			"svelte": "./dist/components/mention-input/index.js",
+			"default": "./dist/components/mention-input/index.js"
+		},
+		"./menu": {
+			"types": "./dist/components/menu/index.d.ts",
+			"svelte": "./dist/components/menu/index.js",
+			"default": "./dist/components/menu/index.js"
+		},
 		"./menubar": {
 			"types": "./dist/components/menubar/index.d.ts",
 			"svelte": "./dist/components/menubar/index.js",
@@ -168,15 +348,40 @@
 			"svelte": "./dist/components/meter/index.js",
 			"default": "./dist/components/meter/index.js"
 		},
+		"./mobile-nav": {
+			"types": "./dist/components/mobile-nav/index.d.ts",
+			"svelte": "./dist/components/mobile-nav/index.js",
+			"default": "./dist/components/mobile-nav/index.js"
+		},
 		"./navigation-menu": {
 			"types": "./dist/components/navigation-menu/index.d.ts",
 			"svelte": "./dist/components/navigation-menu/index.js",
 			"default": "./dist/components/navigation-menu/index.js"
 		},
+		"./notification-center": {
+			"types": "./dist/components/notification-center/index.d.ts",
+			"svelte": "./dist/components/notification-center/index.js",
+			"default": "./dist/components/notification-center/index.js"
+		},
+		"./number-field": {
+			"types": "./dist/components/number-field/index.d.ts",
+			"svelte": "./dist/components/number-field/index.js",
+			"default": "./dist/components/number-field/index.js"
+		},
 		"./pagination": {
 			"types": "./dist/components/pagination/index.d.ts",
 			"svelte": "./dist/components/pagination/index.js",
 			"default": "./dist/components/pagination/index.js"
+		},
+		"./password-field": {
+			"types": "./dist/components/password-field/index.d.ts",
+			"svelte": "./dist/components/password-field/index.js",
+			"default": "./dist/components/password-field/index.js"
+		},
+		"./phone-input": {
+			"types": "./dist/components/phone-input/index.d.ts",
+			"svelte": "./dist/components/phone-input/index.js",
+			"default": "./dist/components/phone-input/index.js"
 		},
 		"./pin-input": {
 			"types": "./dist/components/pin-input/index.d.ts",
@@ -208,15 +413,40 @@
 			"svelte": "./dist/components/range-calendar/index.js",
 			"default": "./dist/components/range-calendar/index.js"
 		},
+		"./range-slider": {
+			"types": "./dist/components/range-slider/index.d.ts",
+			"svelte": "./dist/components/range-slider/index.js",
+			"default": "./dist/components/range-slider/index.js"
+		},
 		"./rating-group": {
 			"types": "./dist/components/rating-group/index.d.ts",
 			"svelte": "./dist/components/rating-group/index.js",
 			"default": "./dist/components/rating-group/index.js"
 		},
+		"./resizable": {
+			"types": "./dist/components/resizable/index.d.ts",
+			"svelte": "./dist/components/resizable/index.js",
+			"default": "./dist/components/resizable/index.js"
+		},
+		"./rotary-dial": {
+			"types": "./dist/components/rotary-dial/index.d.ts",
+			"svelte": "./dist/components/rotary-dial/index.js",
+			"default": "./dist/components/rotary-dial/index.js"
+		},
 		"./scroll-area": {
 			"types": "./dist/components/scroll-area/index.d.ts",
 			"svelte": "./dist/components/scroll-area/index.js",
 			"default": "./dist/components/scroll-area/index.js"
+		},
+		"./search-field": {
+			"types": "./dist/components/search-field/index.d.ts",
+			"svelte": "./dist/components/search-field/index.js",
+			"default": "./dist/components/search-field/index.js"
+		},
+		"./segmented-control": {
+			"types": "./dist/components/segmented-control/index.d.ts",
+			"svelte": "./dist/components/segmented-control/index.js",
+			"default": "./dist/components/segmented-control/index.js"
 		},
 		"./select": {
 			"types": "./dist/components/select/index.d.ts",
@@ -228,6 +458,21 @@
 			"svelte": "./dist/components/separator/index.js",
 			"default": "./dist/components/separator/index.js"
 		},
+		"./shortcut-recorder": {
+			"types": "./dist/components/shortcut-recorder/index.d.ts",
+			"svelte": "./dist/components/shortcut-recorder/index.js",
+			"default": "./dist/components/shortcut-recorder/index.js"
+		},
+		"./side-nav": {
+			"types": "./dist/components/side-nav/index.d.ts",
+			"svelte": "./dist/components/side-nav/index.js",
+			"default": "./dist/components/side-nav/index.js"
+		},
+		"./skeleton": {
+			"types": "./dist/components/skeleton/index.d.ts",
+			"svelte": "./dist/components/skeleton/index.js",
+			"default": "./dist/components/skeleton/index.js"
+		},
 		"./slider": {
 			"types": "./dist/components/slider/index.d.ts",
 			"svelte": "./dist/components/slider/index.js",
@@ -238,20 +483,90 @@
 			"svelte": "./dist/components/spinner/index.js",
 			"default": "./dist/components/spinner/index.js"
 		},
+		"./split-button": {
+			"types": "./dist/components/split-button/index.d.ts",
+			"svelte": "./dist/components/split-button/index.js",
+			"default": "./dist/components/split-button/index.js"
+		},
+		"./stack": {
+			"types": "./dist/components/stack/index.d.ts",
+			"svelte": "./dist/components/stack/index.js",
+			"default": "./dist/components/stack/index.js"
+		},
+		"./stamp": {
+			"types": "./dist/components/stamp/index.d.ts",
+			"svelte": "./dist/components/stamp/index.js",
+			"default": "./dist/components/stamp/index.js"
+		},
+		"./status": {
+			"types": "./dist/components/status/index.d.ts",
+			"svelte": "./dist/components/status/index.js",
+			"default": "./dist/components/status/index.js"
+		},
+		"./stepper": {
+			"types": "./dist/components/stepper/index.d.ts",
+			"svelte": "./dist/components/stepper/index.js",
+			"default": "./dist/components/stepper/index.js"
+		},
+		"./swipe-actions": {
+			"types": "./dist/components/swipe-actions/index.d.ts",
+			"svelte": "./dist/components/swipe-actions/index.js",
+			"default": "./dist/components/swipe-actions/index.js"
+		},
 		"./switch": {
 			"types": "./dist/components/switch/index.d.ts",
 			"svelte": "./dist/components/switch/index.js",
 			"default": "./dist/components/switch/index.js"
+		},
+		"./table": {
+			"types": "./dist/components/table/index.d.ts",
+			"svelte": "./dist/components/table/index.js",
+			"default": "./dist/components/table/index.js"
 		},
 		"./tabs": {
 			"types": "./dist/components/tabs/index.d.ts",
 			"svelte": "./dist/components/tabs/index.js",
 			"default": "./dist/components/tabs/index.js"
 		},
+		"./tag": {
+			"types": "./dist/components/tag/index.d.ts",
+			"svelte": "./dist/components/tag/index.js",
+			"default": "./dist/components/tag/index.js"
+		},
+		"./tag-input": {
+			"types": "./dist/components/tag-input/index.d.ts",
+			"svelte": "./dist/components/tag-input/index.js",
+			"default": "./dist/components/tag-input/index.js"
+		},
+		"./text": {
+			"types": "./dist/components/text/index.d.ts",
+			"svelte": "./dist/components/text/index.js",
+			"default": "./dist/components/text/index.js"
+		},
+		"./text-morph": {
+			"types": "./dist/components/text-morph/index.d.ts",
+			"svelte": "./dist/components/text-morph/index.js",
+			"default": "./dist/components/text-morph/index.js"
+		},
+		"./text-reveal": {
+			"types": "./dist/components/text-reveal/index.d.ts",
+			"svelte": "./dist/components/text-reveal/index.js",
+			"default": "./dist/components/text-reveal/index.js"
+		},
+		"./text-shimmer": {
+			"types": "./dist/components/text-shimmer/index.d.ts",
+			"svelte": "./dist/components/text-shimmer/index.js",
+			"default": "./dist/components/text-shimmer/index.js"
+		},
 		"./textarea": {
 			"types": "./dist/components/textarea/index.d.ts",
 			"svelte": "./dist/components/textarea/index.js",
 			"default": "./dist/components/textarea/index.js"
+		},
+		"./theme-switch": {
+			"types": "./dist/components/theme-switch/index.d.ts",
+			"svelte": "./dist/components/theme-switch/index.js",
+			"default": "./dist/components/theme-switch/index.js"
 		},
 		"./time-field": {
 			"types": "./dist/components/time-field/index.d.ts",
@@ -262,6 +577,16 @@
 			"types": "./dist/components/time-range-field/index.d.ts",
 			"svelte": "./dist/components/time-range-field/index.js",
 			"default": "./dist/components/time-range-field/index.js"
+		},
+		"./timeline": {
+			"types": "./dist/components/timeline/index.d.ts",
+			"svelte": "./dist/components/timeline/index.js",
+			"default": "./dist/components/timeline/index.js"
+		},
+		"./toast": {
+			"types": "./dist/components/toast/index.d.ts",
+			"svelte": "./dist/components/toast/index.js",
+			"default": "./dist/components/toast/index.js"
 		},
 		"./toggle": {
 			"types": "./dist/components/toggle/index.d.ts",
@@ -282,6 +607,36 @@
 			"types": "./dist/components/tooltip/index.d.ts",
 			"svelte": "./dist/components/tooltip/index.js",
 			"default": "./dist/components/tooltip/index.js"
+		},
+		"./top-nav": {
+			"types": "./dist/components/top-nav/index.d.ts",
+			"svelte": "./dist/components/top-nav/index.js",
+			"default": "./dist/components/top-nav/index.js"
+		},
+		"./tree": {
+			"types": "./dist/components/tree/index.d.ts",
+			"svelte": "./dist/components/tree/index.js",
+			"default": "./dist/components/tree/index.js"
+		},
+		"./video": {
+			"types": "./dist/components/video/index.d.ts",
+			"svelte": "./dist/components/video/index.js",
+			"default": "./dist/components/video/index.js"
+		},
+		"./waterfall": {
+			"types": "./dist/components/waterfall/index.d.ts",
+			"svelte": "./dist/components/waterfall/index.js",
+			"default": "./dist/components/waterfall/index.js"
+		},
+		"./waveform": {
+			"types": "./dist/components/waveform/index.d.ts",
+			"svelte": "./dist/components/waveform/index.js",
+			"default": "./dist/components/waveform/index.js"
+		},
+		"./xypad": {
+			"types": "./dist/components/xypad/index.d.ts",
+			"svelte": "./dist/components/xypad/index.js",
+			"default": "./dist/components/xypad/index.js"
 		},
 		"./package.json": "./package.json"
 	},
