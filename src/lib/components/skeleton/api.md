@@ -15,6 +15,7 @@
 | `children` | `Snippet` | `—` | Placeholder parts shown while loading. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the `role="status"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Skeleton.Block
 
@@ -28,6 +29,7 @@
 | `grow` | `true \| false` | `false` | Adds `grow` so the bar flexes to fill leftover space in a horizontal root. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the decorative bar element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Skeleton.Text
 
@@ -43,6 +45,7 @@
 | `motion` | `pulse \| shimmer \| none` | inherited | Animation; falls back to the nearest `Skeleton.Root` value. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the paragraph wrapper. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Skeleton.Avatar
 
@@ -54,6 +57,7 @@
 | `motion` | `pulse \| shimmer \| none` | inherited | Animation; falls back to the nearest `Skeleton.Root` value. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the decorative square element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Skeleton.Button
 
@@ -69,3 +73,4 @@
 | `grow` | `true \| false` | `false` | Adds `grow` so the control flexes to fill leftover space in a horizontal root. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the decorative control outline. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

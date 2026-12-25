@@ -29,6 +29,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Flow.Node` and `Flow.Edge` parts drawn on the plane. |
 | `controls` | `Snippet` | `—` | Overlay drawn inside the frame but outside the scaled plane, e.g. `Flow.Controls`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Flow.Node
 
@@ -48,6 +49,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the `role="option"` card element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the card. |
 | `children` | `Snippet` | `—` | Card body, including any `Flow.Handle` ports. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Flow.Handle
 
@@ -60,6 +62,7 @@
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the port element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the port. |
 | `children` | `Snippet` | `—` | Custom port artwork replacing the plain socket. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## Flow.Edge
 
@@ -79,6 +82,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the connector bar element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the connector bar. |
 | `children` | `Snippet` | `—` | Custom midpoint content replacing `label`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Flow.Controls
 
@@ -103,3 +107,4 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the cluster element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Additional controls appended after the built-in buttons. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

@@ -16,6 +16,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ pages; range; currentPage }]>` | `—` | Optional custom pagination layout overriding the default auto-rendered bar. |
 | `child` | `Snippet<[{ props; pages; range; currentPage }]>` | `—` | Escape hatch snippet to render a custom pagination wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Pagination.PrevButton
 
@@ -35,6 +36,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional label replacing the default `luChevronLeft` icon. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom previous-page controls. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Pagination.NextButton
 
@@ -54,6 +56,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional label replacing the default `luChevronRight` icon. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom next-page controls. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Pagination.Page
 
@@ -73,3 +76,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom page display replacing Bits UI's default `{page.value}`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom page button elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

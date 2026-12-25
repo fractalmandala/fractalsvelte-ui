@@ -15,6 +15,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Tabs.List` and matching `Tabs.Content` panels. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom root container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Tabs.List
 
@@ -24,6 +25,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Tabs.Trigger` controls displayed in the bar. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom tab list container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Tabs.Trigger
 
@@ -38,6 +40,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label and icons rendered inside the tab trigger. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom trigger element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Tabs.Content
 
@@ -49,3 +52,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Panel content shown when its tab is active. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom tab panel element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

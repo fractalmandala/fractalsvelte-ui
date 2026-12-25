@@ -27,6 +27,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the outer card div. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the card wrapper. |
 | `children` | `Snippet \| undefined` | `—` | Custom overlay content replacing the default `Video.Controls`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Video.Controls
 
@@ -36,6 +37,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the controls wrapper. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet \| undefined` | `—` | Custom control row; when omitted renders play, time, seek bar, and mute. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Video.PlayButton
 
@@ -48,6 +50,7 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the button. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ playing }]> \| undefined` | `—` | Custom glyph receiving the current playing state. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## Video.MuteButton
 
@@ -60,6 +63,7 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the button. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ muted }]> \| undefined` | `—` | Custom glyph receiving the current muted state. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## Video.SeekBar
 
@@ -70,6 +74,7 @@
 | `step` | `number` | `0.02` | Fraction the arrow keys move the playhead per press. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the slider container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Video.Time
 
@@ -79,3 +84,4 @@
 | `textSize` | `text-xs \| text-sm \| text-md \| text-bs \| text-lg \| text-xl \| text-2xl \| text-3xl` | `text-xs` | Font size of the clock readout. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the readout. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

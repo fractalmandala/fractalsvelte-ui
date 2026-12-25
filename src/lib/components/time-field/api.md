@@ -22,6 +22,7 @@
 | `required` | `true \| false` | `false` | Marks the hidden form input as required. |
 | `errorMessageId` | `string` | — | Id of the element that holds the error message. |
 | `children` | `Snippet` | — | Label and input. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## TimeField.Label
 
@@ -33,6 +34,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Label text. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet for a custom label element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## TimeField.Input
 
@@ -45,6 +47,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Segment renderer receiving the list of segments. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet for a custom input element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## TimeField.Segment
 

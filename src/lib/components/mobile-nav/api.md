@@ -11,6 +11,7 @@
 | `onOpenChange` | `(open: boolean) => void` | `—` | Called whenever the sheet opens or closes, including Escape and backdrop. |
 | `onOpenChangeComplete` | `(open: boolean) => void` | `—` | Called after the open/close transition finishes. |
 | `children` | `Snippet` | `—` | `MobileNav.Trigger` and `MobileNav.Panel`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## MobileNav.Trigger
 
@@ -31,6 +32,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom trigger content replacing the hamburger icon. |
 | `child` | `Snippet` | `—` | Bits escape hatch replacing the whole trigger element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## MobileNav.Panel
 
@@ -56,6 +58,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the Bits dialog content element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `MobileNav.Link` entries rendered inside the inner `<nav>`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## MobileNav.Link
 
@@ -73,3 +76,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the rendered `<a>` or `<button>`. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom link body replacing `label`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<a>` or `<button>`. |

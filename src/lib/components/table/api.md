@@ -12,6 +12,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the wrapper div. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the wrapper, added last. |
 | `children` | `Snippet` | `—` | Table content: caption, head, body parts. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Table.Caption
 
@@ -22,6 +23,7 @@
 | `ref` | `HTMLTableCaptionElement \| null` | `null` | Bindable reference to the caption element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes, added last. |
 | `children` | `Snippet` | `—` | Caption text content; associated with the table by assistive tech. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<caption>`. |
 
 ## Table.Head
 
@@ -30,6 +32,7 @@
 | `ref` | `HTMLTableSectionElement \| null` | `null` | Bindable reference to the thead element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes, added last. |
 | `children` | `Snippet` | `—` | Header rows built from `Table.Row` with `variant="header"` cells. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<thead>`. |
 
 ## Table.Body
 
@@ -38,6 +41,7 @@
 | `ref` | `HTMLTableSectionElement \| null` | `null` | Bindable reference to the tbody element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes, added last. |
 | `children` | `Snippet` | `—` | Data rows built from `Table.Row`; an empty state is a full-span `Table.Cell`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<tbody>`. |
 
 ## Table.Row
 
@@ -47,6 +51,7 @@
 | `ref` | `HTMLTableRowElement \| null` | `null` | Bindable reference to the tr element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes, added last. |
 | `children` | `Snippet` | `—` | Cells for the row. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<tr>`. |
 
 ## Table.Cell
 
@@ -60,3 +65,4 @@
 | `ref` | `HTMLTableDataCellElement \| HTMLTableHeaderCellElement \| null` | `null` | Bindable reference to the rendered cell element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes, added last. |
 | `children` | `Snippet` | `—` | Cell content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<th>` or `<td>`. |

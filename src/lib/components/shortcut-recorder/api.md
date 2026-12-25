@@ -25,6 +25,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the outer wrapper. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | In-frame parts such as `ShortcutRecorder.Clear`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## ShortcutRecorder.Trigger
 
@@ -42,6 +43,7 @@
 | `onclick` | `(event: MouseEvent) => void` | `—` | Called before capture toggles; `preventDefault()` cancels it. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[recording: boolean]>` | `—` | Custom button body for the idle and recording states. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## ShortcutRecorder.Chord
 
@@ -58,6 +60,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the caps row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[labels: string[]]>` | `—` | Custom rendering given the resolved cap labels. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## ShortcutRecorder.Clear
 
@@ -80,6 +83,7 @@
 | `onclick` | `(event: MouseEvent) => void` | `—` | Called before clearing; `preventDefault()` cancels it. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom button content replacing the eraser glyph. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## ShortcutRecorder.Hint
 
@@ -92,3 +96,4 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the hint element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[message: string, tone: ShortcutHintTone]>` | `—` | Custom message rendering. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

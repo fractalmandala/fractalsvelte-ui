@@ -31,6 +31,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Trigger button label and icon content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to attach popover listeners onto custom elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Popover.Portal
 
@@ -39,6 +40,7 @@
 | `to` | `Element \| string` | `document.body` | Target DOM element or selector where portal content mounts. |
 | `disabled` | `true \| false` | `false` | Renders the popover inline instead of inside a portal when true. |
 | `children` | `Snippet` | `—` | `Popover.Overlay` and `Popover.Content` elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Popover.Overlay
 
@@ -49,6 +51,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ open }]>` | `—` | Optional content inside the backdrop overlay. |
 | `child` | `Snippet<[{ props; open }]>` | `—` | Escape hatch snippet to render a custom backdrop element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Popover.Content
 
@@ -67,6 +70,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ open }]>` | `—` | Interactive controls, copy, and `Popover.Arrow`. |
 | `child` | `Snippet<[{ props; wrapperProps; open }]>` | `—` | Escape hatch snippet to render a custom floating container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Popover.Arrow
 
@@ -79,6 +83,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom arrow graphic replacing the default SVG polygon. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom arrow element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Popover.Close
 
@@ -98,6 +103,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label or icon inside the close control. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom close element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## createPopoverController
 

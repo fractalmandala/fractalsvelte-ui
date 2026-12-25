@@ -19,6 +19,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the group element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | The `ChipGroup.Chip` buttons, plus the automatic overflow chip. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## ChipGroup.Chip
 
@@ -31,3 +32,4 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the chip button. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom chip content replacing the plain label text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |

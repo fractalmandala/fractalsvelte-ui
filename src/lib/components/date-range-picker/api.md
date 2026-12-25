@@ -47,6 +47,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Label, start and end inputs, trigger and content. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet for a custom root element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DateRangePicker.Label
 
@@ -100,6 +101,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Optional label replacing the default calendar icon. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet for a custom button element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DateRangePicker.Portal
 
@@ -167,6 +169,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Header and month grids; receives { months, weekdays }. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet to render a custom element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DateRangePicker.Header
 

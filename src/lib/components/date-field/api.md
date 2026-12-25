@@ -22,6 +22,7 @@
 | `required` | `true \| false` | `false` | Marks the hidden form input as required. |
 | `errorMessageId` | `string` | — | Id of the element that holds the error message when invalid. |
 | `children` | `Snippet` | — | Label and input. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DateField.Label
 

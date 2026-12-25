@@ -40,6 +40,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the action `<button>` element. |
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Action label content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## SplitButton.Trigger
 

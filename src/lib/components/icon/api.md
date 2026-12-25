@@ -14,3 +14,4 @@
 | `decorative` | `true \| false` | `—` | Forces the glyph out of the accessibility tree; defaults to hidden whenever there is no `label`. |
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the wrapper element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |

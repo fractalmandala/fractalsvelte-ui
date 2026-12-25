@@ -16,6 +16,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `header` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Header.Leading`, `Header.Title`, `Header.Trailing`, or any free content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<header>`. |
 
 ## Header.Leading
 
@@ -28,6 +29,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the group element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Brand mark, wordmark, menu toggle, breadcrumbs. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Header.Title
 
@@ -43,6 +45,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the heading element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Rich title body: an icon, a status pill, a second line. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Header.Trailing
 
@@ -56,3 +59,4 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the group element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Search field, theme switch, avatar, action buttons. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

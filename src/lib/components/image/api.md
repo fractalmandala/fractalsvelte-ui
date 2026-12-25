@@ -16,3 +16,4 @@
 | `fallback` | `Snippet \| undefined` | `—` | Custom placeholder content shown while there is no image or loading failed. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the wrapper div. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the wrapper, added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

@@ -12,3 +12,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `<kbd>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Key label or symbol. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<kbd>`. |

@@ -14,3 +14,4 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the stack div element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Stacked content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

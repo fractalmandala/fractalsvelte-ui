@@ -26,6 +26,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="listbox"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Listbox.Item`, `Listbox.Group`, `Listbox.Separator` and `Listbox.Empty` rows. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Listbox.Item
 
@@ -42,6 +43,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="option"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ selected; highlighted }]>` | `—` | Custom row body replacing the default label text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Listbox.Group
 
@@ -51,6 +53,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="group"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Listbox.GroupHeading` plus the grouped `Listbox.Item` rows. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Listbox.GroupHeading
 
@@ -61,6 +64,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the heading element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Category label; claims `aria-labelledby` for the enclosing `Listbox.Group`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<p>`. |
 
 ## Listbox.Separator
 
@@ -69,6 +73,7 @@
 | `spacing` | `mx-xs \| mx-sm \| mx-md` | `mx-sm` | Horizontal inset pulled back from the listbox edge padding. |
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the presentational rule element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Listbox.Empty
 
@@ -81,6 +86,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the presentational empty-state element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom message body replacing `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Listbox.Value
 
@@ -95,3 +101,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the readout span. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ values; labels; empty }]>` | `—` | Custom readout body receiving the raw values and resolved labels. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |

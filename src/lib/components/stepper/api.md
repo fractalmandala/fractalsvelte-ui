@@ -22,6 +22,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `ol` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Stepper.Step` entries, in visit order. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<ol>`. |
 
 ## Stepper.Step
 
@@ -34,6 +35,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `li` element carrying `aria-current="step"`. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the list item. |
 | `children` | `Snippet<[{ index; total; status; selected; locked }]>` | `—` | `Stepper.Trigger` and, optionally, a `Stepper.Content` panel for this step. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<li>`. |
 
 ## Stepper.Trigger
 
@@ -49,6 +51,7 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the `button`; also handed to the root as the roving focus target. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the button. |
 | `children` | `Snippet<[{ index; total; status; selected; locked }]>` | `—` | Custom label markup replacing `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## Stepper.Indicator
 
@@ -63,6 +66,7 @@
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the bead. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Replaces ordinal and glyph entirely, e.g. an `Icon` or an avatar. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## Stepper.Content
 
@@ -77,3 +81,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the panel, when it is mounted. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the panel. |
 | `children` | `Snippet<[{ index; total; status; selected; locked }]>` | `—` | Body of this step. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

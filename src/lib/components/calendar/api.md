@@ -37,6 +37,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Header and month grids; receives { months, weekdays }. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet for a custom root element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Calendar.Header
 

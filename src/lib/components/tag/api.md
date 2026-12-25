@@ -17,6 +17,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="list"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | The `Tag.Item` chips. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Tag.Item
 
@@ -43,6 +44,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the chip element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom label content replacing the plain text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## Tag.Group
 
@@ -57,3 +59,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="group"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Usually one `Tag.Root` row. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

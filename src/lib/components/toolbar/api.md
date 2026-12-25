@@ -14,6 +14,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Toolbar groups, standalone buttons, links, and separators. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom toolbar container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Toolbar.Button
 
@@ -34,6 +35,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Icon and label content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom toolbar buttons. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Toolbar.Link
 
@@ -53,6 +55,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Link text or icon content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom toolbar links. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Toolbar.Group
 
@@ -67,6 +70,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Toolbar.GroupItem` buttons sharing `value`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom group containers. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Toolbar.GroupItem
 
@@ -87,3 +91,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet \| Snippet<[{ pressed }]>` | `—` | Icon and label content, optionally reading `{ pressed }`. |
 | `child` | `Snippet<[{ props; pressed }]>` | `—` | Escape hatch snippet for custom toggleable toolbar controls. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

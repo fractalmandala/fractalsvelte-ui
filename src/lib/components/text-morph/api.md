@@ -14,6 +14,7 @@
 | `id` | `string \| undefined` | `—` | Forwarded to the label element, e.g. for `aria-labelledby`. |
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the rendered label element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the label element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## TextMorph.Segment
 
@@ -23,3 +24,4 @@
 | `index` | `number` | `0` | Position in the label, written as the bare `--i` number the stagger multiplies. |
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the segment span. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |

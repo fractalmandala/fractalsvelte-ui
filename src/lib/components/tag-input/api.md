@@ -28,3 +28,4 @@
 | `id` | `string` | `—` | Forwarded to the draft input for external labels. |
 | `aria-label` | `string` | `—` | Accessible name for the draft input when no visible label is wired. |
 | `autocomplete` | `on \| off \| ...` | `—` | Forwarded to the draft input; `off` is recommended for tag lists. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<input>`. |

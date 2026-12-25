@@ -40,6 +40,7 @@ live here.
 | `cell` | `Snippet<[DataTableCellState]>` | — | Render override for every body cell. |
 | `empty` | `Snippet<[DataTableEmptyContext]>` | — | Body override for the empty row; receives the active `query` and a `clear` callback. |
 | `children` | `Snippet` | — | Appended after the footer, inside the wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## DataTable.ColumnHeader
 
@@ -54,6 +55,7 @@ live here.
 | `class` | `ClassValue` | `—` | Extra classes on the `<th>`. |
 | `buttonClass` | `ClassValue` | `—` | Extra classes on the inner `<button>`. |
 | `children` | `Snippet<[DataTableColumnHeaderState]>` | — | Header content override; receives the column and its live direction. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DataTable.Row
 
@@ -68,6 +70,7 @@ live here.
 | `ref` | `HTMLTableRowElement \| null` | `null` | Bindable reference to the `<tr>`. |
 | `class` | `ClassValue` | `—` | Extra classes on the `<tr>`. |
 | `children` | `Snippet` | — | Manual cells. When omitted the row renders one `DataTable.Cell` per visible column. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DataTable.Cell
 
@@ -84,6 +87,7 @@ live here.
 | `ref` | `HTMLTableDataCellElement \| HTMLTableHeaderCellElement \| null` | `null` | Bindable reference to the rendered cell element. |
 | `class` | `ClassValue` | `—` | Extra classes on the cell. |
 | `children` | `Snippet` | — | Custom content, ahead of `cell` and the plain text value. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DataTable.Toolbar
 
@@ -94,6 +98,7 @@ live here.
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the toolbar element. |
 | `class` | `ClassValue` | `—` | Extra classes on the toolbar. |
 | `children` | `Snippet` | — | Controls. Focusables are discovered from the DOM, so any part works. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## DataTable.Pagination
 
@@ -106,6 +111,7 @@ live here.
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the footer wrapper. |
 | `class` | `ClassValue` | `—` | Extra classes on the footer wrapper. |
 | `children` | `Snippet` | — | Extra controls placed between the range text and the page buttons. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## DataTable.Empty
 
@@ -120,3 +126,4 @@ live here.
 | `class` | `ClassValue` | `—` | Extra classes on the `<tr>`. |
 | `cellClass` | `ClassValue` | `—` | Extra classes on the `<td>`, which carries `data-table-empty`. |
 | `children` | `Snippet` | — | Full body override; replaces the icon, message and clear button. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<tr>`. |

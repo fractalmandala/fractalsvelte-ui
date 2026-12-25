@@ -16,6 +16,7 @@
 | `onValueChange` | `(value: string \| string[]) => void` | `—` | Called whenever the selected value changes. |
 | `onOpenChange` | `(open: boolean) => void` | `—` | Called when the dropdown opens or closes. |
 | `children` | `Snippet` | `—` | `Select.Trigger` and `Select.Portal` subtree. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Select.Trigger
 
@@ -35,6 +36,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Typically `Select.Value` or a custom trigger label. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom select trigger element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Select.Value
 
@@ -45,6 +47,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[SelectValueSnippetProps]>` | `—` | Optional custom selection formatter; defaults to active label or comma-joined multi labels. |
 | `child` | `Snippet<[{ props; selection; placeholder; disabled }]>` | `—` | Escape hatch snippet to render a custom value element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Select.Portal
 

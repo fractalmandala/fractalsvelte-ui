@@ -16,6 +16,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Media`, `Title`, `Description` and `Action`, in reading order. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## EmptyState.Media
 
@@ -28,6 +29,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the media container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Replaces the glyph entirely, e.g. an illustration built from existing recipes or a `Stack`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## EmptyState.Title
 
@@ -41,6 +43,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the heading element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom content replacing `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## EmptyState.Description
 
@@ -52,6 +55,7 @@
 | `ref` | `HTMLParagraphElement \| null` | `null` | Bindable reference to the `p` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom content replacing `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<p>`. |
 
 ## EmptyState.Action
 
@@ -61,3 +65,4 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the action row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Typically one or two `Button.Root` actions, or a `Text.Root` hint. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

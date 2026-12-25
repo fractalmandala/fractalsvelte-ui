@@ -20,6 +20,7 @@
 | `inputRef` | `HTMLInputElement \| null` | `null` | Bindable reference to the hidden `<input>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[PinInputRootSnippetProps]>` | `—` | Optional custom cell renderer; defaults to rendering `PinInput.Cell` per cell. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## PinInput.Cell
 
@@ -30,3 +31,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom character or mask glyph replacing default character/caret. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom cell containers. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

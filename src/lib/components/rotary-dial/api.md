@@ -23,6 +23,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the outer wrapper element. |
 | `children` | `Snippet` | `—` | Custom dial-face content replacing the default ring, pointer and readout parts. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## RotaryDial.Ring
 

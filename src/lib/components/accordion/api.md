@@ -15,6 +15,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Accordion.Item` sections inside the accordion. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom accordion root. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Accordion.Item
 
@@ -26,6 +27,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Accordion.Header` and `Accordion.Content` for this section. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom item wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Accordion.Header
 
@@ -36,6 +38,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Holds the `Accordion.Trigger` button. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom header element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Accordion.Trigger
 
@@ -45,6 +48,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Title text shown beside the animated chevron icon. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet overriding the built-in trigger button and chevron. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Accordion.Content
 
@@ -57,3 +61,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Collapsible body content for the accordion section. |
 | `child` | `Snippet<[{ props; open }]>` | `—` | Escape hatch snippet bypassing the default `.collapse` wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

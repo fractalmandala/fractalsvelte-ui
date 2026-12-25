@@ -16,6 +16,7 @@
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the pill element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes, added last. |
 | `children` | `Snippet` | `—` | Rich label content; wins over `label` when both are given. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## Status.Dot
 
@@ -27,3 +28,4 @@
 | `textSize` | `text-xs \| text-sm \| text-md \| text-bs \| text-lg \| text-xl \| text-2xl \| text-3xl` | `text-lg` | Font step the dot's `0.25em` size is measured against, emitted as `data-text-size`. |
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the dot span. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes, added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |

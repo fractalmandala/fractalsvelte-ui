@@ -16,6 +16,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `ToggleGroup.Item` controls in the group. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom group container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## ToggleGroup.Item
 
@@ -36,3 +37,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ pressed }]>` | `—` | Label and icon content inside the item. |
 | `child` | `Snippet<[{ props; pressed }]>` | `—` | Escape hatch snippet to render a custom toggle item element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

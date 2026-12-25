@@ -16,6 +16,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the rendered block element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the block element. |
 | `children` | `Snippet \| undefined` | `—` | Custom body, usually hand-placed `TextReveal.Line` parts; replaces the automatic segmentation. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## TextReveal.Line
 
@@ -25,6 +26,7 @@
 | `offset` | `number` | `0` | Running segment index before this line, so the stagger continues across lines. |
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the line row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## TextReveal.Segment
 
@@ -34,3 +36,4 @@
 | `index` | `number` | `0` | Running index written as the bare `--i` the stagger multiplies. |
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the clip wrapper (the animated span is its child). |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the clip wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |

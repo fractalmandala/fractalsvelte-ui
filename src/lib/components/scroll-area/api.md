@@ -11,6 +11,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `ScrollArea.Viewport`, scrollbars, and optional corner element. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom scroll area container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## ScrollArea.Viewport
 
@@ -19,6 +20,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the scrollable viewport element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Scrollable body content rendered inside the viewport. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## ScrollArea.Scrollbar
 
@@ -30,6 +32,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom thumb content overriding the default `ScrollArea.Thumb`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom scrollbar element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## ScrollArea.Thumb
 
@@ -40,6 +43,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional inner content inside the scrollbar thumb. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom thumb handle. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## ScrollArea.Corner
 
@@ -49,3 +53,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom markup inside the scrollbar corner square. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom corner element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

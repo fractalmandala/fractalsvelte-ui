@@ -18,6 +18,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Command.Input` and `Command.List` hierarchy. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom command root elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.Input
 
@@ -29,6 +30,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `<input>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet bypassing the default icon input wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.List
 
@@ -38,6 +40,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Command.Viewport`, groups, separators, and `Command.Empty`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom list wrappers. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.Viewport
 
@@ -47,6 +50,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Command.Group`, `Command.Item`, and `Command.Empty` nodes. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom viewports. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.Empty
 
@@ -57,6 +61,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Fallback message displayed when zero items match the query. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom empty state elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.Group
 
@@ -68,6 +73,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Command.GroupHeading` and `Command.GroupItems`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom group containers. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.GroupHeading
 
@@ -77,6 +83,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Section heading text; must sit inside `Command.Group`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom heading elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.GroupItems
 
@@ -86,6 +93,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Flex-column stack of `Command.Item` and `Command.LinkItem` entries. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom item lists. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.Item
 
@@ -100,6 +108,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Icon, label, and optional shortcut hint content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom item rows. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.LinkItem
 
@@ -115,6 +124,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Anchor label and icon content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom link rows. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.Separator
 
@@ -124,6 +134,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the divider rule element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom separators. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Command.Loading
 
@@ -134,3 +145,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Loading status copy shown while fetching async items. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom loading indicators. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

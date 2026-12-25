@@ -18,6 +18,7 @@ if (!fs.existsSync(registryPath)) {
 const { registry, aliasToFamily, dropped } = await import(registryPath);
 
 const { demo_snippets } = await import(path.join(SRC_DIR, 'workbench/demo-snippets.ts'));
+const { accepts_rest_props } = await import(path.join(ROOT, 'scripts/rest-props.mjs'));
 
 const familyDirs = fs.existsSync(COMPONENTS_DIR)
 	? fs.readdirSync(COMPONENTS_DIR, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)
@@ -327,10 +328,17 @@ if (fs.existsSync(COMPONENTS_DIR)) {
 					}
 					const partFile = path.join(dir, `${part[2]}.svelte`);
 					if (!fs.existsSync(partFile)) continue;
-					for (const prop of destructuredProps(fs.readFileSync(partFile, 'utf8'))) {
+					const partSource = fs.readFileSync(partFile, 'utf8');
+					for (const prop of destructuredProps(partSource)) {
 						if (!section.has(prop)) {
 							errors.push(`[api] ${name}/api.md "${sectionName}" is missing a row for prop "${prop}"`);
 						}
+					}
+					if (accepts_rest_props(partSource) && !section.has('restProps')) {
+						errors.push(`[api] ${name}/api.md "${sectionName}" spreads restProps onto its element, so it needs a restProps row (node scripts/rest-props.mjs --write)`);
+					}
+					if (!accepts_rest_props(partSource) && section.has('restProps')) {
+						errors.push(`[api] ${name}/api.md "${sectionName}" documents restProps but the part spreads none`);
 					}
 					for (const [prop, cells] of section) {
 						if (cells.length < 4 || cells.slice(0, 4).some((cell) => cell === '')) {
@@ -418,6 +426,6 @@ if (errors.length > 0) {
 	process.exit(1);
 }
 
-console.log(`✓ fractalsvelte-ui gate passed — zero CSS, classes verified, subpaths valid, no comments, api.md, demos.md, comments.md and a usage snippet per demo.`);
+console.log(`✓ fractalsvelte-ui gate passed — zero CSS, classes verified, subpaths valid, no comments, api.md (every prop and every restProps pass-through), demos.md, comments.md and a usage snippet per demo.`);
 console.log(`  registry: ${registry.length - pendingDom.length}/${registry.length} families implemented, ${pendingDom.length} pending.`);
 if (pendingDom.length) console.log(`  pending: ${pendingDom.join(' ')}`);

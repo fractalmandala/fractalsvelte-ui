@@ -21,3 +21,4 @@
 | `ref` | `HTMLInputElement \| null` | `null` | Bindable reference to the `<input>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the `<input>` element. |
 | `onsubmit` | `(value: string) => void` | `—` | Called when Enter is pressed in the field, with the current value. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<input>`. |

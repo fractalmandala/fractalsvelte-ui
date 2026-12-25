@@ -22,6 +22,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ thumbItems; tickItems; thumbs; ticks }]>` | `—` | Custom track, range, thumb, tick, and label markup overriding the default slider layout. |
 | `child` | `Snippet<[{ props; thumbItems; tickItems }]>` | `—` | Escape hatch snippet to render a custom slider root element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Slider.Range
 
@@ -32,6 +33,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional inner content inside the filled track span. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom range fill element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Slider.Thumb
 
@@ -45,6 +47,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ active }]>` | `—` | Optional content inside the draggable thumb handle. |
 | `child` | `Snippet<[{ props; active }]>` | `—` | Escape hatch snippet to render a custom thumb handle. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Slider.Tick
 
@@ -55,6 +58,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional inner content for the tick marker. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom tick marker. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Slider.TickLabel
 
@@ -66,6 +70,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Text rendered for the tick mark. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom tick label. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Slider.ThumbLabel
 
@@ -77,3 +82,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Formatted numeric text shown alongside the thumb. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom thumb value label. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

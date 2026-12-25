@@ -28,6 +28,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Trigger button label and icon content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom trigger element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## AlertDialog.Portal
 
@@ -36,6 +37,7 @@
 | `to` | `Element \| string` | `document.body` | Target DOM element or selector where portal content mounts. |
 | `disabled` | `true \| false` | `false` | Renders the alert dialog inline instead of inside a portal when true. |
 | `children` | `Snippet` | `—` | `AlertDialog.Overlay` and `AlertDialog.Content` elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## AlertDialog.Overlay
 
@@ -46,6 +48,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ open }]>` | `—` | Optional content inside the backdrop overlay. |
 | `child` | `Snippet<[{ props; open }]>` | `—` | Escape hatch snippet to render a custom backdrop element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## AlertDialog.Content
 
@@ -63,6 +66,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ open }]>` | `—` | Header, body, and footer sections of the alert dialog. |
 | `child` | `Snippet<[{ props; open }]>` | `—` | Escape hatch snippet to render a custom modal container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## AlertDialog.Header
 
@@ -71,6 +75,7 @@
 | `gap` | `gap-xs \| gap-sm \| gap-md \| gap-bs \| gap-lg \| gap-xl \| gap-2xl \| gap-3xl` | `gap-sm` | Space between the alert dialog title and description. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `AlertDialog.Title` and `AlertDialog.Description`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<header>`. |
 
 ## AlertDialog.Title
 
@@ -83,6 +88,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Heading text inside the alert dialog. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom title element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## AlertDialog.Description
 
@@ -94,6 +100,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Explanatory text shown under the title. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom description element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## AlertDialog.Body
 
@@ -102,6 +109,7 @@
 | `gap` | `gap-xs \| gap-sm \| gap-md \| gap-bs \| gap-lg \| gap-xl \| gap-2xl \| gap-3xl` | `gap-sm` | Vertical space between scrollable body blocks. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional supplementary details inside the confirmation prompt. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## AlertDialog.Footer
 
@@ -110,6 +118,7 @@
 | `gap` | `gap-xs \| gap-sm \| gap-md \| gap-bs \| gap-lg \| gap-xl \| gap-2xl \| gap-3xl` | `gap-sm` | Space between cancel and confirmation buttons. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `AlertDialog.Cancel` and `AlertDialog.Action` controls. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<footer>`. |
 
 ## AlertDialog.Action
 
@@ -129,6 +138,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label or icon inside the confirm button. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom action control. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## AlertDialog.Cancel
 
@@ -148,6 +158,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label or icon inside the cancel button. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom cancel control. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## createAlertDialogController
 

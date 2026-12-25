@@ -33,6 +33,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the field wrapper. |
 | `fieldClass` | `ClassValue` | `—` | Extra Fractalstyler classes on the field wrapper before `class`. |
 | `children` | `Snippet<[NumberFieldState]>` | `—` | Custom layout override; defaults to Decrement, affixes, Input, Increment. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## NumberField.Input
 
@@ -40,6 +41,7 @@
 | --- | --- | --- | --- |
 | `ref` | `HTMLInputElement \| null` | `null` | Bindable reference to this input element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the `<input>`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<input>`. |
 
 ## NumberField.Decrement
 
@@ -49,6 +51,7 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the `<button>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the button. |
 | `children` | `Snippet` | `—` | Custom glyph; defaults to the lucide minus icon. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## NumberField.Increment
 
@@ -58,3 +61,4 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the `<button>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the button. |
 | `children` | `Snippet` | `—` | Custom glyph; defaults to the lucide plus icon. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |

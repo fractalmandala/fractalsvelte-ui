@@ -22,6 +22,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ items; value; max }]>` | `—` | Custom item markup overriding the default star items. |
 | `child` | `Snippet<[{ props; items; value; max }]>` | `—` | Escape hatch snippet to render a custom rating group root. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## RatingGroup.Item
 
@@ -33,3 +34,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ state }]>` | `—` | Custom star graphic receiving `'active'`, `'partial'`, or `'inactive'`. |
 | `child` | `Snippet<[{ props; state }]>` | `—` | Escape hatch snippet to render a custom rating item element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

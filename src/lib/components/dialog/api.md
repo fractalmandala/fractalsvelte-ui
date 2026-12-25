@@ -28,6 +28,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Trigger label and icon content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom trigger element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Dialog.Portal
 
@@ -36,6 +37,7 @@
 | `to` | `Element \| string` | `document.body` | Target DOM element or selector where portal content mounts. |
 | `disabled` | `true \| false` | `false` | Renders the dialog inline instead of inside a portal when true. |
 | `children` | `Snippet` | `—` | `Dialog.Overlay` and `Dialog.Content` elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Dialog.Overlay
 
@@ -46,6 +48,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ open }]>` | `—` | Optional content inside the backdrop overlay. |
 | `child` | `Snippet<[{ props; open }]>` | `—` | Escape hatch snippet to render a custom backdrop element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Dialog.Content
 
@@ -69,6 +72,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ open }]>` | `—` | Header, body, and footer sections of the dialog. |
 | `child` | `Snippet<[{ props; open }]>` | `—` | Escape hatch snippet to render a custom modal container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Dialog.Header
 
@@ -77,6 +81,7 @@
 | `gap` | `gap-xs \| gap-sm \| gap-md \| gap-bs \| gap-lg \| gap-xl \| gap-2xl \| gap-3xl` | `gap-sm` | Space between the dialog title and description. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Dialog.Title` and `Dialog.Description`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<header>`. |
 
 ## Dialog.Title
 
@@ -89,6 +94,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Heading text inside the dialog. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom title element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Dialog.Description
 
@@ -100,6 +106,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Explanatory text shown under the title. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom description element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Dialog.Body
 
@@ -108,6 +115,7 @@
 | `gap` | `gap-xs \| gap-sm \| gap-md \| gap-bs \| gap-lg \| gap-xl \| gap-2xl \| gap-3xl` | `gap-sm` | Vertical space between scrollable body blocks. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Main scrollable body content of the dialog. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Dialog.Footer
 
@@ -116,6 +124,7 @@
 | `gap` | `gap-xs \| gap-sm \| gap-md \| gap-bs \| gap-lg \| gap-xl \| gap-2xl \| gap-3xl` | `gap-sm` | Space between trailing footer action buttons. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Action buttons aligned at the bottom right. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<footer>`. |
 
 ## Dialog.Close
 
@@ -135,6 +144,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label or icon inside the close button. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom close button. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## createDialogController
 

@@ -21,6 +21,7 @@
 | `onclick` | `(event: MouseEvent) => unknown` | — | Click handler; returning a Promise locks the button until it settles. |
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Label and icons shown inside the button. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Button.Group
 
@@ -30,3 +31,4 @@
 | `gap` | `gap-xs \| gap-sm \| gap-md \| gap-bs \| gap-lg \| gap-xl \| gap-2xl \| gap-3xl` | `gap-sm` | Space between the grouped buttons. |
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | The buttons to group. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

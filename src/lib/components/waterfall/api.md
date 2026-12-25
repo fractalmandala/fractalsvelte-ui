@@ -20,6 +20,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the outer wrapper. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the wrapper. |
 | `children` | `Snippet \| undefined` | `—` | Custom body; when omitted renders the header and the bid/ask ladders. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Waterfall.Level
 
@@ -31,6 +32,7 @@
 | `index` | `number` | `0` | Stagger position written to `--i` for the `reveal` entrance delay. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Waterfall.Header
 
@@ -40,3 +42,4 @@
 | `sizeLabel` | `string` | `Size` | Right column caption. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the caption row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

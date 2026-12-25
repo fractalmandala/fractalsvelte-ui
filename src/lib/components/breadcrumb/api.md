@@ -22,6 +22,7 @@ button that reveals the collapsed middle of the trail.
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `<nav>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the `<nav>`, appended after the structural set. |
 | `children` | `Snippet` | — | The `Breadcrumb.Item` list. Rendered after the toggle and the `leading` slot, so DOM order is toggle → leading → crumbs, which is also registration order. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<nav>`. |
 
 ## Breadcrumb.Item
 
@@ -39,3 +40,4 @@ button that reveals the collapsed middle of the trail.
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the interactive face (`<a>` or `<button>`), not to the `<li>`. |
 | `class` | `ClassValue` | `—` | Extra classes appended to the crumb face, after the state classes so they win the cascade. |
 | `children` | `Snippet` | — | Content override inside the face. Falls back to `label`, then to `value`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<a>` or `<button>`. |

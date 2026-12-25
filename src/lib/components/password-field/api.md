@@ -20,6 +20,7 @@
 | `fieldClass` | `ClassValue` | `—` | Extra Fractalstyler classes on the outer field wrapper. |
 | `ref` | `HTMLInputElement \| null` | `null` | Bindable reference to the `<input>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the `<input>`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<input>`. |
 
 ## PasswordField.Toggle
 
@@ -30,3 +31,4 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the `<button>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the button. |
 | `children` | `Snippet` of `{ visible }` | `—` | Custom glyph override receiving the current reveal state. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |

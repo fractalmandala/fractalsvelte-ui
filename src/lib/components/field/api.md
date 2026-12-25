@@ -8,6 +8,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the field wrapper. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label, input, description, and error parts. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Field.Description
 
@@ -18,6 +19,7 @@
 | `ref` | `HTMLParagraphElement \| null` | `null` | Bindable reference to the paragraph. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Helper copy. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<p>`. |
 
 ## Field.Error
 
@@ -27,3 +29,4 @@
 | `ref` | `HTMLParagraphElement \| null` | `null` | Bindable reference to the error paragraph. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Error text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<p>`. |

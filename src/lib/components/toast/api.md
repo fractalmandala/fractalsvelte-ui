@@ -13,6 +13,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the region element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | `Toast.Stack` and any declarative `Toast.Item` elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Toast.Stack
 
@@ -22,6 +23,7 @@
 | `limit` | `number` | `5` | Maximum number of managed records rendered, newest kept. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Declarative `Toast.Item` elements rendered after the managed queue. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Toast.Item
 
@@ -47,6 +49,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the card element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Extra declarative content rendered under the description. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Toast.Title
 
@@ -56,6 +59,7 @@
 | `textColor` | `text-primary \| text-secondary \| text-muted \| text-inverse \| text-white \| text-black \| text-neutral \| text-info \| text-success \| text-warning \| text-danger` | `—` | Explicit colour override winning over the tone mapping. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Headline content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Toast.Description
 
@@ -64,6 +68,7 @@
 | `textColor` | `text-primary \| text-secondary \| text-muted \| text-inverse \| text-white \| text-black \| text-neutral \| text-info \| text-success \| text-warning \| text-danger` | `text-secondary` | Colour class applied to the description text. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Supporting text content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Toast.Action
 
@@ -84,6 +89,7 @@
 | `type` | `button \| submit \| reset` | `button` | Native HTML button type attribute. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Action button content after the optional label. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## Toast.Close
 
@@ -103,6 +109,7 @@
 | `type` | `button \| submit \| reset` | `button` | Native HTML button type attribute. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom close content replacing the default icon. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## Toast.Progress
 
@@ -111,6 +118,7 @@
 | `tone` | `neutral \| info \| success \| warning \| danger` | `—` | Fill colour of the countdown bar; defaults to the theme colour. |
 | `shape` | `rect \| mincurved \| modern \| curved \| round` | `round` | Corner radius preset of the bar and its fill. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## createToastController
 

@@ -20,6 +20,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ checked; indeterminate }]>` | `—` | Optional custom indicator content inside the checkbox. |
 | `child` | `Snippet<[{ props; checked; indeterminate }]>` | `—` | Escape hatch snippet to render a custom checkbox element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Checkbox.Group
 
@@ -37,6 +38,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Checkbox rows and optional `Checkbox.GroupLabel`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom group container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Checkbox.GroupLabel
 
@@ -48,3 +50,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Text content of the group label. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom group label element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

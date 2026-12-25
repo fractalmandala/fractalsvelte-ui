@@ -13,6 +13,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Collapsible.Trigger` and `Collapsible.Content`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom root container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Collapsible.Trigger
 
@@ -32,6 +33,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Trigger label and icon content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom trigger element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Collapsible.Content
 
@@ -44,3 +46,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Expandable content inside the collapsible panel. |
 | `child` | `Snippet<[{ props; open }]>` | `—` | Escape hatch snippet bypassing the default `.collapse` panel wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

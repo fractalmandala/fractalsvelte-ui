@@ -14,6 +14,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Avatar.Image` and `Avatar.Fallback` inside the avatar. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom avatar root. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Avatar.Image
 
@@ -24,6 +25,7 @@
 | `ref` | `HTMLImageElement \| null` | `null` | Bindable reference to the rendered `<img>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom image element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Avatar.Fallback
 
@@ -35,3 +37,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Initials or fallback icon shown while image is missing or loading. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom fallback element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

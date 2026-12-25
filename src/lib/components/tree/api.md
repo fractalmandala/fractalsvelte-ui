@@ -25,6 +25,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="tree"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Top-level `Tree.Item` nodes plus an optional `Tree.Empty` row. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Tree.Item
 
@@ -42,6 +43,7 @@
 | `rowClass` | `ClassValue` | `—` | Extra Fractalstyler classes on the visual row inside the treeitem. |
 | `groupClass` | `ClassValue` | `—` | Extra Fractalstyler classes on the `role="group"` wrapper of open children. |
 | `children` | `Snippet` | `—` | Nested `Tree.Item` nodes; passing children is what makes the node a branch. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Tree.Empty
 
@@ -54,3 +56,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the presentational empty row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom message body replacing `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

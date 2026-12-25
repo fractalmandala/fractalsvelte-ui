@@ -70,6 +70,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the drawer content element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Header, body, and footer sections rendered inside the sizing panel wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Drawer.Header
 

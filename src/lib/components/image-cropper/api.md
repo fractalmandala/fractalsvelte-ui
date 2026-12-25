@@ -17,6 +17,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the wrapper. |
 | `children` | `Snippet` | `—` | `Viewport` (and its `Image` / `Selection` parts), plus anything else. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## ImageCropper.Viewport
 

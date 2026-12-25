@@ -28,6 +28,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Label and start and end inputs. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet for a custom root element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DateRangeField.Label
 

@@ -17,6 +17,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `RadioGroup.Item` controls and their labels. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom radio group container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## RadioGroup.Item
 
@@ -29,3 +30,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ checked }]>` | `—` | Custom inner indicator overriding the default radio dot. |
 | `child` | `Snippet<[{ props; checked }]>` | `—` | Escape hatch snippet to render a custom radio item element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

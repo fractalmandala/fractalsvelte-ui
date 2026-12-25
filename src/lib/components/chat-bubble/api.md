@@ -16,6 +16,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the bubble row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Name, body, meta and action parts. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## ChatBubble.Avatar
 
@@ -31,6 +32,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference passed through to the avatar root. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom avatar content replacing the wrapped `Avatar` family. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## ChatBubble.Name
 
@@ -43,6 +45,7 @@
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the label. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label content overriding `name`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## ChatBubble.Body
 
@@ -57,6 +60,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the bubble surface. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Rich message content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## ChatBubble.Meta
 
@@ -71,6 +75,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the meta row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Extra inline meta content, such as an edited marker. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## ChatBubble.Actions
 
@@ -80,3 +85,4 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the action row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Action controls, usually ghost `Button.Root` icons. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

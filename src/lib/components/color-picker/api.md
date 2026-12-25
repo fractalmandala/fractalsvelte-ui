@@ -12,6 +12,7 @@
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the wrapper element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the wrapper. |
 | `children` | `Snippet` | `—` | `ColorPicker.Native` and `ColorPicker.Input` in any order. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## ColorPicker.Native
 
@@ -23,6 +24,7 @@
 | `label` | `string` | `Pick colour` | Accessible name exposed through `aria-label`. |
 | `ref` | `HTMLInputElement \| null` | `null` | Bindable reference to the native `<input type="color">`. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the input. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<input>`. |
 
 ## ColorPicker.Input
 
@@ -34,3 +36,4 @@
 | `fieldClass` | `ClassValue` | `—` | Extra Fractalstyler classes on the outer field wrapper. |
 | `ref` | `HTMLInputElement \| null` | `null` | Bindable reference to the hex `<input>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the hex `<input>` element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<input>`. |

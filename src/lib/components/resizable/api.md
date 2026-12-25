@@ -10,6 +10,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the split container element. |
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | `Resizable.Panel` and `Resizable.Handle` elements, interleaved. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Resizable.Panel
 
@@ -22,6 +23,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the pane element. |
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Pane content; add your own `box pad-md` wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Resizable.Handle
 
@@ -32,3 +34,4 @@
 | `textColor` | `TextColor` | `text-muted` | Colour token for the grip icon. |
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the handle element. |
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

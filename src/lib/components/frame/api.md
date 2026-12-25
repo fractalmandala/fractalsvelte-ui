@@ -15,6 +15,7 @@ carry `aspect-ratio`, `overflow: hidden` and `position: relative`, so clipping i
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the frame box. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the box, added last. |
 | `children` | `Snippet` | `—` | Frame content, typically `Frame.Media` then `Frame.Caption`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Frame.Media
 
@@ -23,6 +24,7 @@ carry `aspect-ratio`, `overflow: hidden` and `position: relative`, so clipping i
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the media region. |
 | `class` | `ClassValue` | `—` | Extra classes on the media region, added last. |
 | `children` | `Snippet` | `—` | Image or media placed in the growable, `position: relative` area. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Frame.Caption
 
@@ -36,3 +38,4 @@ carry `aspect-ratio`, `overflow: hidden` and `position: relative`, so clipping i
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the caption element. |
 | `class` | `ClassValue` | `—` | Extra classes on the caption, added last. |
 | `children` | `Snippet` | `—` | Extra caption content appended after `title` and `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

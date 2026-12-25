@@ -14,3 +14,4 @@
 | `fieldClass` | `ClassValue` | `—` | Extra classes on the outer field wrapper. |
 | `ref` | `HTMLInputElement \| null` | `null` | Bindable reference to the `<input>` element. |
 | `class` | `ClassValue` | `—` | Extra classes on the `<input>` element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<input>`. |

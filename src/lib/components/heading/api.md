@@ -13,3 +13,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the rendered heading element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Heading text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

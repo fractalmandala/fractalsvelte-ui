@@ -15,6 +15,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the shell element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Shell parts in document order: `Header`, `Body`, `Footer`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## AppShell.Header
 
@@ -30,6 +31,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `header` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Header content; the recipe already distributes it edge to edge. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<header>`. |
 
 ## AppShell.Body
 
@@ -40,6 +42,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the body row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `AppShell.Sidebar`, `AppShell.Main` and a second trailing `AppShell.Sidebar`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## AppShell.Sidebar
 
@@ -55,6 +58,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `aside` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Rail content, stacked as a column. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<aside>`. |
 
 ## AppShell.Main
 
@@ -69,6 +73,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `main` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Page content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<main>`. |
 
 ## AppShell.Footer
 
@@ -84,3 +89,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `footer` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Footer content; the recipe distributes it edge to edge. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<footer>`. |

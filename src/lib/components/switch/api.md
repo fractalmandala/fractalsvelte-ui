@@ -14,6 +14,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ checked }]>` | `—` | Custom inner content overriding the default `Switch.Thumb`. |
 | `child` | `Snippet<[{ props; checked }]>` | `—` | Escape hatch snippet to render a custom switch element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Switch.Thumb
 
@@ -23,3 +24,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ checked }]>` | `—` | Optional content rendered inside the sliding thumb. |
 | `child` | `Snippet<[{ props; checked }]>` | `—` | Escape hatch snippet to render a custom thumb element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

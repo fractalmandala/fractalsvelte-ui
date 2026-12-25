@@ -20,6 +20,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the wrapper element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | The parts: `Display`, `Field`, `Actions`, `Message`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## InlineEdit.Display
 
@@ -36,6 +37,7 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the display button. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom face content replacing the plain text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>` or `<span>`. |
 
 ## InlineEdit.Field
 
@@ -70,6 +72,7 @@
 | `icon` | `true \| false` | `true` | Leading glyph per button; the save glyph becomes a spinner while pending. |
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the actions row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## InlineEdit.Message
 
@@ -81,3 +84,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the message element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom message body replacing the derived text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

@@ -25,6 +25,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the wrapper div carrying the anchor variables. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the wrapper. |
 | `children` | `Snippet` | `—` | `MentionInput.Field`, `MentionInput.Popup` and any static decoration. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## MentionInput.Field
 
@@ -50,6 +51,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="listbox"` panel. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `MentionInput.Item` rows and the optional `MentionInput.Empty`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## MentionInput.Item
 
@@ -66,6 +68,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="option"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ highlighted }]>` | `—` | Custom label body replacing the default text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## MentionInput.Empty
 
@@ -78,3 +81,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the presentation row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom body replacing the `text` message. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

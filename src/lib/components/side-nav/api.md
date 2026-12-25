@@ -17,6 +17,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `<nav>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `SideNav.Item`, `SideNav.Group` and `SideNav.Separator` rows. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<nav>`. |
 
 ## SideNav.Item
 
@@ -35,6 +36,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the rendered `<a>` or `<button>`. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom item body replacing `label`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<a>` or `<button>`. |
 
 ## SideNav.Group
 
@@ -44,6 +46,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="group"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | The grouped `SideNav.Item` rows, or a `SideNav.GroupHeading` plus rows. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## SideNav.GroupHeading
 
@@ -54,6 +57,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the heading paragraph. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Heading text; renders nothing while the rail is collapsed. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<p>`. |
 
 ## SideNav.Separator
 
@@ -62,3 +66,4 @@
 | `spacing` | `mx-xs \| mx-sm \| mx-md` | `mx-sm` | Horizontal inset of the rule inside the rail padding. |
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the presentational rule element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

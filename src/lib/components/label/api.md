@@ -11,3 +11,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label content rendered inside the element. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom element with label attributes. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

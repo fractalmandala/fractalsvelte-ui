@@ -15,3 +15,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Quoted content, rendered below the `quote` paragraph. |
 | `authorSnippet` | `Snippet` | `—` | Custom attribution row; replaces the `author` and `citation` strings. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<blockquote>`. |

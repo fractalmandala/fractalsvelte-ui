@@ -16,6 +16,7 @@
 | `ref` | `HTMLInputElement \| null` | `null` | Bindable reference to the hidden native `<input type="file">`. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the wrapper. |
 | `children` | `Snippet` | `—` | Dropzone, items and any other upload content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## FileUpload.Dropzone
 
@@ -27,6 +28,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the dropzone element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the dropzone. |
 | `children` | `Snippet` | `—` | Custom content replacing the default icon, label and hint. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## FileUpload.Item
 
@@ -37,3 +39,4 @@
 | `onRemove` | `(file: File) => void` | `—` | Custom removal callback; defaults to deleting the file from the root list. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the item row element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the row. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

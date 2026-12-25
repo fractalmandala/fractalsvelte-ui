@@ -20,6 +20,7 @@
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the outer wrapper element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the wrapper. |
 | `children` | `Snippet` | `—` | `Autocomplete.Input` plus the `Portal` subtree. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## Autocomplete.Input
 
@@ -38,6 +39,7 @@
 | `oninput` | `(event: Event) => void` | `—` | Runs after the typed text is mirrored to `Autocomplete.Root`. |
 | `ref` | `HTMLInputElement \| null` | `null` | Bindable reference to the `<input>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the `<input>` element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Autocomplete.Empty
 
@@ -46,6 +48,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the empty-state row element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Message shown when the filtered suggestion list is empty. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Autocomplete.Portal
 

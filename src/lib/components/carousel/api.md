@@ -14,6 +14,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the region element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Carousel.Track` plus optional `Carousel.Previous`, `Carousel.Next` and `Carousel.Pips`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Carousel.Track
 
@@ -26,6 +27,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the scrollable reel element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | The `Carousel.Slide` elements, laid out in one horizontal reel. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Carousel.Slide
 
@@ -36,6 +38,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the slide element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Slide content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Carousel.Previous
 
@@ -54,6 +57,7 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the button element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom button content replacing the default chevron icon. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## Carousel.Next
 
@@ -72,6 +76,7 @@
 | `ref` | `HTMLButtonElement \| null` | `null` | Bindable reference to the button element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom button content replacing the default chevron icon. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## Carousel.Pips
 
@@ -81,3 +86,4 @@
 | `textSize` | `text-xs \| text-sm \| text-md \| text-bs \| text-lg \| text-xl \| text-2xl \| text-3xl` | `text-md` | Font size step scaling the em-based dot and pip size. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the pip row element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

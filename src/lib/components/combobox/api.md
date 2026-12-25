@@ -17,6 +17,7 @@
 | `onValueChange` | `(value: string \| string[]) => void` | `—` | Called when the selected value or array changes. |
 | `onOpenChange` | `(open: boolean) => void` | `—` | Called when the dropdown opens or closes. |
 | `children` | `Snippet` | `—` | `Combobox.Input`, `Combobox.Trigger`, and `Combobox.Portal` subtree. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Combobox.Input
 
@@ -30,6 +31,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `<input>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom combobox input. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Combobox.Trigger
 
@@ -49,6 +51,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom icon or label replacing the default `luChevronsUpDown`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom toggle triggers. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Combobox.Portal
 
@@ -146,3 +149,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom arrow graphic replacing the default SVG polygon. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom arrows. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

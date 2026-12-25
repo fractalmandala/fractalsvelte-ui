@@ -46,6 +46,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Trigger button content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to attach tooltip listeners onto custom buttons. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Tooltip.Portal
 
@@ -54,6 +55,7 @@
 | `to` | `Element \| string` | `document.body` | Target DOM element or selector where portal content mounts. |
 | `disabled` | `true \| false` | `false` | Renders tooltip content inline instead of inside a portal when true. |
 | `children` | `Snippet` | `—` | `Tooltip.Content` element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Tooltip.Content
 
@@ -72,6 +74,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ open }]>` | `—` | Tooltip text and optional `Tooltip.Arrow`. |
 | `child` | `Snippet<[{ props; wrapperProps; open }]>` | `—` | Escape hatch snippet to render a custom floating container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Tooltip.Arrow
 
@@ -84,3 +87,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom arrow graphic replacing the default SVG polygon. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom arrow element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

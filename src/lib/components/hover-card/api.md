@@ -26,6 +26,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Inline trigger label content. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom trigger element, such as an anchor. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## HoverCard.Portal
 
@@ -34,6 +35,7 @@
 | `to` | `Element \| string` | `document.body` | Target DOM element or selector where portal content mounts. |
 | `disabled` | `true \| false` | `false` | Renders the card inline instead of inside a portal when true. |
 | `children` | `Snippet` | `—` | `HoverCard.Content` element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## HoverCard.Content
 
@@ -52,6 +54,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Card body content and optional `HoverCard.Arrow` and `HoverCard.Close`. |
 | `child` | `Snippet<[{ props; wrapperProps; open }]>` | `—` | Escape hatch snippet to render a custom floating container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## HoverCard.Arrow
 
@@ -64,6 +67,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom arrow graphic replacing the default SVG polygon. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom arrow element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## HoverCard.Close
 
@@ -83,3 +87,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Label or icon inside the close control. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom close element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

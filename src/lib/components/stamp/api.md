@@ -18,6 +18,7 @@
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the stamp element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom body replacing `text`; turns the stamp into a pill by default. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## Stamp.Frame
 
@@ -30,3 +31,4 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the host box. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Host content, plus the `position`-pinned `Stamp.Root` elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

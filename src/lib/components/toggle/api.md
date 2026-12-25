@@ -20,3 +20,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[{ pressed }]>` | `—` | Label and icon content inside the toggle. |
 | `child` | `Snippet<[{ props; pressed }]>` | `—` | Escape hatch snippet to render a custom toggle element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

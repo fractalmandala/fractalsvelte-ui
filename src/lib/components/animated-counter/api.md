@@ -35,6 +35,7 @@ accessible text is always the settled value, never a frame.
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the wrapper, which is also the element the enter observer watches. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the wrapper, added last. |
 | `children` | `Snippet<[AnimatedCounterState]>` | — | Custom layout; receives the settled text, trend, delta, running and armed flags. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## AnimatedCounter.Value
 
@@ -49,6 +50,7 @@ accessible text is always the settled value, never a frame.
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the value element. |
 | `class` | `ClassValue` | `—` | Extra classes on the value element. |
 | `children` | `Snippet<[AnimatedCounterValueState]>` | — | Visible content override, receiving the displayed and settled strings. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## AnimatedCounter.Digits
 
@@ -58,6 +60,7 @@ accessible text is always the settled value, never a frame.
 | `enter` | `reveal \| plain` | — | Overrides the root's `enter` mode for this run of glyphs. |
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the digits container. |
 | `class` | `ClassValue` | `—` | Extra classes on the container. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## AnimatedCounter.Trend
 
@@ -71,3 +74,4 @@ accessible text is always the settled value, never a frame.
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the trend element. |
 | `class` | `ClassValue` | `—` | Extra classes on the trend element. |
 | `children` | `Snippet<[AnimatedCounterTrendState]>` | — | Content override, receiving the trend, the raw delta and the formatted delta. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |

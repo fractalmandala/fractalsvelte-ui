@@ -14,3 +14,4 @@
 | `fieldClass` | `ClassValue` | `—` | Extra classes on the outer field wrapper. |
 | `ref` | `HTMLTextAreaElement \| null` | `null` | Bindable reference to the `<textarea>`. |
 | `class` | `ClassValue` | `—` | Extra classes on the `<textarea>`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<textarea>`. |

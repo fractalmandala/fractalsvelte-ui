@@ -10,3 +10,4 @@
 | `skipDelayDuration` | `number` | `300` | Grace window in milliseconds when moving between tooltip triggers. |
 | `disableHoverableContent` | `true \| false` | `false` | Closes tooltips immediately when moving the pointer over tooltip content. |
 | `children` | `Snippet` | `—` | Application subtree wrapped by the provider. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

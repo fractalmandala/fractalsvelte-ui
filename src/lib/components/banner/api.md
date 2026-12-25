@@ -22,6 +22,7 @@ Distinct from `Alert` (an inline message block) and `Toast` (a transient floatin
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the strip div. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the strip, added last. |
 | `children` | `Snippet` | — | Strip body, normally `Banner.Media` + `Banner.Content` + `Banner.Actions`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Banner.Media
 
@@ -32,6 +33,7 @@ Distinct from `Alert` (an inline message block) and `Toast` (a transient floatin
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the media wrapper div. |
 | `class` | `ClassValue` | `—` | Extra classes on the wrapper, added last. |
 | `children` | `Snippet` | — | Render override replacing the glyph entirely (avatar, badge, custom element). |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Banner.Content
 
@@ -41,6 +43,7 @@ Distinct from `Alert` (an inline message block) and `Toast` (a transient floatin
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the content column. |
 | `class` | `ClassValue` | `—` | Extra classes on the column, added last. |
 | `children` | `Snippet` | — | Body copy below the title, typically a `<p>`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Banner.Actions
 
@@ -49,3 +52,4 @@ Distinct from `Alert` (an inline message block) and `Toast` (a transient floatin
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the actions row. |
 | `class` | `ClassValue` | `—` | Extra classes on the row, added last. |
 | `children` | `Snippet` | — | Buttons and links for the strip; the row wraps and shrinks as a block on narrow widths. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

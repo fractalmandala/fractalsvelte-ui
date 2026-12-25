@@ -35,3 +35,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the segment. |
 | `children` | `Snippet<[{ pressed }]>` | `—` | Label and icon content of the segment. |
 | `child` | `Snippet<[{ props; pressed }]>` | `—` | Escape hatch snippet to render a custom segment element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

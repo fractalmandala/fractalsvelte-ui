@@ -10,3 +10,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Media or layout content sized inside the locked aspect frame. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom aspect-ratio element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

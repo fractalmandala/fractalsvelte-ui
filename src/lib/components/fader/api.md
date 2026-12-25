@@ -23,6 +23,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the fader root. |
 | `children` | `Snippet` | `—` | Custom content replacing the default `Track`/`Fill`/`Thumb`/`Scale` composition. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes merged last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Fader.Track
 

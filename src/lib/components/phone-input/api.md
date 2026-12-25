@@ -31,3 +31,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the tel input. |
 | `fieldClass` | `ClassValue` | `—` | Extra Fractalstyler classes on the framed field row. |
 | `wrapperClass` | `ClassValue` | `—` | Extra Fractalstyler classes on the outer stack (label + field + picker + hint). |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<input>`. |

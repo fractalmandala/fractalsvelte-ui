@@ -9,6 +9,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `role="list"` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `SwipeActions.Row` items. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<ul>`. |
 
 ## SwipeActions.Row
 
@@ -25,6 +26,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `li` clip element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last on the `li`. |
 | `children` | `Snippet` | `—` | Row content; anything interactive inside is ignored by the swipe gesture. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<li>`. |
 
 `SwipeAction` (array entry): `label` (string), `onSelect` (callback), `tone`
 (`neutral | accent | info | success | warning | danger`, default `neutral`), `icon` (optional `Snippet`),

@@ -13,6 +13,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `<section>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Card content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<section>`. |
 
 ## Card.Title
 
@@ -23,6 +24,7 @@
 | `ref` | `HTMLHeadingElement \| null` | `null` | Bindable reference to the heading. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Heading text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<h3>`. |
 
 ## Card.Description
 
@@ -33,6 +35,7 @@
 | `ref` | `HTMLParagraphElement \| null` | `null` | Bindable reference to the paragraph. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Supporting copy. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<p>`. |
 
 ## Card.Footer
 
@@ -42,3 +45,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `<footer>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Footer actions or metadata. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<footer>`. |

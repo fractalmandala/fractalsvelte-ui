@@ -14,6 +14,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `NavigationMenu.List` and `NavigationMenu.Viewport` children. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom root `<nav>` element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## NavigationMenu.Sub
 
@@ -26,6 +27,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Nested list, items, and links. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom sub-menu containers. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## NavigationMenu.List
 
@@ -36,6 +38,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `NavigationMenu.Item` entries. |
 | `child` | `Snippet<[{ props; wrapperProps }]>` | `—` | Escape hatch snippet forwarding required `wrapperProps`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## NavigationMenu.Item
 
@@ -47,6 +50,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Trigger` + `Content` pair or a direct `NavigationMenu.Link`. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom `<li>` items. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## NavigationMenu.Trigger
 
@@ -66,6 +70,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Trigger label text. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet replacing the default chevron trigger layout. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## NavigationMenu.Content
 
@@ -79,6 +84,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Navigation links and descriptions rendered inside the viewport. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom panel containers. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## NavigationMenu.Link
 
@@ -93,6 +99,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Link title and optional description. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom link elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## NavigationMenu.Viewport
 
@@ -105,6 +112,7 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional fallback viewport contents; active `Content` portals automatically. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom viewport shells. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## NavigationMenu.Indicator
 
@@ -115,3 +123,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional indicator visual markup aligned under the active trigger. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet for custom indicator elements. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

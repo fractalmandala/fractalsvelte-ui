@@ -29,6 +29,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the group element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `ThemeSwitch.Option` buttons. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## ThemeSwitch.Option
 
@@ -53,6 +54,7 @@
 | `onclick` | `(event: MouseEvent) => void` | `—` | Called before the selection is applied; `preventDefault()` cancels it. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[active: boolean]>` | `—` | Custom option body, given whether this option is current. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |
 
 ## ThemeSwitch.Toggle
 
@@ -77,3 +79,4 @@
 | `onclick` | `(event: MouseEvent) => void` | `—` | Called before cycling; `preventDefault()` cancels it. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet<[mode: ThemeMode]>` | `—` | Custom button body, given the current mode. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<button>`. |

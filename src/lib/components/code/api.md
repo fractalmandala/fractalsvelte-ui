@@ -13,3 +13,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `<code>` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | The code fragment. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<code>`. |

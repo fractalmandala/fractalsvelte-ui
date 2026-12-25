@@ -23,6 +23,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the figure element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Series parts and `Graphs.Axis` drawn inside the figure. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Graphs.Bars
 
@@ -38,6 +39,7 @@
 | `label` | `string` | `Bar series` | Accessible name of the series group. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the series container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Graphs.Stacked
 
@@ -53,6 +55,7 @@
 | `label` | `string` | `Stacked series` | Accessible name of the stacked group. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Graphs.Spark
 
@@ -68,6 +71,7 @@
 | `label` | `string` | `Sparkline` | Accessible name used in the image label of the tick row. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the tick row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Graphs.Bullet
 
@@ -83,6 +87,7 @@
 | `label` | `string` | `Bullet series` | Accessible name of the bullet group. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Graphs.Gauge
 
@@ -98,6 +103,7 @@
 | `label` | `string` | `Gauge set` | Accessible name of the gauge group. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Graphs.Axis
 
@@ -107,6 +113,7 @@
 | `format` | `(value: number) => string` | root `format` | Per-axis override of the value formatter. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the axis row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Graphs.Legend
 
@@ -117,3 +124,4 @@
 | `label` | `string` | `Series legend` | Accessible name of the legend list. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the legend container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

@@ -13,6 +13,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the surface element. |
 | `children` | `Snippet` | `—` | `Before`, `After`, `Divider`, and `Handle` parts. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## BeforeAfter.Before
 

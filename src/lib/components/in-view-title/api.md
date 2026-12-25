@@ -15,6 +15,7 @@
 | `id` | `string \| undefined` | `—` | Forwarded to the title element, e.g. for `aria-labelledby`. |
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the title element the observer watches. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the title element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## InViewTitle.Segment
 
@@ -25,3 +26,4 @@
 | `inView` | `boolean \| undefined` | `—` | Overrides the revealed state inherited from `InViewTitle.Root`, so a hand-built sequence can be stepped from the outside. |
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the clip wrapper (the animated span is its child). |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the clip wrapper. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |

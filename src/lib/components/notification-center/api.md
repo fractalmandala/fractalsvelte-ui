@@ -16,6 +16,7 @@
 | `ref` | `HTMLSpanElement \| null` | `null` | Bindable reference to the wrapper element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Trigger, Portal and panel parts. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<span>`. |
 
 ## NotificationCenter.Trigger
 
@@ -71,3 +72,4 @@
 | `unreadMarker` | `boolean` | `true` | Renders the leading dot on unread entries. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the scrollable list container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

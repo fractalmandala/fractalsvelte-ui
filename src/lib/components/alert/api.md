@@ -14,6 +14,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the container. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Alert parts and body content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Alert.Title
 
@@ -24,6 +25,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the title element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Title text. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<strong>`. |
 
 ## Alert.Description
 
@@ -34,3 +36,4 @@
 | `ref` | `HTMLParagraphElement \| null` | `null` | Bindable reference to the paragraph. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Description content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<p>`. |

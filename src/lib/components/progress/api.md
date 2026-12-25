@@ -14,3 +14,4 @@
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Optional custom indicator content overriding the default bar. |
 | `child` | `Snippet<[{ props }]>` | `—` | Escape hatch snippet to render a custom progressbar element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |

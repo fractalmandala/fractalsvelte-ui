@@ -11,6 +11,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the grid div element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Grid cells; wrap children in `Grid.Cell` to span tracks. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Grid.Cell
 
@@ -22,3 +23,4 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the cell div element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Cell content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

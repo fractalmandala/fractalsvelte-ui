@@ -20,6 +20,7 @@
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the outer wrapper. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the wrapper. |
 | `children` | `Snippet \| undefined` | `—` | Custom body; when omitted renders a default `Waveform.Bars`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Waveform.Bars
 
@@ -28,6 +29,7 @@
 | `size` | `h-xs \| h-sm \| h-md \| h-bs \| h-lg \| h-xl \| h-2xl \| h-3xl` | `h-lg` | Height step of the bars row; read from `Waveform.Root` when nested. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the bars row. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |
 
 ## Waveform.Time
 
@@ -37,3 +39,4 @@
 | `textSize` | `text-xs \| text-sm \| text-md \| text-bs \| text-lg \| text-xl \| text-2xl \| text-3xl` | `text-xs` | Font size of the readout. |
 | `ref` | `HTMLDivElement \| null` | `null` | Bindable reference to the readout. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

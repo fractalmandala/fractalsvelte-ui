@@ -16,6 +16,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `ol` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | `Timeline.Item` entries, in the order they should be numbered. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<ol>`. |
 
 ## Timeline.Item
 
@@ -31,6 +32,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `li` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes on the list item. |
 | `children` | `Snippet<[{ index; total; current; ordinal }]>` | `—` | Body content after the shortcut rows; typically `Timeline.Content` panels. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<li>`. |
 
 ## Timeline.Date
 
@@ -45,6 +47,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `time` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom content replacing `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<time>`. |
 
 ## Timeline.Title
 
@@ -59,6 +62,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the heading element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom content replacing `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## Timeline.Description
 
@@ -71,6 +75,7 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the `p` element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Custom content replacing `text`. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<p>`. |
 
 ## Timeline.Content
 
@@ -83,3 +88,4 @@
 | `ref` | `HTMLElement \| null` | `null` | Bindable reference to the panel element. |
 | `class` | `ClassValue` | `—` | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | `—` | Anything that belongs to the event: diffs, avatars, buttons, code. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the rendered `<div>`. |

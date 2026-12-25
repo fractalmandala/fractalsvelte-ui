@@ -39,6 +39,7 @@
 | `closeOnDateSelect` | `true \| false` | `true` | Closes the popover after a date is picked. |
 | `initialFocus` | `true \| false` | `false` | Focuses a day when the popover first opens. |
 | `children` | `Snippet` | — | Label, input, trigger and content. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DatePicker.Label
 
@@ -91,6 +92,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Optional label replacing the default calendar icon. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet for a custom button element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DatePicker.Portal
 
@@ -158,6 +160,7 @@
 | `class` | `ClassValue` | — | Extra Fractalstyler classes added last. |
 | `children` | `Snippet` | — | Header and month grids; receives { months, weekdays }. |
 | `child` | `Snippet<[{ props }]>` | — | Escape hatch snippet to render a custom element. |
+| `restProps` | HTML attributes | `—` | Unlisted attributes such as `id`, `name`, `aria-*`, `data-*` and `placeholder` spread onto the element this part renders. |
 
 ## DatePicker.Header
 
