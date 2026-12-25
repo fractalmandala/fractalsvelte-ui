@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/table/api.md?raw';
 	import comments from '../../../lib/components/table/comments.md?raw';
+	import demos from '../../../lib/components/table/demos.md?raw';
 
 	const ROWS = [
 		{ role: 'Design lead', name: 'Ava Chen', sessions: '128', trend: '+12%' },
@@ -19,7 +20,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic" title="Basic" description="A header row of scoped th cells over data cells." align="top">
+	<PreviewStage demo="basic" demos={demos} title="Basic" description="A header row of scoped th cells over data cells." align="top">
 		<div class="wfull min0">
 			<Table.Root>
 				<Table.Head>
@@ -42,7 +43,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="striped" title="Striped" description="Alternating body rows with one row marked selected." align="top">
+	<PreviewStage demo="striped" demos={demos} title="Striped" description="Alternating body rows with one row marked selected." align="top">
 		<div class="wfull min0">
 			<Table.Root striped>
 				<Table.Head>
@@ -65,7 +66,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="alignment" title="Alignment" description="Start, centre and end aligned columns with a row-header first cell." align="top">
+	<PreviewStage demo="alignment" demos={demos} title="Alignment" description="Start, centre and end aligned columns with a row-header first cell." align="top">
 		<div class="wfull min0">
 			<Table.Root surface="outlined">
 				<Table.Head>
@@ -88,7 +89,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="caption" title="Caption" description="A captioned table and a full-span empty-state cell in a second table." align="top">
+	<PreviewStage demo="caption" demos={demos} title="Caption" description="A captioned table and a full-span empty-state cell in a second table." align="top">
 		<div class="box gap-lg wfull min0">
 			<Table.Root>
 				<Table.Caption>Weekly activity per team member.</Table.Caption>

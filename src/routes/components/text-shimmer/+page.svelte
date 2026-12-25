@@ -10,6 +10,7 @@ import {
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/text-shimmer/api.md?raw';
 	import comments from '../../../lib/components/text-shimmer/comments.md?raw';
+	import demos from '../../../lib/components/text-shimmer/demos.md?raw';
 
 	const SKELETON_WIDTHS = ['width-md', 'width-lg', 'width-sm'] as const;
 
@@ -43,6 +44,7 @@ import {
 
 	<PreviewStage
 		demo="status"
+		demos={demos}
 		title="Working"
 		description="The band unmounts when active is false, so an idle label costs nothing and stops repainting."
 		align="top"
@@ -61,6 +63,7 @@ import {
 
 	<PreviewStage
 		demo="layers"
+		demos={demos}
 		title="Band layer"
 		description="above sweeps the highlight over the glyphs; behind keeps the letterforms clean and glides under them."
 		align="top"
@@ -81,6 +84,7 @@ import {
 
 	<PreviewStage
 		demo="live"
+		demos={demos}
 		title="Live region"
 		description="role=status announces each new message; the sweep only says the wait is still happening."
 		align="top"
@@ -103,6 +107,7 @@ import {
 
 	<PreviewStage
 		demo="compose"
+		demos={demos}
 		title="Sweep on custom content"
 		description="TextShimmer.Sweep is public: wrap anything in a relative box and the band rides across it."
 		align="top"

@@ -9,6 +9,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/navigation-menu/api.md?raw';
 	import comments from '../../../lib/components/navigation-menu/comments.md?raw';
+	import demos from '../../../lib/components/navigation-menu/demos.md?raw';
 
 	let activeDirect = $state('overview');
 	let controlledValue = $state('');
@@ -27,6 +28,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="site-header"
+		demos={demos}
 		title="Site Header"
 		description="Hover or click top-level triggers to open rich dropdown panels inside a non-shifting viewport."
 		stageHeight="sm"
@@ -110,6 +112,7 @@
 
 	<PreviewStage
 		demo="surfaces"
+		demos={demos}
 		title="Viewport Surfaces"
 		description="Switch the floating NavigationMenu.Viewport surface treatment cleanly across all four recipes."
 		stageHeight="sm"
@@ -149,6 +152,7 @@
 
 	<PreviewStage
 		demo="direct-links-and-active"
+		demos={demos}
 		title="Direct Links & Active State"
 		description="Standalone NavigationMenu.Link items showing aria-current active background styling."
 		align="top"
@@ -183,6 +187,7 @@
 
 	<PreviewStage
 		demo="controlled"
+		demos={demos}
 		title="Controlled Navigation"
 		description="Programmatically switch open panels or close the viewport using bind:value."
 		stageHeight="sm"

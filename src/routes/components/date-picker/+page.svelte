@@ -17,6 +17,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/date-picker/api.md?raw';
 	import comments from '../../../lib/components/date-picker/comments.md?raw';
+	import demos from '../../../lib/components/date-picker/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -25,7 +26,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic" title="Basic" description="Open the calendar from the trigger; picking a date closes it." align="top">
+	<PreviewStage demo="basic" demos={demos} title="Basic" description="Open the calendar from the trigger; picking a date closes it." align="top">
 		<div class="box gap-md">
 			<DatePicker.Root bind:value={basic} placeholder={new CalendarDate(2026, 11, 1)} >
 				<div class="box gap-sm">
@@ -51,7 +52,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="month-year-navigation" title="Month And Year Navigation" description="Month and year dropdowns inside the popover calendar." align="top">
+	<PreviewStage demo="month-year-navigation" demos={demos} title="Month And Year Navigation" description="Month and year dropdowns inside the popover calendar." align="top">
 		<div class="box gap-md">
 			<DatePicker.Root bind:value={navigation} placeholder={new CalendarDate(2026, 11, 1)} >
 				<div class="box gap-sm">
@@ -77,7 +78,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="constraints-and-unavailable" title="Constraints And Unavailable" description="Bounds, disabled weekends and an unavailable day." align="top">
+	<PreviewStage demo="constraints-and-unavailable" demos={demos} title="Constraints And Unavailable" description="Bounds, disabled weekends and an unavailable day." align="top">
 		<div class="box gap-md">
 			<DatePicker.Root bind:value={bounded} placeholder={new CalendarDate(2026, 11, 1)} minValue={new CalendarDate(2026, 11, 5)} maxValue={new CalendarDate(2027, 2, 20)} isDateDisabled={(date) => isWeekend(date, 'en-US')} isDateUnavailable={(date) => date.day === 13}>
 				<div class="box gap-sm">
@@ -103,7 +104,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="surfaces" title="Surfaces" description="Elevated, paneled and glass popover surfaces." align="top">
+	<PreviewStage demo="surfaces" demos={demos} title="Surfaces" description="Elevated, paneled and glass popover surfaces." align="top">
 		<div class="row wrap gap-lg">
 			{#each SURFACES as surface (surface)}
 				<DatePicker.Root bind:value={surfaced} placeholder={new CalendarDate(2026, 11, 1)} >

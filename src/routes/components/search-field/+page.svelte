@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/search-field/api.md?raw';
 	import comments from '../../../lib/components/search-field/comments.md?raw';
+	import demos from '../../../lib/components/search-field/demos.md?raw';
 
 	let query = $state('');
 	let loadingQuery = $state('bits');
@@ -41,6 +42,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="Type to bind a value; the clear button appears while the field has text."
 		align="top"
@@ -58,6 +60,7 @@
 
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="States"
 		description="Loading spinner, disabled field, and invalid border."
 		align="top"
@@ -76,6 +79,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes & Shortcut"
 		description="Height rungs h-md to h-xl; idle empty fields can hint a shortcut key."
 		align="top"
@@ -89,6 +93,7 @@
 
 	<PreviewStage
 		demo="submit"
+		demos={demos}
 		title="Submit"
 		description="Press Enter to push the current value into the event log."
 		align="top"

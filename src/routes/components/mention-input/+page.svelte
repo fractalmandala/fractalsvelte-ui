@@ -10,6 +10,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/mention-input/api.md?raw';
 	import comments from '../../../lib/components/mention-input/comments.md?raw';
+	import demos from '../../../lib/components/mention-input/demos.md?raw';
 
 	interface Person {
 		handle: string;
@@ -96,6 +97,7 @@
 	{/snippet}
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Team Mentions"
 		description="Type @ and keep typing a name; the popup filters the roster by the bindable query, Enter or click inserts @Full Name, Escape dismisses and ArrowUp/Down walk the list."
 		align="top"
@@ -130,6 +132,7 @@
 
 	<PreviewStage
 		demo="symbols"
+		demos={demos}
 		title="Multiple Trigger Symbols"
 		description="symbols={['@', ':']} arms two triggers on one field; onQueryChange reports which symbol opened the popup and the page swaps the option source accordingly."
 		align="top"
@@ -163,6 +166,7 @@
 
 	<PreviewStage
 		demo="multiline"
+		demos={demos}
 		title="Multiline Composer"
 		description="multiline roots scan per line: Enter accepts the highlighted mention while Shift+Enter writes a newline, and a line break ends any trigger."
 		align="top"
@@ -186,6 +190,7 @@
 
 	<PreviewStage
 		demo="custom-rows"
+		demos={demos}
 		title="Custom Option Rows"
 		description="leading initials, trailing hint text and the children slot on MentionInput.Item; hover and keyboard highlight share the same row state."
 		align="top"
@@ -222,6 +227,7 @@
 
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="Empty, Disabled and Placement"
 		description="showWhenEmpty keeps the popup open with MentionInput.Empty; a disabled root freezes the field; placement='top' opens the panel above the caret."
 		align="top"

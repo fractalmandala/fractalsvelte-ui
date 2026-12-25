@@ -9,6 +9,7 @@
 	} from '@fractaldesign/fractalsvelte-ui/graphs';
 	import api from '../../../lib/components/graphs/api.md?raw';
 	import comments from '../../../lib/components/graphs/comments.md?raw';
+	import demos from '../../../lib/components/graphs/demos.md?raw';
 	import ApiReference from '../../../workbench/ApiReference.svelte';
 	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
@@ -125,6 +126,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="columns"
+		demos={demos}
 		title="Column Series"
 		description="Selectable columns in a figure frame with an auto domain, a value axis and a live highlight readout."
 		align="top"
@@ -145,6 +147,7 @@
 
 	<PreviewStage
 		demo="bars"
+		demos={demos}
 		title="Horizontal Bars"
 		description="The same Bars part flipped by the root orientation: one row per region, bars grow from the label and carry the measured value."
 		align="top"
@@ -156,6 +159,7 @@
 
 	<PreviewStage
 		demo="stacked"
+		demos={demos}
 		title="Stacked Rows"
 		description="Parts-of-a-whole rows normalized per row, tone-cycled segments, one accented segment and a shared legend."
 		align="top"
@@ -170,6 +174,7 @@
 
 	<PreviewStage
 		demo="sparkline"
+		demos={demos}
 		title="Sparkline Cards"
 		description="Three self-normalizing sparks; the tick ridge fuses into a slope and the footer prints the latest value with a first-to-last delta."
 		align="top"
@@ -186,6 +191,7 @@
 
 	<PreviewStage
 		demo="bullet"
+		demos={demos}
 		title="Bullet Ranges"
 		description="Qualitative zones painted as dim bands, the value solid over them, and the monthly target as a thumb marker."
 		align="top"
@@ -199,6 +205,7 @@
 
 	<PreviewStage
 		demo="gauges"
+		demos={demos}
 		title="Ring Gauges And Dials"
 		description="Full-turn rings per SLO plus one 270-degree dial starting at 135 degrees, each sized through --size and tinted through tone."
 		align="top"

@@ -17,6 +17,8 @@ if (!fs.existsSync(registryPath)) {
 }
 const { registry, aliasToFamily, dropped } = await import(registryPath);
 
+const { demo_snippets } = await import(path.join(SRC_DIR, 'workbench/demo-snippets.ts'));
+
 const familyDirs = fs.existsSync(COMPONENTS_DIR)
 	? fs.readdirSync(COMPONENTS_DIR, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)
 	: [];
@@ -350,7 +352,8 @@ if (fs.existsSync(COMPONENTS_DIR)) {
 			errors.push(`[api] ${name} demo page must import ${name}/api.md?raw and render <ApiReference />`);
 		}
 		if (fs.existsSync(demosFile)) {
-			const wanted = [...fs.readFileSync(demosFile, 'utf8').matchAll(/^- `([a-z0-9-]+)`/gm)].map((m) => m[1]);
+			const demosSource = fs.readFileSync(demosFile, 'utf8');
+			const wanted = [...demosSource.matchAll(/^- `([a-z0-9-]+)`/gm)].map((m) => m[1]);
 			const shown = [...page.matchAll(/\bdemo="([a-z0-9-]+)"/g)].map((m) => m[1]);
 			if (wanted.length === 0) errors.push(`[demos] ${name}/demos.md lists no demos`);
 			for (const id of wanted) {
@@ -358,6 +361,19 @@ if (fs.existsSync(COMPONENTS_DIR)) {
 			}
 			for (const id of shown) {
 				if (!wanted.includes(id)) errors.push(`[demos] ${name} demo page shows "${id}" which is not in demos.md`);
+			}
+
+			const snippets: Map<string, string> = demo_snippets(demosSource);
+			for (const id of wanted) {
+				if (!snippets.get(id)) {
+					errors.push(`[usage] ${name}/demos.md has no fenced usage snippet for "${id}"`);
+				}
+			}
+			for (const id of snippets.keys()) {
+				if (!wanted.includes(id)) errors.push(`[usage] ${name}/demos.md snippets an unknown demo "${id}"`);
+			}
+			if (!page.includes(`/${name}/demos.md?raw`) || !page.includes('demos={demos}')) {
+				errors.push(`[usage] ${name} demo page must import demos.md?raw and pass demos={demos} to each stage`);
 			}
 		}
 	}
@@ -402,6 +418,6 @@ if (errors.length > 0) {
 	process.exit(1);
 }
 
-console.log(`✓ fractalsvelte-ui gate passed — zero CSS, classes verified, subpaths valid, no comments, api.md and demos.md complete.`);
+console.log(`✓ fractalsvelte-ui gate passed — zero CSS, classes verified, subpaths valid, no comments, api.md, demos.md, comments.md and a usage snippet per demo.`);
 console.log(`  registry: ${registry.length - pendingDom.length}/${registry.length} families implemented, ${pendingDom.length} pending.`);
 if (pendingDom.length) console.log(`  pending: ${pendingDom.join(' ')}`);

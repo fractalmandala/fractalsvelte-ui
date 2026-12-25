@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/blockquote/api.md?raw';
 	import comments from '../../../lib/components/blockquote/comments.md?raw';
+	import demos from '../../../lib/components/blockquote/demos.md?raw';
 
 	const RULES: readonly BlockquoteBorder[] = [
 		'border-strong',
@@ -44,14 +45,14 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="quote" title="Quote" description="The shortest form: a quotation with an author and a citation." align="top">
+	<PreviewStage demo="quote" demos={demos} title="Quote" description="The shortest form: a quotation with an author and a citation." align="top">
 		<div class="box gap-md wfull">
 			<Blockquote.Root quote={QUOTE} author={AUTHOR} citation={CITATION} />
 			<Blockquote.Root quote={QUOTE} author={AUTHOR} citation={CITATION} icon={false} />
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="rules" title="Rules" description="The left rule at every weight, ending with none." align="top">
+	<PreviewStage demo="rules" demos={demos} title="Rules" description="The left rule at every weight, ending with none." align="top">
 		<div class="box gap-md wfull">
 			{#each RULES as border (border)}
 				<Blockquote.Root {border} quote={LONG} author={AUTHOR} />
@@ -59,7 +60,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="accent" title="Accent" description="Glyph colour steps and a swap of the glyph itself." align="top">
+	<PreviewStage demo="accent" demos={demos} title="Accent" description="Glyph colour steps and a swap of the glyph itself." align="top">
 		<div class="box gap-md wfull">
 			{#each ACCENTS as accent (accent)}
 				<Blockquote.Root {accent} quote={QUOTE} author={AUTHOR} />
@@ -68,7 +69,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="rich" title="Rich" description="Children and an authorSnippet replacing the plain strings." align="top">
+	<PreviewStage demo="rich" demos={demos} title="Rich" description="Children and an authorSnippet replacing the plain strings." align="top">
 		<div class="box gap-md wfull">
 			<Blockquote.Root author={AUTHOR}>
 				<p class="text-primary lh15">{LONG}</p>

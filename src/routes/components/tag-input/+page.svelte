@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/tag-input/api.md?raw';
 	import comments from '../../../lib/components/tag-input/comments.md?raw';
+	import demos from '../../../lib/components/tag-input/demos.md?raw';
 
 	const TONE_ROWS: readonly { tone: Tone; tags: string[] }[] = [
 		{ tone: 'neutral', tags: ['neutral'] },
@@ -33,6 +34,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="Enter or comma commits the draft; Backspace selects then removes the last tag."
 		align="top"
@@ -50,6 +52,7 @@
 
 	<PreviewStage
 		demo="limits"
+		demos={demos}
 		title="Max And Duplicates"
 		description="max caps the count at three; duplicate typing selects the existing chip instead."
 		align="top"
@@ -70,6 +73,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="The same tag chip rendered across the five semantic tones."
 		align="top"
@@ -87,6 +91,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Field frame height from h-md to h-xl; chips keep their own compact rung."
 		align="top"
@@ -100,6 +105,7 @@
 
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="Disabled And Invalid"
 		description="A locked field that cannot be edited, and an invalid field flagged for the screen reader."
 		align="top"

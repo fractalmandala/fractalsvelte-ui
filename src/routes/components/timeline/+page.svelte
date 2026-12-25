@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/timeline/api.md?raw';
 	import comments from '../../../lib/components/timeline/comments.md?raw';
+	import demos from '../../../lib/components/timeline/demos.md?raw';
 
 	let activity = $state<string[]>([]);
 
@@ -35,6 +36,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="vertical"
+		demos={demos}
 		title="Vertical"
 		description="Default ruled column with dot markers, tone accents, a current event and mono timestamps."
 		align="top"
@@ -81,6 +83,7 @@
 
 	<PreviewStage
 		demo="numbered"
+		demos={demos}
 		title="Numbered & Dense"
 		description="Numbered ordinal beads with dense copy, a dashed connector and a tighter rhythm."
 		align="top"
@@ -108,6 +111,7 @@
 
 	<PreviewStage
 		demo="horizontal"
+		demos={demos}
 		title="Horizontal"
 		description="Same events along a wrapping row, where the connector runs between beads."
 		align="top"
@@ -133,6 +137,7 @@
 
 	<PreviewStage
 		demo="cards"
+		demos={demos}
 		title="Content Panels"
 		description="Timeline.Content panels with explicit date, title and description rows plus a custom marker snippet."
 		align="top"

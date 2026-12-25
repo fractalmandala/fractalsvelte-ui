@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/xypad/api.md?raw';
 	import comments from '../../../lib/components/xypad/comments.md?raw';
+	import demos from '../../../lib/components/xypad/demos.md?raw';
 
 	let free = $state<XYPadValue>({ x: 0.35, y: 0.6 });
 	let snapped = $state<XYPadValue>({ x: 0.5, y: 0.5 });
@@ -53,6 +54,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic Pad"
 		description="Click or drag anywhere to place the point; arrow keys step one axis at a time."
 	>
@@ -75,6 +77,7 @@
 
 	<PreviewStage
 		demo="grid-snapping"
+		demos={demos}
 		title="Grid & Snapping"
 		description="Divisions draw a hairline grid and snap the point to its intersections."
 	>
@@ -92,6 +95,7 @@
 
 	<PreviewStage
 		demo="origins"
+		demos={demos}
 		title="Y Origins"
 		description="Identical values drawn from a bottom-left origin and a top-left origin."
 	>
@@ -103,6 +107,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Six edge-length presets and one explicit pixel length."
 	>
@@ -116,6 +121,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="The point fill follows the same tone tokens as the rest of the library."
 	>
@@ -131,6 +137,7 @@
 
 	<PreviewStage
 		demo="composed-parts"
+		demos={demos}
 		title="Composed Parts"
 		description="Grid, crosshair and thumb are separate parts, so the surface can be rebuilt."
 	>
@@ -149,6 +156,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="A locked pad keeps its position but drops out of the tab order."
 	>

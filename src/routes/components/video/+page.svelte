@@ -5,7 +5,8 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/video/api.md?raw';
 	import comments from '../../../lib/components/video/comments.md?raw';
-	import type { VideoFrame } from '../../../lib/components/video/index.js';
+	import demos from '../../../lib/components/video/demos.md?raw';
+	import type { VideoFrame } from '@fractaldesign/fractalsvelte-ui/video';
 
 	const CLIP = 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4';
 	const POSTER = '/avatar-demo.png';
@@ -22,6 +23,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="A 16-9 player with the built-in play, time, seek, and mute overlay."
 		align="top"
@@ -33,6 +35,7 @@
 
 	<PreviewStage
 		demo="frames"
+		demos={demos}
 		title="Aspect Frames"
 		description="The same source cropped into the 4-3, 1-1, and 3-4 frames."
 		align="top"
@@ -49,6 +52,7 @@
 
 	<PreviewStage
 		demo="cards"
+		demos={demos}
 		title="Title And Caption"
 		description="A square video card with a heading and a caption line."
 		align="top"
@@ -69,6 +73,7 @@
 
 	<PreviewStage
 		demo="native"
+		demos={demos}
 		title="Native Controls"
 		description="Browser controls with the overlay disabled."
 		align="top"

@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/kbd/api.md?raw';
 	import comments from '../../../lib/components/kbd/comments.md?raw';
+	import demos from '../../../lib/components/kbd/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -13,7 +14,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="shortcuts" title="Shortcuts" description="Modifier combinations and standalone keys." align="top">
+	<PreviewStage demo="shortcuts" demos={demos} title="Shortcuts" description="Modifier combinations and standalone keys." align="top">
 		<div class="row wrap xcenter ycenter gap-md">
 			<span class="row ycenter gap-xs"><Kbd.Root>⌘</Kbd.Root><Kbd.Root>K</Kbd.Root></span>
 			<span class="row ycenter gap-xs"><Kbd.Root>⇧</Kbd.Root><Kbd.Root>⌘</Kbd.Root><Kbd.Root>P</Kbd.Root></span>
@@ -21,7 +22,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="sizes" title="Sizes" description="Keycap height rungs." align="top">
+	<PreviewStage demo="sizes" demos={demos} title="Sizes" description="Keycap height rungs." align="top">
 		<div class="row wrap xcenter ycenter gap-md">
 			<Kbd.Root size="h-xs">⌘1</Kbd.Root>
 			<Kbd.Root size="h-sm">⌘2</Kbd.Root>

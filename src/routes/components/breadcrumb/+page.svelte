@@ -19,6 +19,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/breadcrumb/api.md?raw';
 	import comments from '../../../lib/components/breadcrumb/comments.md?raw';
+	import demos from '../../../lib/components/breadcrumb/demos.md?raw';
 
 	type Crumb = { id: string; label: string; href: string };
 
@@ -170,6 +171,7 @@
 
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Plain Trail"
 		description="Four anchors inside a labelled nav. Nothing is configured: the last crumb resolves aria-current on its own, every other crumb is a live link, and the chevron separator is skipped on the first one."
 		align="top"
@@ -189,6 +191,7 @@
 
 	<PreviewStage
 		demo="separators"
+		demos={demos}
 		title="Separators and Spacing"
 		description="A trail-wide dot separator, one crumb overriding it with a slash, and the spacing step cycling through the closed BREADCRUMB_SEPARATOR_SPACINGS set. All three are aria-hidden decoration."
 		align="top"
@@ -216,6 +219,7 @@
 
 	<PreviewStage
 		demo="collapsing"
+		demos={demos}
 		title="Collapsed Middle"
 		description="Eight crumbs against a budget of four: the root crumb and the tail survive, everything between them hides behind the ellipsis disclosure, which is the first child of the list."
 		align="top"
@@ -238,6 +242,7 @@
 
 	<PreviewStage
 		demo="controlled"
+		demos={demos}
 		title="Externally Controlled"
 		description="The page owns bind:expanded and maxItems, so collapsing can be re-armed after the toggle fires. Both onExpandedChange and onKeydown land in the event log; the root forwards keys without claiming them."
 		align="top"
@@ -267,6 +272,7 @@
 
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="Disabled, Truncated, Current"
 		description="A disabled crumb keeps its place but loses pointer events, a truncated crumb ellipsizes once a width class caps it, per-crumb leading glyphs sit inside the face, and a current crumb can still be a real link."
 		align="top"
@@ -294,6 +300,7 @@
 
 	<PreviewStage
 		demo="composition"
+		demos={demos}
 		title="Slots and Sizes"
 		description="The root leading slot prefixes the list, children replaces a crumb face wholesale, and textSize on the nav scales the whole trail from one prop."
 		align="top"

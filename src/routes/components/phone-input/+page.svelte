@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/phone-input/api.md?raw';
 	import comments from '../../../lib/components/phone-input/comments.md?raw';
+	import demos from '../../../lib/components/phone-input/demos.md?raw';
 
 	let basic = $state('');
 	let basicDetails = $state<PhoneInputDetails | null>(null);
@@ -36,6 +37,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="Type or paste; the readout mirrors the bound E.164 value and the parsed status."
 		align="top"
@@ -57,6 +59,7 @@
 
 	<PreviewStage
 		demo="country-scoping"
+		demos={demos}
 		title="Country Scoping"
 		description="countries restricts the picker pool; preferredCountries seeds the Suggested section."
 		align="top"
@@ -76,6 +79,7 @@
 
 	<PreviewStage
 		demo="validation"
+		demos={demos}
 		title="Validation"
 		description="Built-in digit-length copy on blur, and an externally supplied error that overrides it."
 		align="top"
@@ -99,6 +103,7 @@
 
 	<PreviewStage
 		demo="form-submit"
+		demos={demos}
 		title="Form Submit"
 		description="The hidden name input posts E.164; the visible field keeps national formatting."
 		align="top"

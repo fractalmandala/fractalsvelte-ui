@@ -15,6 +15,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/popover/api.md?raw';
 	import comments from '../../../lib/components/popover/comments.md?raw';
+	import demos from '../../../lib/components/popover/demos.md?raw';
 
 	const DEMO_WIDTHS: readonly Width[] = ['width-xs', 'width-sm', 'width-md'];
 
@@ -34,6 +35,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="interactive"
+		demos={demos}
 		title="Interactive Controls"
 		description="Anchored settings popover containing interactive switches, arrow, and close controls."
 		align="top"
@@ -81,6 +83,7 @@
 
 	<PreviewStage
 		demo="sides-and-align"
+		demos={demos}
 		title="Sides & Alignment"
 		description="Open popovers across all four anchor sides and start, center, or end alignment."
 		align="top"
@@ -122,6 +125,7 @@
 
 	<PreviewStage
 		demo="surfaces-and-widths"
+		demos={demos}
 		title="Surfaces & Widths"
 		description="Compare overlay surfaces and self-indicative width-* rungs inside floating cards."
 		align="top"
@@ -165,6 +169,7 @@
 
 	<PreviewStage
 		demo="hover-and-controlled"
+		demos={demos}
 		title="Hover Trigger & Controlled"
 		description="Compare openOnHover pointer activation with controlled bind:open state."
 		align="top"

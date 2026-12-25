@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/toggle/api.md?raw';
 	import comments from '../../../lib/components/toggle/comments.md?raw';
+	import demos from '../../../lib/components/toggle/demos.md?raw';
 
 	let unpressed = $state(false);
 	let pressed = $state(true);
@@ -26,6 +27,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="States"
 		description="Interactive off and pressed toggles beside disabled off and disabled pressed states."
 		align="top"
@@ -44,6 +46,7 @@
 
 	<PreviewStage
 		demo="variants"
+		demos={demos}
 		title="Variants"
 		description="All 11 variants shown as toggle buttons."
 		align="top"
@@ -64,6 +67,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Every height step from h-xs to h-3xl."
 		align="top"
@@ -77,6 +81,7 @@
 
 	<PreviewStage
 		demo="shapes"
+		demos={demos}
 		title="Shapes"
 		description="Every corner radius preset from rect to round."
 		align="top"
@@ -90,6 +95,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="All 5 status tones: neutral, info, success, warning, and danger."
 		align="top"
@@ -103,6 +109,7 @@
 
 	<PreviewStage
 		demo="icon-only"
+		demos={demos}
 		title="Icon-Only Formatting Controls"
 		description="Compact square iconOnly toggle buttons across sizes."
 		align="top"

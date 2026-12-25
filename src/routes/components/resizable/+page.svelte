@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/resizable/api.md?raw';
 	import comments from '../../../lib/components/resizable/comments.md?raw';
+	import demos from '../../../lib/components/resizable/demos.md?raw';
 
 	let boundSizes = $state<number[]>([]);
 	let logs = $state<string[]>([]);
@@ -25,6 +26,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="two-pane"
+		demos={demos}
 		title="Two Panes"
 		description="Drag the grip handle sideways or focus it and press the arrow keys."
 		align="top"
@@ -49,6 +51,7 @@
 
 	<PreviewStage
 		demo="three-pane"
+		demos={demos}
 		title="Three Panes, Min & Max"
 		description="Sidebar capped at 30 percent, centre clamped to a 40–60 window."
 		align="top"
@@ -72,6 +75,7 @@
 
 	<PreviewStage
 		demo="vertical-stack"
+		demos={demos}
 		title="Vertical Stack"
 		description="Stacked panes; the handle moves up and down with the arrow keys."
 		align="top"
@@ -92,6 +96,7 @@
 
 	<PreviewStage
 		demo="sizes-readout"
+		demos={demos}
 		title="Bound Sizes & Events"
 		description="The bindable sizes array and onResize callback track every user change."
 		align="top"

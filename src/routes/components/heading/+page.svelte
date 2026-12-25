@@ -11,6 +11,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/heading/api.md?raw';
 	import comments from '../../../lib/components/heading/comments.md?raw';
+	import demos from '../../../lib/components/heading/demos.md?raw';
 
 	const LEVELS: readonly HeadingLevel[] = [1, 2, 3, 4, 5, 6];
 	const SIZES: readonly HeadingTextSize[] = ['text-md', 'text-xl', 'text-3xl', 'text-5xl'];
@@ -24,7 +25,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="levels" title="Levels" description="Every level and the native tag it renders." align="top">
+	<PreviewStage demo="levels" demos={demos} title="Levels" description="Every level and the native tag it renders." align="top">
 		<div class="box gap-md wfull">
 			{#each LEVELS as level (level)}
 				<div class="row wrap ybot gap-md min0">
@@ -35,7 +36,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="scale" title="Visual scale" description="size moves the look without moving the tag." align="top">
+	<PreviewStage demo="scale" demos={demos} title="Visual scale" description="size moves the look without moving the tag." align="top">
 		<div class="box gap-md wfull">
 			{#each LEVELS as level (level)}
 				<div class="row wrap ybot gap-md min0">
@@ -46,7 +47,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="overrides" title="Overrides" description="Explicit textSize, weight and tracking replace the per-level defaults." align="top">
+	<PreviewStage demo="overrides" demos={demos} title="Overrides" description="Explicit textSize, weight and tracking replace the per-level defaults." align="top">
 		<div class="box gap-lg wfull">
 			<div class="box gap-sm wfull">
 				{#each SIZES as textSize (textSize)}
@@ -68,7 +69,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="eyebrow" title="Eyebrow" description="A small visual level, wide tracking and uppercase through class." align="top">
+	<PreviewStage demo="eyebrow" demos={demos} title="Eyebrow" description="A small visual level, wide tracking and uppercase through class." align="top">
 		<div class="box gap-sm wfull">
 			<Heading.Root level={2} size={6} tracking="ls-wide-xl" class="tt-u text-secondary">
 				Release notes

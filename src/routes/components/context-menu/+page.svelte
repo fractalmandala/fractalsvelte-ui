@@ -13,6 +13,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/context-menu/api.md?raw';
 	import comments from '../../../lib/components/context-menu/comments.md?raw';
+	import demos from '../../../lib/components/context-menu/demos.md?raw';
 
 	let lastCommand = $state('Right-click target above');
 	let snapGrid = $state(true);
@@ -31,6 +32,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="canvas-actions"
+		demos={demos}
 		title="Canvas Actions"
 		description="Right-click anywhere inside the dashed surface to trigger contextual clipboard operations."
 		align="top"
@@ -74,6 +76,7 @@
 
 	<PreviewStage
 		demo="checkbox-and-radio"
+		demos={demos}
 		title="Checkbox & Radio Items"
 		description="Stateful toggles and zoom preset radio options triggered via right-click."
 		align="top"
@@ -112,6 +115,7 @@
 
 	<PreviewStage
 		demo="submenus"
+		demos={demos}
 		title="Submenus"
 		description="Cascading arrangement options inside a pointer-triggered context menu."
 		align="top"
@@ -151,6 +155,7 @@
 
 	<PreviewStage
 		demo="surfaces"
+		demos={demos}
 		title="Surfaces"
 		description="Right-click each tile to compare all four Fractalstyler overlay surfaces."
 		align="top"

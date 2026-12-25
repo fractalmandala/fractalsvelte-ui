@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/slider/api.md?raw';
 	import comments from '../../../lib/components/slider/comments.md?raw';
+	import demos from '../../../lib/components/slider/demos.md?raw';
 
 	let singleValue = $state(42);
 	let rangeValues = $state<number[]>([25, 75]);
@@ -25,6 +26,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="single"
+		demos={demos}
 		title="Single Value"
 		description="Draggable single-thumb slider with arrow-key stepping and live readout."
 		align="top"
@@ -40,6 +42,7 @@
 
 	<PreviewStage
 		demo="range"
+		demos={demos}
 		title="Range Selection"
 		description="Multiple-thumb slider controlling minimum and maximum bounds together."
 		align="top"
@@ -57,6 +60,7 @@
 
 	<PreviewStage
 		demo="steps-and-ticks"
+		demos={demos}
 		title="Steps, Ticks & Labels"
 		description="Custom child parts adding snap ticks, tick labels, and a live thumb readout."
 		align="top"
@@ -90,6 +94,7 @@
 
 	<PreviewStage
 		demo="orientations"
+		demos={demos}
 		title="Orientations"
 		description="Horizontal and vertical sliders shown simultaneously."
 		align="top"
@@ -116,6 +121,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="All five status tones applied to the filled range bar."
 		align="top"
@@ -132,6 +138,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Enabled slider compared with a locked disabled slider."
 		align="top"

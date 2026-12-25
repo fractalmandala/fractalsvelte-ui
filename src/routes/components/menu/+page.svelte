@@ -19,6 +19,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/menu/api.md?raw';
 	import comments from '../../../lib/components/menu/comments.md?raw';
+	import demos from '../../../lib/components/menu/demos.md?raw';
 
 	const DEMO_WIDTHS: readonly Width[] = ['width-xs', 'width-sm', 'width-md'];
 
@@ -46,6 +47,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="action-list"
+		demos={demos}
 		title="Action List"
 		description="Grouped items with leading icons, shortcut hints, separators, and a destructive tone item."
 		align="top"
@@ -109,6 +111,7 @@
 
 	<PreviewStage
 		demo="checkbox-and-radio"
+		demos={demos}
 		title="Checkbox & Radio Items"
 		description="Persistent checkbox toggles and mutually exclusive radio groups sharing one menu."
 		align="top"
@@ -157,6 +160,7 @@
 
 	<PreviewStage
 		demo="submenus"
+		demos={demos}
 		title="Cascading Submenus"
 		description="Nested Sub parts opened by pointer hover or ArrowRight on the sub trigger."
 		align="top"
@@ -215,6 +219,7 @@
 
 	<PreviewStage
 		demo="surfaces-and-widths"
+		demos={demos}
 		title="Surfaces & Widths"
 		description="Overlay surfaces and width-* panel rungs on the same item list."
 		align="top"
@@ -260,6 +265,7 @@
 
 	<PreviewStage
 		demo="icon-only-trigger"
+		demos={demos}
 		title="Icon-Only Trigger & Controlled Open"
 		description="Compact square trigger with bind:open state and an event readout."
 		align="top"

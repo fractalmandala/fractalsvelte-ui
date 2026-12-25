@@ -17,6 +17,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/date-range-picker/api.md?raw';
 	import comments from '../../../lib/components/date-range-picker/comments.md?raw';
+	import demos from '../../../lib/components/date-range-picker/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -25,7 +26,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic-range" title="Basic Range" description="Open the calendar and pick a start then end date." align="top">
+	<PreviewStage demo="basic-range" demos={demos} title="Basic Range" description="Open the calendar and pick a start then end date." align="top">
 		<div class="box gap-md">
 			<DateRangePicker.Root bind:value={basic} placeholder={new CalendarDate(2026, 11, 1)} >
 				<DateRangePicker.Label>Trip</DateRangePicker.Label>
@@ -57,7 +58,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="two-month-booking" title="Two Month Booking" description="Two paged months with earlier dates disabled." align="top">
+	<PreviewStage demo="two-month-booking" demos={demos} title="Two Month Booking" description="Two paged months with earlier dates disabled." align="top">
 		<div class="box gap-md">
 			<DateRangePicker.Root bind:value={booking} placeholder={new CalendarDate(2026, 11, 1)} numberOfMonths={2} pagedNavigation minValue={new CalendarDate(2026, 11, 5)}>
 				<DateRangePicker.Label>Booking</DateRangePicker.Label>
@@ -89,7 +90,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="surfaces" title="Surfaces" description="Elevated, paneled and glass popover surfaces." align="top">
+	<PreviewStage demo="surfaces" demos={demos} title="Surfaces" description="Elevated, paneled and glass popover surfaces." align="top">
 		<div class="row wrap gap-lg">
 			{#each SURFACES as surface (surface)}
 				<DateRangePicker.Root bind:value={surfaced} placeholder={new CalendarDate(2026, 11, 1)} >

@@ -11,6 +11,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/banner/api.md?raw';
 	import comments from '../../../lib/components/banner/comments.md?raw';
+	import demos from '../../../lib/components/banner/demos.md?raw';
 
 	const TONE_TITLES: Record<BannerTone, string> = {
 		neutral: 'Workspace in read-only preview',
@@ -59,6 +60,7 @@
 
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Plain Strip"
 		description="Media, a titled content column, default info tone and modern shape — the minimal page-level notice."
 		align="top"
@@ -73,6 +75,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="All Five Tones"
 		description="The closed tone vocabulary: neutral rides the panel surface, the four semantic tones fill with an inverse foreground, each with its mapped glyph."
 		align="top"
@@ -89,6 +92,7 @@
 
 	<PreviewStage
 		demo="dismissible"
+		demos={demos}
 		title="Dismissable Strip"
 		description="The built-in close button or Escape (focus inside the strip) flips the bindable open state; every write lands in the event log."
 		align="top"
@@ -130,6 +134,7 @@
 
 	<PreviewStage
 		demo="sticky"
+		demos={demos}
 		title="Sticky Page-Top Strip"
 		description="A sticky neutral strip heads a scroll region with long body copy, showing the z-sticky channel keeping it above the content it scrolls over."
 		align="top"
@@ -157,6 +162,7 @@
 
 	<PreviewStage
 		demo="actions"
+		demos={demos}
 		title="Action Row"
 		description="Success tone at large density; the actions column wraps as one block and carries a themed primary next to a quiet link."
 		align="top"
@@ -187,6 +193,7 @@
 
 	<PreviewStage
 		demo="custom-media"
+		demos={demos}
 		title="Custom Leading And Glyph"
 		description="The leading slot replaces the glyph column's lead position with a tag, while Media keeps a custom icon and a tone override for the glyph only."
 		align="top"

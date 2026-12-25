@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/stack/api.md?raw';
 	import comments from '../../../lib/components/stack/comments.md?raw';
+	import demos from '../../../lib/components/stack/demos.md?raw';
 
 	const ALIGNS: readonly Align[] = ['start', 'center', 'end'];
 	const JUSTIFIES: readonly StackJustify[] = ['start', 'center', 'end', 'between', 'around'];
@@ -18,7 +19,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="directions" title="Directions" description="The same three blocks stacked horizontally and vertically." align="top">
+	<PreviewStage demo="directions" demos={demos} title="Directions" description="The same three blocks stacked horizontally and vertically." align="top">
 		<div class="box gap-lg wfull">
 			<Stack.Root orientation="horizontal" gap="gap-sm">
 				<div class="elevated modern pad-md text-sm">One</div>
@@ -33,7 +34,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="alignment" title="Alignment" description="Cross-axis align steps, then main-axis justify distribution." align="top">
+	<PreviewStage demo="alignment" demos={demos} title="Alignment" description="Cross-axis align steps, then main-axis justify distribution." align="top">
 		<div class="box gap-lg wfull">
 			{#each ALIGNS as align (align)}
 				<Stack.Root orientation="horizontal" {align} gap="gap-sm">
@@ -51,7 +52,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="wrapping" title="Wrapping" description="A wrapping horizontal row folding onto extra lines as space runs out." align="top">
+	<PreviewStage demo="wrapping" demos={demos} title="Wrapping" description="A wrapping horizontal row folding onto extra lines as space runs out." align="top">
 		<Stack.Root orientation="horizontal" wrap gap="gap-sm">
 			<div class="elevated modern pad-md text-sm">Alpha</div>
 			<div class="elevated modern pad-md text-sm">Beta</div>

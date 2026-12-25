@@ -2,9 +2,10 @@
 	import ApiReference from '../../../workbench/ApiReference.svelte';
 	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
-	import { InlineEdit, type InlineEditPhase } from '../../../lib/components/inline-edit/index.js';
+	import { InlineEdit, type InlineEditPhase } from '@fractaldesign/fractalsvelte-ui/inline-edit';
 	import api from '../../../lib/components/inline-edit/api.md?raw';
 	import comments from '../../../lib/components/inline-edit/comments.md?raw';
+	import demos from '../../../lib/components/inline-edit/demos.md?raw';
 
 	let title = $state('Fracoder shell');
 	let titleEditing = $state(false);
@@ -70,6 +71,7 @@
 
 	<PreviewStage
 		demo="title"
+		demos={demos}
 		title="Click, Enter or F2"
 		description="The face is a button, so Tab reaches it and Enter or Space opens it with the whole value selected while a click puts the caret at the end. Enter and blur commit, Escape cancels, and the Actions row mirrors both."
 		align="top"
@@ -98,6 +100,7 @@
 
 	<PreviewStage
 		demo="async"
+		demos={demos}
 		title="Promise Saves"
 		description="onSave returns a promise, so the face closes into a saving state that blocks re-entry until it settles. Type the word reject anywhere in the draft and commit to watch the value roll back."
 		align="top"
@@ -124,6 +127,7 @@
 
 	<PreviewStage
 		demo="validate"
+		demos={demos}
 		title="Validation Holds The Field"
 		description="A draft that fails validate() never leaves the field: it is marked aria-invalid, the message row turns into an alert, and focus is pulled back even when you click away."
 		align="top"
@@ -149,6 +153,7 @@
 
 	<PreviewStage
 		demo="multiline"
+		demos={demos}
 		title="Multiline &amp; Read-only"
 		description="multiline moves the field to Textarea.Root, where Shift+Enter breaks a line and Enter still commits. The second value is editable={false}, so its face is inert text."
 		align="top"

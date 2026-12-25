@@ -13,6 +13,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/tree/api.md?raw';
 	import comments from '../../../lib/components/tree/comments.md?raw';
+	import demos from '../../../lib/components/tree/demos.md?raw';
 
 	interface TreeNode {
 		value: string;
@@ -120,6 +121,7 @@
 
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Single Selection"
 		description="Right and Left arrows expand or collapse, Up and Down walk the visible rows, Enter selects, and only the active row holds a tab stop."
 		align="top"
@@ -148,6 +150,7 @@
 
 	<PreviewStage
 		demo="multiple"
+		demos={demos}
 		title="Multiple Selection"
 		description="Arrows move focus without changing the selection; Ctrl or Cmd click toggles, Shift click ranges, Ctrl+A takes every visible node."
 		align="top"
@@ -174,6 +177,7 @@
 
 	<PreviewStage
 		demo="indent-rungs"
+		demos={demos}
 		title="Indent Rungs"
 		description="Depth comes from the `pl-*` spacing utility applied to each open group, never from inline styles."
 		align="top"
@@ -197,6 +201,7 @@
 
 	<PreviewStage
 		demo="rows-and-icons"
+		demos={demos}
 		title="Row Slots"
 		description="`leading` swaps folder glyphs as branches open, `trailing` reports child counts and file sizes."
 		align="top"
@@ -211,6 +216,7 @@
 
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="Disabled, Seeded & Empty"
 		description="A locked tree, a tree with one disabled branch and a seeded open row, and an empty tree falling back to Tree.Empty."
 		align="top"

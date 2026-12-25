@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/toggle-group/api.md?raw';
 	import comments from '../../../lib/components/toggle-group/comments.md?raw';
+	import demos from '../../../lib/components/toggle-group/demos.md?raw';
 
 	const FORMAT_OPTIONS = ['bold', 'italic', 'underline'] as const;
 
@@ -27,6 +28,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="single"
+		demos={demos}
 		title="Single Selection"
 		description="Setting type='single' enforces at most one active button at a time."
 		align="top"
@@ -49,6 +51,7 @@
 
 	<PreviewStage
 		demo="multiple"
+		demos={demos}
 		title="Multiple Selection"
 		description="Setting type='multiple' shares a string[] selection across buttons and actions."
 		align="top"
@@ -93,6 +96,7 @@
 
 	<PreviewStage
 		demo="orientations"
+		demos={demos}
 		title="Orientations"
 		description="Horizontal and vertical toggle groups shown side by side."
 		align="top"
@@ -120,6 +124,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Disabling the whole toggle group compared with disabling a single item."
 		align="top"

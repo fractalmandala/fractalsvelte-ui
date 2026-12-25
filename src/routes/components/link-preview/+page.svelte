@@ -12,6 +12,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/link-preview/api.md?raw';
 	import comments from '../../../lib/components/link-preview/comments.md?raw';
+	import demos from '../../../lib/components/link-preview/demos.md?raw';
 
 	const DEMO_WIDTHS: readonly Width[] = ['width-xs', 'width-sm', 'width-md'];
 
@@ -28,6 +29,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="inline-card"
+		demos={demos}
 		title="Inline Rich Cards"
 		description="Hover or focus inline links inside copy to reveal a profile or package preview card."
 		align="top"
@@ -80,6 +82,7 @@
 
 	<PreviewStage
 		demo="sides"
+		demos={demos}
 		title="Sides"
 		description="Preview cards positioned across top, right, bottom, and left anchor sides."
 		align="top"
@@ -104,6 +107,7 @@
 
 	<PreviewStage
 		demo="surfaces-and-widths"
+		demos={demos}
 		title="Surfaces & Widths"
 		description="Overlay surfaces and width-* rungs applied to preview cards."
 		align="top"
@@ -147,6 +151,7 @@
 
 	<PreviewStage
 		demo="controlled"
+		demos={demos}
 		title="Controlled Preview"
 		description="Programmatically open and close a link preview card using bind:open."
 		align="top"

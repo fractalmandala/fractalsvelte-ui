@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/text-reveal/api.md?raw';
 	import comments from '../../../lib/components/text-reveal/comments.md?raw';
+	import demos from '../../../lib/components/text-reveal/demos.md?raw';
 
 	const HEADLINE = 'Type that arrives\nword by word\nout of its own line box.';
 	const LETTERS = 'Assembling letters';
@@ -45,6 +46,7 @@
 
 	<PreviewStage
 		demo="headline"
+		demos={demos}
 		title="Headline"
 		description="Each line is a flex row of clipped word segments; the running index keeps the stagger continuous across the break."
 		align="top"
@@ -57,6 +59,7 @@
 
 	<PreviewStage
 		demo="characters"
+		demos={demos}
 		title="Characters"
 		description="unit char assembles the line letter by letter; the field rewrites the copy and only the changed positions replay."
 		align="top"
@@ -79,6 +82,7 @@
 
 	<PreviewStage
 		demo="enters"
+		demos={demos}
 		title="Enter origins"
 		description="One copy rendered through every enter class the motion vocabulary ships."
 		align="top"
@@ -108,6 +112,7 @@
 
 	<PreviewStage
 		demo="compose"
+		demos={demos}
 		title="Composed by hand"
 		description="The root body can be authored: Line parts with explicit offsets, or bare Segments in any container."
 		align="top"

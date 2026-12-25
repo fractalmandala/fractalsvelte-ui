@@ -12,6 +12,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/icon/api.md?raw';
 	import comments from '../../../lib/components/icon/comments.md?raw';
+	import demos from '../../../lib/components/icon/demos.md?raw';
 
 	const TONES = ['neutral', 'info', 'success', 'warning', 'danger'] as const;
 
@@ -25,7 +26,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="sizes" title="Sizes" description="The height ladder, plus inherit, which follows the surrounding text." align="top">
+	<PreviewStage demo="sizes" demos={demos} title="Sizes" description="The height ladder, plus inherit, which follows the surrounding text." align="top">
 		<div class="box gap-lg wfull">
 			<div class="row wrap ycenter gap-lg">
 				{#each ICON_SIZES as step (step)}
@@ -47,7 +48,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="tones" title="Tones" description="Semantic tones, against a glyph that inherits currentColor." align="top">
+	<PreviewStage demo="tones" demos={demos} title="Tones" description="Semantic tones, against a glyph that inherits currentColor." align="top">
 		<div class="box gap-lg wfull">
 			<div class="row wrap ycenter gap-lg">
 				{#each TONES as tone (tone)}
@@ -71,6 +72,7 @@
 
 	<PreviewStage
 		demo="weights"
+		demos={demos}
 		title="Weights"
 		description="light, regular and bold patch the glyph stroke width; the fill packs stay untouched."
 		align="top"
@@ -109,7 +111,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="in-text" title="In text" description="A labelled glyph is announced, a decorative one is skipped, and a wrapper class composes." align="top">
+	<PreviewStage demo="in-text" demos={demos} title="In text" description="A labelled glyph is announced, a decorative one is skipped, and a wrapper class composes." align="top">
 		<div class="box gap-md wfull">
 			<p class="text-secondary">
 				Notifications

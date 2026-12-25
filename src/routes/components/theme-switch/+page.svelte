@@ -1,11 +1,12 @@
 <script lang="ts">
-	import { ThemeSwitch } from '../../../lib/components/theme-switch/index.js';
-	import type { ThemeMode } from '../../../lib/components/theme-switch/index.js';
+	import { ThemeSwitch } from '@fractaldesign/fractalsvelte-ui/theme-switch';
+	import type { ThemeMode } from '@fractaldesign/fractalsvelte-ui/theme-switch';
 	import ApiReference from '../../../workbench/ApiReference.svelte';
 	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/theme-switch/api.md?raw';
 	import comments from '../../../lib/components/theme-switch/comments.md?raw';
+	import demos from '../../../lib/components/theme-switch/demos.md?raw';
 
 	let documentMode = $state<ThemeMode>('system');
 	let documentResolved = $state('light');
@@ -48,6 +49,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="cycle-toggle"
+		demos={demos}
 		title="Cycle Toggle"
 		description="One button walking light → dark → system and writing data-mode on the document root."
 		align="top"
@@ -80,6 +82,7 @@
 
 	<PreviewStage
 		demo="mode-group"
+		demos={demos}
 		title="Mode Group"
 		description="A radiogroup of the three modes: arrow keys move the selection, only the current option is a tab stop."
 		align="top"
@@ -101,6 +104,7 @@
 
 	<PreviewStage
 		demo="compact-set"
+		demos={demos}
 		title="Restricted Set"
 		description="order={['light', 'dark']} drops the system rung and renders icon-only options vertically."
 		align="top"
@@ -123,6 +127,7 @@
 
 	<PreviewStage
 		demo="persist-sync"
+		demos={demos}
 		title="Persistence And Tabs"
 		description="restore reads the stored key on mount; every other tab listening on the same key follows along."
 		align="top"

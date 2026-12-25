@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/code/api.md?raw';
 	import comments from '../../../lib/components/code/comments.md?raw';
+	import demos from '../../../lib/components/code/demos.md?raw';
 
 	const SURFACES: readonly CodeSurface[] = [
 		'state-hover',
@@ -35,7 +36,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="inline" title="Inline" description="Code runs inside running copy and as a bare identifier list." align="top">
+	<PreviewStage demo="inline" demos={demos} title="Inline" description="Code runs inside running copy and as a bare identifier list." align="top">
 		<div class="box gap-md wfull">
 			<p class="text-bs text-primary lh16">
 				Tune <Code.Root>master.gain</Code.Root> before you push
@@ -51,7 +52,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="surfaces" title="Surfaces" description="The surface axis, control states included." align="top">
+	<PreviewStage demo="surfaces" demos={demos} title="Surfaces" description="The surface axis, control states included." align="top">
 		<div class="row wrap ycenter gap-md">
 			{#each SURFACES as surface (surface)}
 				<Code.Root {surface}>{surface}</Code.Root>
@@ -59,7 +60,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="borders" title="Borders" description="Ring weights around the chip." align="top">
+	<PreviewStage demo="borders" demos={demos} title="Borders" description="Ring weights around the chip." align="top">
 		<div class="row wrap ycenter gap-md">
 			{#each BORDERS as border (border)}
 				<Code.Root surface="paneled" {border}>{border}</Code.Root>
@@ -67,7 +68,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="shapes" title="Shapes" description="Radius, height rung and font step composed together." align="top">
+	<PreviewStage demo="shapes" demos={demos} title="Shapes" description="Radius, height rung and font step composed together." align="top">
 		<div class="box gap-md wfull">
 			<div class="row wrap ycenter gap-sm">
 				{#each SHAPES as shape (shape)}

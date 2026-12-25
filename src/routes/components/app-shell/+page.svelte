@@ -9,6 +9,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/app-shell/api.md?raw';
 	import comments from '../../../lib/components/app-shell/comments.md?raw';
+	import demos from '../../../lib/components/app-shell/demos.md?raw';
 
 	const NAV = ['Overview', 'Documents', 'Archive'] as const;
 	const OUTLINE = ['Introduction', 'Layout contract', 'Keyboard'] as const;
@@ -22,7 +23,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="canonical" title="Canonical shell" description="Header, left rail, main area and footer, each its own landmark." align="top">
+	<PreviewStage demo="canonical" demos={demos} title="Canonical shell" description="Header, left rail, main area and footer, each its own landmark." align="top">
 		<div class="wfull elevated modern overflow-hidden min0">
 			<AppShell.Root class="wfull">
 				<AppShell.Header>
@@ -51,7 +52,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="collapsible-rails" title="Collapsible rail" description="bind:sidebarOpen drives a rail toggle; Escape closes it." align="top">
+	<PreviewStage demo="collapsible-rails" demos={demos} title="Collapsible rail" description="bind:sidebarOpen drives a rail toggle; Escape closes it." align="top">
 		{#snippet controls()}
 			<Button.Root size="h-sm" variant="ghost" onclick={() => (railOpen = !railOpen)}>
 				<Icon.Root icon={luPanelLeft} size="h-sm" />
@@ -82,7 +83,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="dual-rails" title="Dual rails" description="Navigation rail plus a table-of-contents rail on a clamped shell." align="top">
+	<PreviewStage demo="dual-rails" demos={demos} title="Dual rails" description="Navigation rail plus a table-of-contents rail on a clamped shell." align="top">
 		<div class="wfull elevated modern overflow-hidden min0">
 			<AppShell.Root clamped class="wfull">
 				<AppShell.Header>
@@ -113,7 +114,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="contained" title="Contained shell" description="A fit shell inside a bounded panel, with Header.Root as the top strip." align="top">
+	<PreviewStage demo="contained" demos={demos} title="Contained shell" description="A fit shell inside a bounded panel, with Header.Root as the top strip." align="top">
 		<div class="wfull max-h-lg overflow-hidden elevated modern min0">
 			<AppShell.Root fit surface="main" class="wfull">
 				<Header.Root size="h-md" gap="gap-sm">

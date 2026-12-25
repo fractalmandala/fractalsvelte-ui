@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/textarea/api.md?raw';
 	import comments from '../../../lib/components/textarea/comments.md?raw';
+	import demos from '../../../lib/components/textarea/demos.md?raw';
 
 	let bio = $state('');
 </script>
@@ -15,7 +16,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic" title="Basic" description="Bound textarea with rows and placeholder." align="top">
+	<PreviewStage demo="basic" demos={demos} title="Basic" description="Bound textarea with rows and placeholder." align="top">
 		<div class="box gap-sm wfull measure-md">
 			<Textarea.Root bind:value={bio} rows={3} placeholder="Write a short bio..." />
 		</div>

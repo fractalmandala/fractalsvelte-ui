@@ -16,7 +16,9 @@ export default defineConfig({
 			adapter: adapter({ pages: 'build', fallback: '404.html' }),
 			prerender: {
 				handleHttpError: ({ path, message }) => {
-					if (path === '/missing-avatar.png') return;
+					// Two demos exist to show the load-failure fallback, so their source is
+					// meant to 404 — everything else is a broken link.
+					if (path === '/missing-avatar.png' || path === '/missing-photo.png') return;
 					throw new Error(message);
 				},
 				handleMissingId: 'warn'

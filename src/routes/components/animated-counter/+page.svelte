@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/animated-counter/api.md?raw';
 	import comments from '../../../lib/components/animated-counter/comments.md?raw';
+	import demos from '../../../lib/components/animated-counter/demos.md?raw';
 
 	let live = $state(12480);
 
@@ -21,14 +22,14 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic" title="Count up" description="Tweens from zero to the value on mount." align="top">
+	<PreviewStage demo="basic" demos={demos} title="Count up" description="Tweens from zero to the value on mount." align="top">
 		<div class="row wrap gap-lg wfull ycenter">
 			<AnimatedCounter.Root value={12480} format="grouped" duration={900} />
 			<AnimatedCounter.Root value={3.14159} decimals={3} format="plain" duration={1100} />
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="formats" title="Number formats" description="Grouped, percent, currency and compact." align="top">
+	<PreviewStage demo="formats" demos={demos} title="Number formats" description="Grouped, percent, currency and compact." align="top">
 		<div class="row wrap gap-xl wfull ycenter">
 			<AnimatedCounter.Root label="Grouped" value={2048000} format="grouped" />
 			<AnimatedCounter.Root label="Percent" value={0.8623} format="percent" decimals={1} />
@@ -37,7 +38,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="trend" title="Trend chip" description="Signed delta and direction next to the value." align="top">
+	<PreviewStage demo="trend" demos={demos} title="Trend chip" description="Signed delta and direction next to the value." align="top">
 		<div class="row wrap gap-xl wfull ycenter">
 			<AnimatedCounter.Root from={9200} value={12480} label="Active users">
 				<AnimatedCounter.Value perChar />
@@ -50,7 +51,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="digits" title="Per-character reveal" description="Each glyph staggers in via reveal." align="top">
+	<PreviewStage demo="digits" demos={demos} title="Per-character reveal" description="Each glyph staggers in via reveal." align="top">
 		<div class="row wrap gap-lg wfull ycenter">
 			<AnimatedCounter.Root value={97.4} decimals={1} enter="reveal" stagger={60}>
 				<AnimatedCounter.Value perChar textSize="text-3xl" />
@@ -61,7 +62,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="live" title="Re-tween on change" description="Every target change tweens from the painted frame." align="top">
+	<PreviewStage demo="live" demos={demos} title="Re-tween on change" description="Every target change tweens from the painted frame." align="top">
 		<div class="box gap-md wfull measure-md">
 			<button type="button" class="pad-sm bg-panel border-subtle mincurved pointer text-sm weight-500" onclick={reroll}>
 				Regenerate
@@ -73,7 +74,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="enter" title="Count on enter" description="Holds at the baseline until scrolled into view." align="top">
+	<PreviewStage demo="enter" demos={demos} title="Count on enter" description="Holds at the baseline until scrolled into view." align="top">
 		<div class="row wrap gap-xl wfull ycenter">
 			<AnimatedCounter.Root value={250000} format="compact" countOnEnter threshold={0.4} label="Miles driven" />
 			<AnimatedCounter.Root value={4.9} decimals={1} format="plain" countOnEnter suffix=" / 5" label="Rating" />

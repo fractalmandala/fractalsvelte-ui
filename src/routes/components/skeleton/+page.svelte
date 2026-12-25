@@ -11,6 +11,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/skeleton/api.md?raw';
 	import comments from '../../../lib/components/skeleton/comments.md?raw';
+	import demos from '../../../lib/components/skeleton/demos.md?raw';
 
 	interface TextSample {
 		caption: string;
@@ -56,6 +57,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="text-lines"
+		demos={demos}
 		title="Text Lines"
 		description="Heading, paragraph and caption blocks with a shorter ragged last line."
 		align="top"
@@ -78,6 +80,7 @@
 
 	<PreviewStage
 		demo="shapes"
+		demos={demos}
 		title="Shapes"
 		description="Corner presets across the height rungs, from a flat rule to a pill."
 		align="top"
@@ -109,6 +112,7 @@
 
 	<PreviewStage
 		demo="fills-motion"
+		demos={demos}
 		title="Fills & Motion"
 		description="The four background tones under each motion setting; shimmer renders as a static block today."
 		align="top"
@@ -140,6 +144,7 @@
 
 	<PreviewStage
 		demo="composed"
+		demos={demos}
 		title="Composed"
 		description="Profile card, inbox rows and a toolbar assembled from the same five parts."
 		align="top"
@@ -198,6 +203,7 @@
 
 	<PreviewStage
 		demo="toggle"
+		demos={demos}
 		title="Loading Swap"
 		description="The same layout rendered as placeholders and as settled content."
 		align="top"

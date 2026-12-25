@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/button/api.md?raw';
 	import comments from '../../../lib/components/button/comments.md?raw';
+	import demos from '../../../lib/components/button/demos.md?raw';
 
 	let pendingLogs = $state<string[]>([]);
 	let deployCount = $state(0);
@@ -32,6 +33,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="variants"
+		demos={demos}
 		title="Variants"
 		description="All 11 variants."
 		align="top"
@@ -43,7 +45,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="sizes" title="Sizes" description="Every height step, h-xs to h-3xl." align="top">
+	<PreviewStage demo="sizes" demos={demos} title="Sizes" description="Every height step, h-xs to h-3xl." align="top">
 		<div class="row wrap xcenter ycenter gap-md">
 			{#each SIZES as size (size)}
 				<Button.Root {size}>{size}</Button.Root>
@@ -51,7 +53,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="shapes" title="Shapes" description="Every corner shape." align="top">
+	<PreviewStage demo="shapes" demos={demos} title="Shapes" description="Every corner shape." align="top">
 		<div class="row wrap xcenter ycenter gap-md">
 			{#each CONTROL_SHAPES as shape (shape)}
 				<Button.Root {shape}>{shape}</Button.Root>
@@ -61,6 +63,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="All 5 status tones: neutral, info, success, warning, and danger."
 		align="top"
@@ -74,6 +77,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Enabled and disabled buttons for each variant."
 		align="top"
@@ -94,6 +98,7 @@
 
 	<PreviewStage
 		demo="anchor"
+		demos={demos}
 		title="Anchor"
 		description="Passing href renders the button as a link."
 		align="top"
@@ -107,6 +112,7 @@
 
 	<PreviewStage
 		demo="loading-lock"
+		demos={demos}
 		title="Loading lock"
 		description="When onclick returns a Promise, the button locks until it settles."
 		logs={pendingLogs}
@@ -117,6 +123,7 @@
 
 	<PreviewStage
 		demo="groups"
+		demos={demos}
 		title="Groups"
 		description="Button.Group in horizontal and vertical orientation."
 		align="top"
@@ -137,6 +144,7 @@
 
 	<PreviewStage
 		demo="icon-buttons"
+		demos={demos}
 		title="Icon buttons"
 		description="Square iconOnly buttons across sizes and variants."
 		align="top"

@@ -16,6 +16,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/side-nav/api.md?raw';
 	import comments from '../../../lib/components/side-nav/comments.md?raw';
+	import demos from '../../../lib/components/side-nav/demos.md?raw';
 
 	let railActive = $state('inbox');
 	let flatActive = $state('profile');
@@ -32,6 +33,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Grouped Rail"
 		description="Header and footer slots, two groups of icon links with badges, a separator and a current item."
 		align="top"
@@ -91,6 +93,7 @@
 
 	<PreviewStage
 		demo="collapsed"
+		demos={demos}
 		title="Collapsed Icon Rail"
 		description="Bind the collapsed state to a toggle; labels move to sr-only text and native titles."
 		align="top"
@@ -136,6 +139,7 @@
 
 	<PreviewStage
 		demo="keyboard"
+		demos={demos}
 		title="Roving vs Tab-Through"
 		description="ArrowUp and ArrowDown walk the rail with one tab stop; the lower rail sets roving to false and disables the whole list."
 		align="top"

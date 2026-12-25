@@ -16,6 +16,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/data-table/api.md?raw';
 	import comments from '../../../lib/components/data-table/comments.md?raw';
+	import demos from '../../../lib/components/data-table/demos.md?raw';
 
 	type Member = {
 		id: string;
@@ -193,6 +194,7 @@
 
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Sortable Columns"
 		description="Every header cycles ascending, descending, unsorted; the page resets on each sort write and the readout mirrors the bound sort state."
 		align="top"
@@ -216,6 +218,7 @@
 
 	<PreviewStage
 		demo="toolbar-filter"
+		demos={demos}
 		title="Toolbar Filtering"
 		description="The toolbar slot hosts a search field bound to the root query; filtering matches every visible column and the empty row offers a clear action."
 		align="top"
@@ -235,6 +238,7 @@
 
 	<PreviewStage
 		demo="selection"
+		demos={demos}
 		title="Row Selection"
 		description="Checkboxes or plain row clicks toggle selection; the header checkbox only ever touches the current page, and clicks on inner controls do not toggle."
 		align="top"
@@ -274,6 +278,7 @@
 
 	<PreviewStage
 		demo="slots"
+		demos={demos}
 		title="Render Slots"
 		description="Header, cell and empty snippets take over the visuals: status dots, asc/desc tags, a truncated bio column and a hidden city column in the same model."
 		align="top"
@@ -293,6 +298,7 @@
 
 	<PreviewStage
 		demo="controlled"
+		demos={demos}
 		title="Fully Controlled"
 		description="The page owns sort, page, page size and the paginate switch; every callback writes to the event log, and turning pagination off shows the whole set."
 		align="top"

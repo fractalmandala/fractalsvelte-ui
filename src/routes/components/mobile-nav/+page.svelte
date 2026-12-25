@@ -20,6 +20,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/mobile-nav/api.md?raw';
 	import comments from '../../../lib/components/mobile-nav/comments.md?raw';
+	import demos from '../../../lib/components/mobile-nav/demos.md?raw';
 
 	let basicActive = $state('home');
 	let controllerActive = $state('files');
@@ -57,6 +58,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Hamburger Sheet"
 		description="Trigger opens the sheet, links update the bound activeId and close it on tap."
 		align="top"
@@ -107,6 +109,7 @@
 
 	<PreviewStage
 		demo="placement"
+		demos={demos}
 		title="Edges & Size Axes"
 		description="One sheet per edge. Width applies to the rails, height to the top and bottom bars."
 		align="top"
@@ -141,6 +144,7 @@
 
 	<PreviewStage
 		demo="controller"
+		demos={demos}
 		title="Imperative Controller"
 		description="createMobileNavController() opens the sheet from code and resolves when it settles."
 		logs={controllerLogs}
@@ -188,6 +192,7 @@
 
 	<PreviewStage
 		demo="persistent"
+		demos={demos}
 		title="Dismissal Guard"
 		description="With dismissible off, Escape and backdrop clicks are blocked and counted through onDismissAttempt."
 		logs={persistentLogs}

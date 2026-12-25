@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/progress/api.md?raw';
 	import comments from '../../../lib/components/progress/comments.md?raw';
+	import demos from '../../../lib/components/progress/demos.md?raw';
 
 	const DEMO_SIZES: readonly Size[] = ['h-xs', 'h-sm', 'h-md', 'h-bs'];
 	const SAMPLE_VALUES = [0, 40, 75, 100] as const;
@@ -24,6 +25,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="values"
+		demos={demos}
 		title="Values"
 		description="Completion levels from 0% to 100% plus an interactive bar."
 		align="top"
@@ -65,6 +67,7 @@
 
 	<PreviewStage
 		demo="indeterminate"
+		demos={demos}
 		title="Indeterminate"
 		description="Passing value={null} puts the progressbar into indeterminate pulse state."
 		align="top"
@@ -77,6 +80,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="All five status tones: neutral, info, success, warning, and danger."
 		align="top"
@@ -93,6 +97,7 @@
 
 	<PreviewStage
 		demo="sizes-and-shapes"
+		demos={demos}
 		title="Sizes & Shapes"
 		description="Track heights from h-xs to h-bs and all five corner shapes."
 		align="top"

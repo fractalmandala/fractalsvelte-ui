@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/card/api.md?raw';
 	import comments from '../../../lib/components/card/comments.md?raw';
+	import demos from '../../../lib/components/card/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -14,7 +15,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="surfaces" title="Surfaces" description="Elevated, outlined, and paneled card variants." align="top">
+	<PreviewStage demo="surfaces" demos={demos} title="Surfaces" description="Elevated, outlined, and paneled card variants." align="top">
 		<div class="row wrap xcenter gap-md wfull">
 			{#each ['elevated', 'outlined', 'paneled'] as const as surface (surface)}
 				<Card.Root {surface} class="measure-md wfull">

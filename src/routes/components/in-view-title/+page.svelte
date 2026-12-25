@@ -9,6 +9,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/in-view-title/api.md?raw';
 	import comments from '../../../lib/components/in-view-title/comments.md?raw';
+	import demos from '../../../lib/components/in-view-title/demos.md?raw';
 
 	const TITLES = [
 		'The lane writes its own files',
@@ -48,6 +49,7 @@
 
 	<PreviewStage
 		demo="scroll"
+		demos={demos}
 		title="Scroll into view"
 		description="Scroll the stage: each title is watched by its own IntersectionObserver and reveals when it crosses the threshold."
 		stageHeight="sm"
@@ -67,6 +69,7 @@
 
 	<PreviewStage
 		demo="variants"
+		demos={demos}
 		title="Recipes"
 		description="Every variant in one table: word, line, blur, tracking and wipe, each on its own motion track."
 		align="top"
@@ -125,6 +128,7 @@
 
 	<PreviewStage
 		demo="replay"
+		demos={demos}
 		title="Replay on every entry"
 		description="once={false} keeps the observer alive, so leaving the stage hides the title and entering again replays it."
 		stageHeight="sm"
@@ -151,6 +155,7 @@
 
 	<PreviewStage
 		demo="compose"
+		demos={demos}
 		title="Composed"
 		description="Explicit lines drive the wipe recipe, and Segment parts can be indexed by hand."
 		align="top"

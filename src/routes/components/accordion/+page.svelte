@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/accordion/api.md?raw';
 	import comments from '../../../lib/components/accordion/comments.md?raw';
+	import demos from '../../../lib/components/accordion/demos.md?raw';
 
 	const ITEMS = [
 		{
@@ -58,6 +59,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="single"
+		demos={demos}
 		title="Single Open"
 		description="Setting type='single' keeps at most one panel expanded at a time."
 		align="top"
@@ -81,6 +83,7 @@
 
 	<PreviewStage
 		demo="multiple"
+		demos={demos}
 		title="Multiple Open"
 		description="Setting type='multiple' allows several sections to stay expanded together."
 		align="top"
@@ -117,6 +120,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Second item is individually disabled, and the toggle locks the entire accordion."
 		align="top"

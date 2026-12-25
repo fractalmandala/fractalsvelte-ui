@@ -9,6 +9,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/text-morph/api.md?raw';
 	import comments from '../../../lib/components/text-morph/comments.md?raw';
+	import demos from '../../../lib/components/text-morph/demos.md?raw';
 
 	const MODES = ['Draft', 'Reviewing', 'Published', 'Archived'] as const;
 	const STATUSES = [
@@ -83,6 +84,7 @@
 
 	<PreviewStage
 		demo="label-swap"
+		demos={demos}
 		title="Label swap"
 		description="Pick a state. Only the glyphs whose character changed at that position replay anim-in, staggered by their index."
 		align="top"
@@ -98,6 +100,7 @@
 
 	<PreviewStage
 		demo="word-unit"
+		demos={demos}
 		title="Word unit"
 		description="Sentences morph a whole word at a time, so shared words never leave their line box."
 		align="top"
@@ -131,6 +134,7 @@
 
 	<PreviewStage
 		demo="entrances"
+		demos={demos}
 		title="Entrances and springs"
 		description="Every enter origin feeds the same keyframe; every spring recipe retunes its duration and easing."
 		align="top"
@@ -163,6 +167,7 @@
 
 	<PreviewStage
 		demo="compose"
+		demos={demos}
 		title="Composed segments"
 		description="TextMorph.Segment is public, so any list can carry the stagger by hand. The second row sits in an animated={false} root."
 		align="top"

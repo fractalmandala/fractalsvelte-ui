@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/pin-input/api.md?raw';
 	import comments from '../../../lib/components/pin-input/comments.md?raw';
+	import demos from '../../../lib/components/pin-input/demos.md?raw';
 
 	const DEMO_SIZES: readonly Size[] = ['h-md', 'h-lg', 'h-xl'];
 
@@ -29,6 +30,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="otp-verification"
+		demos={demos}
 		title="OTP Verification"
 		description="Six-digit numeric verification input calling onComplete as soon as all cells are filled."
 		align="top"
@@ -57,6 +59,7 @@
 
 	<PreviewStage
 		demo="sizes-and-shapes"
+		demos={demos}
 		title="Sizes & Shapes"
 		description="Compare square cell heights (h-md to h-xl) and corner shapes (rect to round)."
 		align="top"
@@ -84,6 +87,7 @@
 
 	<PreviewStage
 		demo="alphanumeric"
+		demos={demos}
 		title="Alphanumeric Transform"
 		description="Four-character alphanumeric code sanitizing lowercase or punctuated pastes to uppercase."
 		align="top"
@@ -109,6 +113,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Interactive entry contrasted with a locked disabled PIN input."
 		align="top"

@@ -15,6 +15,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/calendar/api.md?raw';
 	import comments from '../../../lib/components/calendar/comments.md?raw';
+	import demos from '../../../lib/components/calendar/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -23,7 +24,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="single" title="Single" description="Select one date and move between months." align="top">
+	<PreviewStage demo="single" demos={demos} title="Single" description="Select one date and move between months." align="top">
 		<div class="box gap-md xcenter">
 			<Calendar.Root type="single" bind:value={single} placeholder={new CalendarDate(2026, 11, 1)} weekdayFormat="short" calendarLabel="Appointment date">
 				{#snippet children({ months, weekdays })}
@@ -34,7 +35,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="multiple" title="Multiple" description="Select several dates stored in a bound array." align="top">
+	<PreviewStage demo="multiple" demos={demos} title="Multiple" description="Select several dates stored in a bound array." align="top">
 		<div class="box gap-md xcenter">
 			<Calendar.Root type="multiple" bind:value={multiple} placeholder={new CalendarDate(2026, 11, 1)} weekdayFormat="short" calendarLabel="Event dates">
 				{#snippet children({ months, weekdays })}
@@ -45,7 +46,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="month-year-select" title="Month And Year Select" description="Dropdowns in the header replace the plain heading." align="top">
+	<PreviewStage demo="month-year-select" demos={demos} title="Month And Year Select" description="Dropdowns in the header replace the plain heading." align="top">
 		<div class="box gap-md xcenter">
 			<Calendar.Root type="single" bind:value={selectValue} placeholder={new CalendarDate(2026, 11, 1)} calendarLabel="Birth date">
 				{#snippet children({ months, weekdays })}
@@ -56,7 +57,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="multi-month-and-constraints" title="Multi Month And Constraints" description="Two paged months with bounds, disabled weekends and an unavailable day." align="top">
+	<PreviewStage demo="multi-month-and-constraints" demos={demos} title="Multi Month And Constraints" description="Two paged months with bounds, disabled weekends and an unavailable day." align="top">
 		<div class="box gap-md xcenter">
 			<Calendar.Root
 				type="single"

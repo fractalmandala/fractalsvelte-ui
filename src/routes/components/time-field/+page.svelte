@@ -14,6 +14,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/time-field/api.md?raw';
 	import comments from '../../../lib/components/time-field/comments.md?raw';
+	import demos from '../../../lib/components/time-field/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -22,7 +23,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic" title="Basic" description="Hour, minute and day period segments." align="top">
+	<PreviewStage demo="basic" demos={demos} title="Basic" description="Hour, minute and day period segments." align="top">
 		<div class="box gap-md">
 			<TimeField.Root bind:value={basic}>
 				<div class="box gap-sm">
@@ -38,7 +39,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="hour-cycle-and-seconds" title="Hour Cycle And Seconds" description="A 24 hour clock with second granularity." align="top">
+	<PreviewStage demo="hour-cycle-and-seconds" demos={demos} title="Hour Cycle And Seconds" description="A 24 hour clock with second granularity." align="top">
 		<div class="box gap-md">
 			<TimeField.Root bind:value={seconds} hourCycle={24} granularity="second">
 				<div class="box gap-sm">
@@ -54,7 +55,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="validation-bounds" title="Validation Bounds" description="A time after the maximum marks the field invalid." align="top">
+	<PreviewStage demo="validation-bounds" demos={demos} title="Validation Bounds" description="A time after the maximum marks the field invalid." align="top">
 		<div class="box gap-md">
 			<TimeField.Root bind:value={bounded} minValue={new Time(9)} maxValue={new Time(17)} hourCycle={24}>
 				<div class="box gap-sm">
@@ -70,7 +71,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="sizes-and-states" title="Sizes And States" description="Height steps plus disabled and readonly states." align="top">
+	<PreviewStage demo="sizes-and-states" demos={demos} title="Sizes And States" description="Height steps plus disabled and readonly states." align="top">
 		<div class="box gap-md">
 			{#each SIZES as size (size)}
 				<TimeField.Root bind:value={sized}>

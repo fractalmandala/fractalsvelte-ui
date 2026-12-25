@@ -12,9 +12,10 @@
 	import ApiReference from '../../../workbench/ApiReference.svelte';
 	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
-	import { Tag, type TagTone } from '../../../lib/components/tag/index.js';
+	import { Tag, type TagTone } from '@fractaldesign/fractalsvelte-ui/tag';
 	import api from '../../../lib/components/tag/api.md?raw';
 	import comments from '../../../lib/components/tag/comments.md?raw';
+	import demos from '../../../lib/components/tag/demos.md?raw';
 
 	interface StackEntry {
 		value: string;
@@ -55,6 +56,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tone & Variant Axes"
 		description="Every chip inherits data-tone, data-size, data-shape and data-text-size from the row; no chip carries a colour class of its own."
 		align="top"
@@ -79,6 +81,7 @@
 
 	<PreviewStage
 		demo="removable"
+		demos={demos}
 		title="Removable"
 		description="The .tag-remove button calls onRemove with the chip value; the row is driven by a state array."
 		align="top"
@@ -105,6 +108,7 @@
 
 	<PreviewStage
 		demo="selectable"
+		demos={demos}
 		title="Selectable & Slots"
 		description="selectable wraps the label in a real button carrying aria-pressed and data-selected; leading and trailing add an icon and meta text."
 		align="top"
@@ -135,6 +139,7 @@
 
 	<PreviewStage
 		demo="grouped"
+		demos={demos}
 		title="Groups"
 		description="Tag.Group names its region through its own visible heading; one row is heading-less, one is disabled, one runs horizontally."
 		align="top"

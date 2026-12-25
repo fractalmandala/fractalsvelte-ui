@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/swipe-actions/api.md?raw';
 	import comments from '../../../lib/components/swipe-actions/comments.md?raw';
+	import demos from '../../../lib/components/swipe-actions/demos.md?raw';
 
 	let lastTrailing = $state('nothing yet');
 	let lastBoth = $state('nothing yet');
@@ -57,6 +58,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="trailing"
+		demos={demos}
 		title="Trailing Actions"
 		description="Drag a row left: the track rubber-bands, and past 48px it snaps open on Archive-style actions; release early to snap back. Pressing outside closes the row."
 		align="top"
@@ -84,6 +86,7 @@
 
 	<PreviewStage
 		demo="both-sides"
+		demos={demos}
 		title="Both Sides"
 		description="Leading Pin and Flag park off the left edge, Delete parks off the right; swiping one way pushes the row off the other, and only one row in the list stays open at a time."
 		align="top"
@@ -132,6 +135,7 @@
 
 	<PreviewStage
 		demo="full-swipe"
+		demos={demos}
 		title="Full Swipe Runs"
 		description="With fullSwipe (default), releasing past 85% of the trailing side runs its first action outright and closes the row instead of leaving it open."
 		align="top"
@@ -173,6 +177,7 @@
 
 	<PreviewStage
 		demo="keyboard"
+		demos={demos}
 		title="Keyboard, No Swipe"
 		description="Tab onto a row, ArrowRight reveals the trailing actions, Tab walks into the buttons, Enter runs one, Escape hides them; focusing a parked button auto-reveals its side. bind:open is mirrored live."
 		align="top"
@@ -216,6 +221,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones and keepRow"
 		description="Every tone maps to a registry button variant; the Edit action sets keepRow so running it leaves the row revealed for follow-up work."
 		align="top"

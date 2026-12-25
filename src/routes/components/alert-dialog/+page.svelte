@@ -15,6 +15,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/alert-dialog/api.md?raw';
 	import comments from '../../../lib/components/alert-dialog/comments.md?raw';
+	import demos from '../../../lib/components/alert-dialog/demos.md?raw';
 
 	const DEMO_WIDTHS: readonly Width[] = [
 		'width-xs',
@@ -77,6 +78,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="destructive"
+		demos={demos}
 		title="Destructive Confirmation"
 		description="Backdrop clicks do not dismiss an alert dialog; the user must pick Cancel, Escape, or the confirmation action."
 		align="top"
@@ -127,6 +129,7 @@
 
 	<PreviewStage
 		demo="surfaces"
+		demos={demos}
 		title="Surfaces"
 		description="All four Fractalstyler overlay surfaces rendered on AlertDialog.Content."
 		align="top"
@@ -162,6 +165,7 @@
 
 	<PreviewStage
 		demo="shapes-and-widths"
+		demos={demos}
 		title="Shapes & Widths"
 		description="Inspect container corner shapes alongside self-indicative width-* rungs."
 		align="top"
@@ -213,6 +217,7 @@
 
 	<PreviewStage
 		demo="controller"
+		demos={demos}
 		title="Alert Dialog Controller"
 		description="Imperatively await a confirmed or cancelled user choice via createAlertDialogController()."
 		align="top"

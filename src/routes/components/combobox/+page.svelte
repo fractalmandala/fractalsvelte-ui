@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/combobox/api.md?raw';
 	import comments from '../../../lib/components/combobox/comments.md?raw';
+	import demos from '../../../lib/components/combobox/demos.md?raw';
 
 	const FRUIT_ITEMS = [
 		{ value: 'mango', label: 'Mango' },
@@ -94,6 +95,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="searchable-single"
+		demos={demos}
 		title="Searchable Single"
 		description="Type into the input to narrow options or toggle the dropdown chevron button."
 		align="top"
@@ -140,6 +142,7 @@
 
 	<PreviewStage
 		demo="multiple"
+		demos={demos}
 		title="Multiple Search"
 		description="Filter and toggle multiple tags stored in a bound array."
 		align="top"
@@ -186,6 +189,7 @@
 
 	<PreviewStage
 		demo="groups"
+		demos={demos}
 		title="Grouped Suggestions & Arrow"
 		description="Search across categorized option groups with Combobox.Arrow pointing at the input."
 		align="top"
@@ -235,6 +239,7 @@
 
 	<PreviewStage
 		demo="surfaces-and-widths"
+		demos={demos}
 		title="Surfaces & Widths"
 		description="Compare overlay surfaces and width-* list dimensions."
 		align="top"

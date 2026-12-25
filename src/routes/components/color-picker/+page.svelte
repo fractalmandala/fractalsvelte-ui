@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/color-picker/api.md?raw';
 	import comments from '../../../lib/components/color-picker/comments.md?raw';
+	import demos from '../../../lib/components/color-picker/demos.md?raw';
 
 	let accent = $state('#10b981');
 	let rowA = $state('#3b82f6');
@@ -30,6 +31,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="Open the OS colour well or type a hex value; both stay in sync."
 		align="top"
@@ -50,6 +52,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes & Shapes"
 		description="Root size and shape axes inherited by both parts."
 		align="top"
@@ -72,6 +75,7 @@
 
 	<PreviewStage
 		demo="form-field"
+		demos={demos}
 		title="Form Field"
 		description="Named hidden input submits the colour with a native form."
 		align="top"

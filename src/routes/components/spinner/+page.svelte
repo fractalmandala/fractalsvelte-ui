@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/spinner/api.md?raw';
 	import comments from '../../../lib/components/spinner/comments.md?raw';
+	import demos from '../../../lib/components/spinner/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -13,7 +14,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="sizes" title="Sizes" description="Spinner size steps." align="top">
+	<PreviewStage demo="sizes" demos={demos} title="Sizes" description="Spinner size steps." align="top">
 		<div class="row wrap xcenter ycenter gap-lg">
 			<Spinner.Root size="h-xs" />
 			<Spinner.Root size="h-sm" />
@@ -23,7 +24,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="tones" title="Tones" description="Status color tokens." align="top">
+	<PreviewStage demo="tones" demos={demos} title="Tones" description="Status color tokens." align="top">
 		<div class="row wrap xcenter ycenter gap-lg">
 			<Spinner.Root textColor="text-primary" />
 			<Spinner.Root textColor="text-muted" />

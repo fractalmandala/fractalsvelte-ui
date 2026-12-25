@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/autocomplete/api.md?raw';
 	import comments from '../../../lib/components/autocomplete/comments.md?raw';
+	import demos from '../../../lib/components/autocomplete/demos.md?raw';
 
 	const FRUIT_ITEMS = [
 		{ value: 'mango', label: 'Mango' },
@@ -94,6 +95,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="Single-value autocomplete with live filtering and a clear button."
 		align="top"
@@ -123,6 +125,7 @@
 
 	<PreviewStage
 		demo="multiple"
+		demos={demos}
 		title="Multiple Tags"
 		description="Selections accumulate in a bound array; the clear button resets them."
 		align="top"
@@ -157,6 +160,7 @@
 
 	<PreviewStage
 		demo="groups"
+		demos={demos}
 		title="Grouped & Arrow"
 		description="Category headings with Autocomplete.Arrow pointing at the field."
 		align="top"
@@ -198,6 +202,7 @@
 
 	<PreviewStage
 		demo="empty-state"
+		demos={demos}
 		title="Empty State"
 		description="Type anything that does not match to see the Autocomplete.Empty row."
 		align="top"

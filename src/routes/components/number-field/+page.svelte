@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/number-field/api.md?raw';
 	import comments from '../../../lib/components/number-field/comments.md?raw';
+	import demos from '../../../lib/components/number-field/demos.md?raw';
 	import { CONTROL_SHAPES, type Size } from '@fractaldesign/fractalsvelte-ui/tokens';
 
 	const DEMO_SIZES: readonly Size[] = ['h-md', 'h-lg', 'h-xl'];
@@ -28,6 +29,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="quantity"
+		demos={demos}
 		title="Quantity Stepper"
 		description="Seats bounded 0 to 12; hold a step button to repeat, watch the limit announcement below."
 		align="top"
@@ -47,6 +49,7 @@
 
 	<PreviewStage
 		demo="currency-affixes"
+		demos={demos}
 		title="Currency With Affixes"
 		description="Dollar prefix, grouping via the en-US locale, and a function-form suffix that follows the value."
 		align="top"
@@ -67,6 +70,7 @@
 
 	<PreviewStage
 		demo="locales-precision"
+		demos={demos}
 		title="Locales & Precision"
 		description="The same number rendered in three locales, and a fractional 0.25 step whose decimals the formatter derives."
 		align="top"
@@ -87,6 +91,7 @@
 
 	<PreviewStage
 		demo="sizes-states"
+		demos={demos}
 		title="Sizes & States"
 		description="Field height rungs, corner shapes, and the disabled, readonly, and invalid treatments."
 		align="top"
@@ -112,6 +117,7 @@
 
 	<PreviewStage
 		demo="custom-layout"
+		demos={demos}
 		title="Custom Layout"
 		description="The Input and both step buttons composed manually through the children snippet: centered digits with a vertical stepper column."
 		align="top"

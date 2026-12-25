@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/file-upload/api.md?raw';
 	import comments from '../../../lib/components/file-upload/comments.md?raw';
+	import demos from '../../../lib/components/file-upload/demos.md?raw';
 
 	let single = $state<File[]>([]);
 	let gallery = $state<File[]>([]);
@@ -32,6 +33,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="One file at a time through the picker or a drop; each pick replaces the previous."
 		align="top"
@@ -54,6 +56,7 @@
 
 	<PreviewStage
 		demo="multi-accept"
+		demos={demos}
 		title="Multiple And Accept"
 		description="multiple limited to image types and PDFs; other drops report a reason."
 		align="top"
@@ -87,6 +90,7 @@
 
 	<PreviewStage
 		demo="limits"
+		demos={demos}
 		title="Limits"
 		description="maxFiles=3 and maxFileSize=64 KB; rejected files report their reason."
 		align="top"
@@ -119,6 +123,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="The zone, picker and per-item remove controls are all locked."
 		align="top"

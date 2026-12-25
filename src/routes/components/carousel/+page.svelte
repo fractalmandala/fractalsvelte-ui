@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/carousel/api.md?raw';
 	import comments from '../../../lib/components/carousel/comments.md?raw';
+	import demos from '../../../lib/components/carousel/demos.md?raw';
 
 	let basicIndex = $state(0);
 	let autoplayIndex = $state(0);
@@ -22,6 +23,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="Arrows, pips and a live region; index is bindable."
 		align="top"
@@ -51,6 +53,7 @@
 
 	<PreviewStage
 		demo="per-view"
+		demos={demos}
 		title="Per view"
 		description="Three slides share the rail; pips count pages, not slides."
 		align="top"
@@ -73,6 +76,7 @@
 
 	<PreviewStage
 		demo="autoplay-loop"
+		demos={demos}
 		title="Autoplay loop"
 		description="Loops every 2.2 s; hovering or focusing the rail pauses it."
 		align="top"
@@ -97,6 +101,7 @@
 
 	<PreviewStage
 		demo="still-drag"
+		demos={demos}
 		title="Still drag"
 		description="No controls at all: grab the reel and flick; it settles on the nearest slide."
 		align="top"

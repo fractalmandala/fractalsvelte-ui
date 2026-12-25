@@ -12,6 +12,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/fader/api.md?raw';
 	import comments from '../../../lib/components/fader/comments.md?raw';
+	import demos from '../../../lib/components/fader/demos.md?raw';
 
 	const SHAPES: ControlShape[] = ['rect', 'mincurved', 'modern', 'curved', 'round'];
 	const SHAPE_LABELS: Record<ControlShape, string> = {
@@ -49,6 +50,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="vertical-default"
+		demos={demos}
 		title="Vertical Faders"
 		description="Default vertical orientation with a bindable value and live readout above each cap."
 		align="top"
@@ -91,6 +93,7 @@
 
 	<PreviewStage
 		demo="horizontal"
+		demos={demos}
 		title="Horizontal Channel"
 		description="orientation=&quot;horizontal&quot; flips the axis, the cursor, and the drag maths."
 		align="top"
@@ -106,6 +109,7 @@
 
 	<PreviewStage
 		demo="caps-and-channels"
+		demos={demos}
 		title="Cap Sizes &amp; Channel Thickness"
 		description="Every registered cap step beside the three channel thickness steps."
 		align="top"
@@ -139,6 +143,7 @@
 
 	<PreviewStage
 		demo="thumb-shapes"
+		demos={demos}
 		title="Cap Shapes"
 		description="Shape presets are unlayered, so they win over the radius that .thumb ships with."
 		align="top"
@@ -162,6 +167,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="All five status tones on the fill; the cap keeps its fixed light surface."
 		align="top"
@@ -178,6 +184,7 @@
 
 	<PreviewStage
 		demo="scale-divisions"
+		demos={demos}
 		title="Bipolar Fill &amp; Tick Scale"
 		description="A hand-composed fader: bipolar fill grows from the centre, Fader.Scale labels the divisions."
 		align="top"
@@ -215,6 +222,7 @@
 
 	<PreviewStage
 		demo="disabled-and-commits"
+		demos={demos}
 		title="Disabled &amp; Commit Events"
 		description="Drag or arrow-key the live fader: every gesture finish is logged below the stage."
 		align="top"

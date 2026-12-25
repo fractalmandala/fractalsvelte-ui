@@ -9,6 +9,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/notification-center/api.md?raw';
 	import comments from '../../../lib/components/notification-center/comments.md?raw';
+	import demos from '../../../lib/components/notification-center/demos.md?raw';
 
 	const inbox: NotificationCenterEntry[] = [
 		{
@@ -89,6 +90,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Unread feed"
 		description="Expand an entry for its actions, dismiss it, or mark everything read in one pass."
 		align="top"
@@ -105,6 +107,7 @@
 
 	<PreviewStage
 		demo="counts"
+		demos={demos}
 		title="Unread affordance"
 		description="None, a bare dot, or a badge that caps at nine plus."
 		align="center"
@@ -125,6 +128,7 @@
 
 	<PreviewStage
 		demo="grouped"
+		demos={demos}
 		title="Grouped feed"
 		description="Consecutive group keys collapse under one rule-topped heading."
 		align="top"
@@ -141,6 +145,7 @@
 
 	<PreviewStage
 		demo="filters"
+		demos={demos}
 		title="Unread filter"
 		description="Opens straight onto the unread cut, with the chrome actions switched off."
 		align="top"
@@ -166,6 +171,7 @@
 
 	<PreviewStage
 		demo="empty"
+		demos={demos}
 		title="Caught up"
 		description="Read entries collapse into the footer sweep; an empty feed keeps its own copy."
 		align="top"

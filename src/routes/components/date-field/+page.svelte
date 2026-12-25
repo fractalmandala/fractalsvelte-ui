@@ -14,6 +14,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/date-field/api.md?raw';
 	import comments from '../../../lib/components/date-field/comments.md?raw';
+	import demos from '../../../lib/components/date-field/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -22,7 +23,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic" title="Basic" description="Month, day and year segments editable with arrow keys." align="top">
+	<PreviewStage demo="basic" demos={demos} title="Basic" description="Month, day and year segments editable with arrow keys." align="top">
 		<div class="box gap-md">
 			<DateField.Root bind:value={basic}>
 				<div class="box gap-sm">
@@ -38,7 +39,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="granularity-and-locale" title="Granularity And Locale" description="Minute granularity on a 24 hour clock in German." align="top">
+	<PreviewStage demo="granularity-and-locale" demos={demos} title="Granularity And Locale" description="Minute granularity on a 24 hour clock in German." align="top">
 		<div class="box gap-md">
 			<DateField.Root bind:value={timed} granularity="minute" hourCycle={24} locale="de-DE">
 				<div class="box gap-sm">
@@ -54,7 +55,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="validation-bounds" title="Validation Bounds" description="A date before the minimum marks the field invalid." align="top">
+	<PreviewStage demo="validation-bounds" demos={demos} title="Validation Bounds" description="A date before the minimum marks the field invalid." align="top">
 		<div class="box gap-md">
 			<DateField.Root bind:value={bounded} minValue={new CalendarDate(2026, 1, 1)} maxValue={new CalendarDate(2026, 12, 31)}>
 				<div class="box gap-sm">
@@ -70,7 +71,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="sizes-and-states" title="Sizes And States" description="Height steps plus disabled and readonly states." align="top">
+	<PreviewStage demo="sizes-and-states" demos={demos} title="Sizes And States" description="Height steps plus disabled and readonly states." align="top">
 		<div class="box gap-md">
 			{#each SIZES as size (size)}
 				<DateField.Root bind:value={sized}>

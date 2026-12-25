@@ -5,7 +5,8 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/waterfall/api.md?raw';
 	import comments from '../../../lib/components/waterfall/comments.md?raw';
-	import type { WaterfallLevelData } from '../../../lib/components/waterfall/index.js';
+	import demos from '../../../lib/components/waterfall/demos.md?raw';
+	import type { WaterfallLevelData } from '@fractaldesign/fractalsvelte-ui/waterfall';
 
 	const mkLadder = (base: number, step: number, dir: 1 | -1): WaterfallLevelData[] =>
 		Array.from({ length: 8 }, (_, i) => ({
@@ -31,6 +32,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="book"
+		demos={demos}
 		title="Depth Book"
 		description="Bid and ask ladders sized against one shared volume axis."
 		align="top"
@@ -42,6 +44,7 @@
 
 	<PreviewStage
 		demo="single"
+		demos={demos}
 		title="One-Sided Ladder"
 		description="A single ladder via side with custom price precision."
 		align="top"
@@ -53,6 +56,7 @@
 
 	<PreviewStage
 		demo="live"
+		demos={demos}
 		title="Live Ticks"
 		description="Shimmering fills with staggered reveal row entrances."
 		align="top"
@@ -64,6 +68,7 @@
 
 	<PreviewStage
 		demo="manual"
+		demos={demos}
 		title="Manual Composition"
 		description="A custom body built from Waterfall.Header and manual Waterfall.Level rows."
 		align="top"

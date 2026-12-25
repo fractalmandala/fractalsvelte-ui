@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/menubar/api.md?raw';
 	import comments from '../../../lib/components/menubar/comments.md?raw';
+	import demos from '../../../lib/components/menubar/demos.md?raw';
 
 	const OVERLAY_BY_BAR: Record<InlineSurface, OverlaySurface> = {
 		outlined: 'elevated',
@@ -33,6 +34,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="application-bar"
+		demos={demos}
 		title="Application Bar"
 		description="Open File, Edit, or View and press Left/Right arrow keys to switch active menus seamlessly."
 		align="top"
@@ -101,6 +103,7 @@
 
 	<PreviewStage
 		demo="checkbox-and-radio"
+		demos={demos}
 		title="Checkbox & Radio State"
 		description="Inspect stateful checkboxes and radio group items bound from a menubar panel."
 		align="top"
@@ -141,6 +144,7 @@
 
 	<PreviewStage
 		demo="submenus"
+		demos={demos}
 		title="Submenus"
 		description="Nested Sub / SubTrigger / SubContent launched from inside a menubar dropdown."
 		align="top"
@@ -183,6 +187,7 @@
 
 	<PreviewStage
 		demo="surfaces"
+		demos={demos}
 		title="Surfaces"
 		description="Compare Fractalstyler inline bar surfaces across elevated, outlined, vacant, paneled, and glass."
 		align="top"

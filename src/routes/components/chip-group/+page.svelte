@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/chip-group/api.md?raw';
 	import comments from '../../../lib/components/chip-group/comments.md?raw';
+	import demos from '../../../lib/components/chip-group/demos.md?raw';
 
 	const TOPICS = ['svelte', 'rust', 'gpui', 'shaders', 'audio', 'typography', 'agents'];
 	const LANGUAGES = ['english', 'punjabi', 'spanish'];
@@ -27,6 +28,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="multiple"
+		demos={demos}
 		title="Multiple"
 		description="Press chips to add or remove them; the check marks selected chips."
 		align="top"
@@ -43,6 +45,7 @@
 
 	<PreviewStage
 		demo="single"
+		demos={demos}
 		title="Single"
 		description="Exclusive choice; pressing the active chip clears it."
 		align="top"
@@ -56,6 +59,7 @@
 
 	<PreviewStage
 		demo="overflow"
+		demos={demos}
 		title="Overflow"
 		description="Eight chips behind maxVisible 4; selected chips stay pinned when it folds."
 		align="top"
@@ -72,6 +76,7 @@
 
 	<PreviewStage
 		demo="axes"
+		demos={demos}
 		title="Type axes"
 		description="variant, size and shape ride the global data axes inherited from the root."
 		align="top"

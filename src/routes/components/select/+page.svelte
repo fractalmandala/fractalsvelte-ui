@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/select/api.md?raw';
 	import comments from '../../../lib/components/select/comments.md?raw';
+	import demos from '../../../lib/components/select/demos.md?raw';
 
 	const FRAMEWORK_ITEMS = [
 		{ value: 'svelte', label: 'SvelteKit' },
@@ -64,6 +65,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="single"
+		demos={demos}
 		title="Single Selection"
 		description="Pick one option using keyboard arrow navigation, typeahead, or pointer selection."
 		align="top"
@@ -95,6 +97,7 @@
 
 	<PreviewStage
 		demo="multiple"
+		demos={demos}
 		title="Multiple Selection"
 		description="Bind an array of selected choices displayed automatically in Select.Value."
 		align="top"
@@ -126,6 +129,7 @@
 
 	<PreviewStage
 		demo="groups-and-scroll"
+		demos={demos}
 		title="Groups & Scroll Buttons"
 		description="Grouped regions inside a bounded scroll viewport with up/down scroll indicators."
 		align="top"
@@ -161,6 +165,7 @@
 
 	<PreviewStage
 		demo="surfaces-and-widths"
+		demos={demos}
 		title="Surfaces & Widths"
 		description="Overlay surface recipes and width-* dropdown list rungs."
 		align="top"

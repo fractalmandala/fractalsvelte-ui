@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/frame/api.md?raw';
 	import comments from '../../../lib/components/frame/comments.md?raw';
+	import demos from '../../../lib/components/frame/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -17,6 +18,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="ratios"
+		demos={demos}
 		title="Aspect ratios"
 		description="The registered .frame-* ladder: 1-1, 4-3, 16-9 and 3-4."
 		align="top"
@@ -47,6 +49,7 @@
 
 	<PreviewStage
 		demo="surface"
+		demos={demos}
 		title="Surface, shape and inset"
 		description="Elevated surface, curved corners and a pad inset framing the media."
 		align="top"
@@ -67,6 +70,7 @@
 
 	<PreviewStage
 		demo="caption"
+		demos={demos}
 		title="Media with caption"
 		description="Growable media region above an in-flow caption bar."
 		align="top"
@@ -89,6 +93,7 @@
 
 	<PreviewStage
 		demo="free"
+		demos={demos}
 		title="Free-height surface"
 		description="No ratio: the frame grows to content and clips with overflow-hidden."
 		align="top"

@@ -14,6 +14,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/drawer/api.md?raw';
 	import comments from '../../../lib/components/drawer/comments.md?raw';
+	import demos from '../../../lib/components/drawer/demos.md?raw';
 
 	const DEMO_WIDTHS: readonly Width[] = ['width-sm', 'width-md', 'width-bs', 'width-lg'];
 	const DEMO_HEIGHTS: readonly Size[] = ['h-md', 'h-lg', 'h-xl', 'h-2xl'];
@@ -57,6 +58,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="sides"
+		demos={demos}
 		title="Edges"
 		description="The same sheet anchored to start, end, top, and bottom. Each opens flush to its edge and slides in."
 		align="top"
@@ -97,6 +99,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Pick an edge, then a width rung for side drawers or a height rung for top and bottom sheets."
 		align="top"
@@ -169,6 +172,7 @@
 
 	<PreviewStage
 		demo="scrolling"
+		demos={demos}
 		title="Pinned Chrome, Scrollable Body"
 		description="Header and footer stay pinned while the body scrolls inside the sheet."
 		align="top"
@@ -201,6 +205,7 @@
 
 	<PreviewStage
 		demo="persistent"
+		demos={demos}
 		title="Dismissal Guard"
 		description="Unchecking dismissal blocks Escape and backdrop clicks and reports them through onDismissAttempt."
 		logs={persistentLogs}
@@ -258,6 +263,7 @@
 
 	<PreviewStage
 		demo="controller"
+		demos={demos}
 		title="Drawer Controller"
 		description="Opens a shared detail sheet from code with createDrawerController() and a typed payload."
 		logs={detailLogs}

@@ -1,6 +1,6 @@
 {
 	"name": "@fractaldesign/fractalsvelte-ui",
-	"version": "3.0.0",
+	"version": "3.1.0",
 	"description": "Zero-CSS accessible Svelte 5 compound component library built on Bits UI and styled strictly with Fractalstyler.",
 	"license": "MIT",
 	"author": "Fractalmandala",
@@ -648,7 +648,7 @@
 		"prepack": "svelte-kit sync && svelte-package && publint",
 		"lint": "node node_modules/@fractaldesign/fractalstyler/lint/cli.ts .",
 		"gate": "node scripts/gate.ts",
-		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && pnpm run lint && pnpm run gate",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && pnpm run lint && pnpm run gate && node scripts/snippet-audit.mjs",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"verify": "pnpm run check && pnpm run prepack"
 	},

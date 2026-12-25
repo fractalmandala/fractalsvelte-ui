@@ -11,6 +11,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/range-slider/api.md?raw';
 	import comments from '../../../lib/components/range-slider/comments.md?raw';
+	import demos from '../../../lib/components/range-slider/demos.md?raw';
 
 	const SHAPES: ControlShape[] = ['rect', 'mincurved', 'modern', 'curved', 'round'];
 
@@ -50,6 +51,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="price-range"
+		demos={demos}
 		title="Two Thumbs, One Span"
 		description="bind:low and bind:high drive the fill through the --from and --value channels."
 		align="top"
@@ -75,6 +77,7 @@
 
 	<PreviewStage
 		demo="ordering"
+		demos={demos}
 		title="Kept Order, Gap &amp; Crossing"
 		description="Default thumbs refuse to swap, gap keeps them apart, and allowCross lets them pass."
 		align="top"
@@ -110,6 +113,7 @@
 
 	<PreviewStage
 		demo="vertical"
+		demos={demos}
 		title="Vertical Channels"
 		description="orientation=&quot;vertical&quot; flips the axis, the cursor, and the fill direction."
 		align="top"
@@ -145,6 +149,7 @@
 
 	<PreviewStage
 		demo="tones-and-sizes"
+		demos={demos}
 		title="Tones, Sizes &amp; Shapes"
 		description="The five tones on the selected span, then the thumb, channel, and shape ladders."
 		align="top"
@@ -200,6 +205,7 @@
 
 	<PreviewStage
 		demo="scale-divisions"
+		demos={demos}
 		title="Tick Scale"
 		description="divisions renders the scale for you; showValue and format label the bounds."
 		align="top"
@@ -241,6 +247,7 @@
 
 	<PreviewStage
 		demo="composed-parts"
+		demos={demos}
 		title="Custom Thumb Content"
 		description="Every part spelled out, with the live value rendered inside each thumb."
 		align="top"
@@ -287,6 +294,7 @@
 
 	<PreviewStage
 		demo="disabled-and-commits"
+		demos={demos}
 		title="Disabled &amp; Commit Events"
 		description="Drag or arrow-key the live pair: every finished gesture is logged below the stage."
 		align="top"

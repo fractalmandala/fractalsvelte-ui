@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/image/api.md?raw';
 	import comments from '../../../lib/components/image/comments.md?raw';
+	import demos from '../../../lib/components/image/demos.md?raw';
 
 	const DEMO_FRAMES: ImageFrame[] = ['1-1', '16-9', '4-3'];
 	const CROP_SHAPES: Shape[] = ['rect', 'modern', 'round'];
@@ -19,7 +20,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="fit" title="Fit" description="The same photo in a 4-3 frame with each object-fit mode." align="top">
+	<PreviewStage demo="fit" demos={demos} title="Fit" description="The same photo in a 4-3 frame with each object-fit mode." align="top">
 		<div class="row wrap ytop gap-md">
 			{#each IMAGE_FITS as fit (fit)}
 				<div class="box gap-xs">
@@ -30,7 +31,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="frames" title="Frames" description="Square, wide and classic aspect frames at a fixed width." align="top">
+	<PreviewStage demo="frames" demos={demos} title="Frames" description="Square, wide and classic aspect frames at a fixed width." align="top">
 		<div class="row wrap ycenter gap-md">
 			{#each DEMO_FRAMES as frame (frame)}
 				<div class="box gap-xs">
@@ -41,7 +42,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="shapes" title="Shapes" description="Shape radius steps applied to a square image." align="top">
+	<PreviewStage demo="shapes" demos={demos} title="Shapes" description="Shape radius steps applied to a square image." align="top">
 		<div class="row wrap ycenter gap-md">
 			{#each CROP_SHAPES as shape (shape)}
 				<div class="box gap-xs">
@@ -52,7 +53,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="placeholder" title="Placeholder" description="A failed source shows the alt-text placeholder, or a custom fallback snippet." align="top">
+	<PreviewStage demo="placeholder" demos={demos} title="Placeholder" description="A failed source shows the alt-text placeholder, or a custom fallback snippet." align="top">
 		<div class="row wrap ycenter gap-md">
 			<div class="box gap-xs">
 				<Image.Root src="/missing-photo.png" alt="Studio portrait" frame="4-3" width="width-md" />

@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/radio-group/api.md?raw';
 	import comments from '../../../lib/components/radio-group/comments.md?raw';
+	import demos from '../../../lib/components/radio-group/demos.md?raw';
 
 	const DEMO_SIZES: readonly Size[] = ['h-sm', 'h-md', 'h-bs'];
 	const OPTIONS = [
@@ -31,6 +32,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="orientations"
+		demos={demos}
 		title="Orientations"
 		description="Vertical and non-wrapping horizontal radio groups shown side by side."
 		align="top"
@@ -64,6 +66,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Supported radio indicator sizes from h-sm to h-bs."
 		align="top"
@@ -80,6 +83,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Disabling the whole group compared with disabling a single option."
 		align="top"

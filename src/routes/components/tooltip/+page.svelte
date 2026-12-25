@@ -13,6 +13,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/tooltip/api.md?raw';
 	import comments from '../../../lib/components/tooltip/comments.md?raw';
+	import demos from '../../../lib/components/tooltip/demos.md?raw';
 
 	let controlledOpen = $state(false);
 </script>
@@ -28,6 +29,7 @@
 	<Tooltip.Provider delayDuration={0} skipDelayDuration={200}>
 		<PreviewStage
 			demo="sides"
+			demos={demos}
 			title="Sides"
 			description="Hover or focus any button to display a directional tooltip across all four sides."
 			align="top"
@@ -49,6 +51,7 @@
 
 		<PreviewStage
 			demo="surfaces-and-shapes"
+			demos={demos}
 			title="Surfaces & Shapes"
 			description="Compare the default inverted tooltip with overlay surfaces and every corner shape."
 			align="top"
@@ -96,6 +99,7 @@
 
 		<PreviewStage
 			demo="icon-triggers"
+			demos={demos}
 			title="Icon Triggers"
 			description="Icon-only Button.Root actions composed into Tooltip.Trigger via child snippets."
 			align="top"
@@ -170,6 +174,7 @@
 
 	<PreviewStage
 		demo="controlled"
+		demos={demos}
 		title="Controlled Tooltip"
 		description="Open and close state driven via bind:open from an external control."
 		align="top"

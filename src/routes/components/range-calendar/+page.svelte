@@ -18,6 +18,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/range-calendar/api.md?raw';
 	import comments from '../../../lib/components/range-calendar/comments.md?raw';
+	import demos from '../../../lib/components/range-calendar/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -26,7 +27,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic-range" title="Basic Range" description="Click a start date then an end date." align="top">
+	<PreviewStage demo="basic-range" demos={demos} title="Basic Range" description="Click a start date then an end date." align="top">
 		<div class="box gap-md xcenter">
 			<RangeCalendar.Root bind:value={basic} placeholder={new CalendarDate(2026, 11, 1)} weekdayFormat="short" calendarLabel="Trip dates">
 				{#snippet children({ months, weekdays })}
@@ -37,7 +38,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="two-month-range" title="Two Month Range" description="Paged months let a range cross a month boundary." align="top">
+	<PreviewStage demo="two-month-range" demos={demos} title="Two Month Range" description="Paged months let a range cross a month boundary." align="top">
 		<div class="box gap-md xcenter">
 			<RangeCalendar.Root bind:value={twoMonth} placeholder={new CalendarDate(2026, 11, 1)} numberOfMonths={2} pagedNavigation calendarLabel="Stay dates">
 				{#snippet children({ months, weekdays })}
@@ -48,7 +49,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="min-max-days" title="Min And Max Days" description="Ranges must span between two and five days." align="top">
+	<PreviewStage demo="min-max-days" demos={demos} title="Min And Max Days" description="Ranges must span between two and five days." align="top">
 		<div class="box gap-md xcenter">
 			<RangeCalendar.Root bind:value={limited} placeholder={new CalendarDate(2026, 11, 1)} minDays={2} maxDays={5} calendarLabel="Short stay">
 				{#snippet children({ months, weekdays })}
@@ -59,7 +60,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="surfaces" title="Surfaces" description="Elevated, outlined and paneled calendar surfaces." align="top">
+	<PreviewStage demo="surfaces" demos={demos} title="Surfaces" description="Elevated, outlined and paneled calendar surfaces." align="top">
 		<div class="row wrap gap-lg xcenter">
 			{#each INLINE as surface (surface)}
 				<RangeCalendar.Root bind:value={surfaceValue} placeholder={new CalendarDate(2026, 11, 1)} {surface} calendarLabel={surface}>

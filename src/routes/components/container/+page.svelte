@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/container/api.md?raw';
 	import comments from '../../../lib/components/container/comments.md?raw';
+	import demos from '../../../lib/components/container/demos.md?raw';
 
 	const SIZES: readonly Measure[] = ['measure-sm', 'measure-xl', 'measure-3xl'];
 </script>
@@ -16,7 +17,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="sizes" title="Sizes" description="Containers clamped at different measure steps, each centred." align="top">
+	<PreviewStage demo="sizes" demos={demos} title="Sizes" description="Containers clamped at different measure steps, each centred." align="top">
 		<div class="box gap-lg wfull">
 			{#each SIZES as size (size)}
 				<Container.Root {size}>
@@ -26,13 +27,13 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="fluid" title="Fluid" description="measure-full drops the clamp and fills the line." align="top">
+	<PreviewStage demo="fluid" demos={demos} title="Fluid" description="measure-full drops the clamp and fills the line." align="top">
 		<Container.Root size="measure-full">
 			<div class="elevated modern pad-md text-sm wfull">Full-bleed content, capped only by the page.</div>
 		</Container.Root>
 	</PreviewStage>
 
-	<PreviewStage demo="stacking" title="Stacking" description="Gap and pad composing inside a container." align="top">
+	<PreviewStage demo="stacking" demos={demos} title="Stacking" description="Gap and pad composing inside a container." align="top">
 		<Container.Root size="measure-lg" gap="gap-md" pad="pad-lg">
 			<div class="elevated modern pad-md text-sm">First block</div>
 			<div class="elevated modern pad-md text-sm">Second block</div>

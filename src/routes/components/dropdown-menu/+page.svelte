@@ -16,6 +16,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/dropdown-menu/api.md?raw';
 	import comments from '../../../lib/components/dropdown-menu/comments.md?raw';
+	import demos from '../../../lib/components/dropdown-menu/demos.md?raw';
 
 	const DEMO_WIDTHS: readonly Width[] = ['width-xs', 'width-sm', 'width-md'];
 
@@ -36,6 +37,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="actions-and-groups"
+		demos={demos}
 		title="Actions & Groups"
 		description="Grouped menu actions with icons, divider separator, and destructive tone item."
 		align="top"
@@ -95,6 +97,7 @@
 
 	<PreviewStage
 		demo="checkbox-and-radio"
+		demos={demos}
 		title="Checkbox & Radio Items"
 		description="Persistent checkbox toggles and mutually exclusive radio selection inside a dropdown."
 		align="top"
@@ -135,6 +138,7 @@
 
 	<PreviewStage
 		demo="submenus"
+		demos={demos}
 		title="Nested Submenus"
 		description="Cascading submenu opened via pointer hover or ArrowRight on SubTrigger."
 		align="top"
@@ -183,6 +187,7 @@
 
 	<PreviewStage
 		demo="surfaces-and-widths"
+		demos={demos}
 		title="Surfaces & Widths"
 		description="Overlay surfaces and width-* menu panel rungs."
 		align="top"

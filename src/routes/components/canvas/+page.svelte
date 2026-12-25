@@ -9,13 +9,14 @@
 		Canvas,
 		type CanvasFrame,
 		type CanvasTool
-	} from '../../../lib/components/canvas/index.js';
+	} from '@fractaldesign/fractalsvelte-ui/canvas';
 	import ApiReference from '../../../workbench/ApiReference.svelte';
 	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import Readout from '../../../workbench/Readout.svelte';
 	import api from '../../../lib/components/canvas/api.md?raw';
 	import comments from '../../../lib/components/canvas/comments.md?raw';
+	import demos from '../../../lib/components/canvas/demos.md?raw';
 
 	let tool = $state<CanvasTool>('pen');
 	let width = $state(2);
@@ -36,6 +37,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="drawing"
+		demos={demos}
 		title="Free Drawing"
 		description="Draw with the pen; undo, redo, clear, and download the result as a PNG."
 		align="top"
@@ -53,6 +55,7 @@
 
 	<PreviewStage
 		demo="tools"
+		demos={demos}
 		title="Pen, Eraser & Ink"
 		description="Tool buttons switch the active pen; width and color drive every new stroke."
 		align="top"
@@ -85,6 +88,7 @@
 
 	<PreviewStage
 		demo="frames"
+		demos={demos}
 		title="Frames"
 		description="The board fills square, portrait, and wide frames without losing its strokes."
 		align="top"
@@ -103,6 +107,7 @@
 
 	<PreviewStage
 		demo="actions"
+		demos={demos}
 		title="History & Disabled"
 		description="Every action button in one bar, with the stroke counter and a disabled switch."
 		align="top"

@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/toast/api.md?raw';
 	import comments from '../../../lib/components/toast/comments.md?raw';
+	import demos from '../../../lib/components/toast/demos.md?raw';
 
 	const toneToasts = createToastController({ limit: 4 });
 	const queueToasts = createToastController({ duration: 6000, limit: 3 });
@@ -128,6 +129,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="One toast per tone. Danger renders as role=alert; the rest announce politely."
 		align="top"
@@ -151,6 +153,7 @@
 
 	<PreviewStage
 		demo="queue"
+		demos={demos}
 		title="Imperative Queue"
 		description="createToastController(): sticky update-in-place, a capped queue, and dismiss-all."
 		logs={queueLogs}
@@ -171,6 +174,7 @@
 
 	<PreviewStage
 		demo="declarative"
+		demos={demos}
 		title="Declarative Items"
 		description="Toast.Item written in markup with bind:open and custom children content."
 		align="top"
@@ -219,6 +223,7 @@
 
 	<PreviewStage
 		demo="pause-progress"
+		demos={demos}
 		title="Pause &amp; Progress"
 		description="Countdown bars tick down live; hovering the corner or tabbing into a toast pauses every timer in the region."
 		align="top"
@@ -260,6 +265,7 @@
 
 	<PreviewStage
 		demo="actions"
+		demos={demos}
 		title="Actions &amp; Persistence"
 		description="Undo actions, keepsOpen actions, and a non-dismissible pinned toast."
 		logs={actionLogs}

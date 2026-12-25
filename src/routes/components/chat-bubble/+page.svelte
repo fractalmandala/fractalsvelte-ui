@@ -12,6 +12,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/chat-bubble/api.md?raw';
 	import comments from '../../../lib/components/chat-bubble/comments.md?raw';
+	import demos from '../../../lib/components/chat-bubble/demos.md?raw';
 </script>
 
 {#snippet avatarAmrit()}
@@ -47,6 +48,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="sides"
+		demos={demos}
 		title="Sides"
 		description="Other-side and own-side bubbles, each with an avatar, sender name and timestamp."
 		align="top"
@@ -67,6 +69,7 @@
 
 	<PreviewStage
 		demo="surfaces"
+		demos={demos}
 		title="Surfaces"
 		description="Every bubble surface rung, each carrying its own ink."
 		align="top"
@@ -82,6 +85,7 @@
 
 	<PreviewStage
 		demo="status"
+		demos={demos}
 		title="Delivery status"
 		description="The sending, sent, delivered and read ladder with its status glyphs."
 		align="top"
@@ -98,6 +102,7 @@
 
 	<PreviewStage
 		demo="actions"
+		demos={demos}
 		title="Actions"
 		description="Copy, reply and react controls grouped under the bubble."
 		align="top"
@@ -114,6 +119,7 @@
 
 	<PreviewStage
 		demo="tail"
+		demos={demos}
 		title="Tail"
 		description="The plain-corner stand-in for a speech tail, against the rounded default."
 		align="top"

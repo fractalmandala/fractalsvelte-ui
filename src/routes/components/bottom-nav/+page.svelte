@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/bottom-nav/api.md?raw';
 	import comments from '../../../lib/components/bottom-nav/comments.md?raw';
+	import demos from '../../../lib/components/bottom-nav/demos.md?raw';
 
 	let barActive = $state('home');
 	let toneActive = $state('inbox');
@@ -22,6 +23,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Tab Bar"
 		description="Spread distribution with glyph icons and a bound active value; the bar is placed by the caller, not pinned."
 		align="top"
@@ -55,6 +57,7 @@
 
 	<PreviewStage
 		demo="badges"
+		demos={demos}
 		title="Badges & Disabled Tab"
 		description="Danger badge on the message count, neutral badge on alerts, an inert tab skipped by the arrows."
 		align="top"
@@ -89,6 +92,7 @@
 
 	<PreviewStage
 		demo="non-roving"
+		demos={demos}
 		title="Centred Tab-Through Bar"
 		description="roving set to false gives every tab its own tab stop; distribution centres the group."
 		align="top"

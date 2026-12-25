@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/segmented-control/api.md?raw';
 	import comments from '../../../lib/components/segmented-control/comments.md?raw';
+	import demos from '../../../lib/components/segmented-control/demos.md?raw';
 
 	let view = $state('list');
 	let density = $state('h-md');
@@ -24,6 +25,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic"
 		description="Three labelled segments bound to a view state with a live readout."
 		align="top"
@@ -53,6 +55,7 @@
 
 	<PreviewStage
 		demo="icon-segments"
+		demos={demos}
 		title="Icon-Only Segments"
 		description="iconOnly square segments named through aria-label instead of visible text."
 		align="top"
@@ -79,6 +82,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Segments sized from h-sm to h-lg inside the same track."
 		align="top"
@@ -112,6 +116,7 @@
 
 	<PreviewStage
 		demo="vertical"
+		demos={demos}
 		title="Vertical"
 		description="orientation='vertical' stacks segments and moves arrow navigation to the block axis."
 		align="top"
@@ -139,6 +144,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Disabling the whole control compared with disabling a single segment."
 		align="top"

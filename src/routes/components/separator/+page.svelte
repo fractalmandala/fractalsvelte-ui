@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/separator/api.md?raw';
 	import comments from '../../../lib/components/separator/comments.md?raw';
+	import demos from '../../../lib/components/separator/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -19,6 +20,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="orientations"
+		demos={demos}
 		title="Orientations"
 		description="Horizontal section divider and vertical inline divider shown side by side."
 		align="top"
@@ -42,6 +44,7 @@
 
 	<PreviewStage
 		demo="vertical-sizes"
+		demos={demos}
 		title="Vertical Sizes"
 		description="All height steps applied to vertical separators from h-xs to h-3xl."
 		align="top"
@@ -58,6 +61,7 @@
 
 	<PreviewStage
 		demo="section-and-toolbar"
+		demos={demos}
 		title="Section & Toolbar Example"
 		description="Combine a horizontal section divider with a vertical divider inside a compact toolbar."
 		align="top"

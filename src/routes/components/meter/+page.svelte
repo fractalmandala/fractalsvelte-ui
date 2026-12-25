@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/meter/api.md?raw';
 	import comments from '../../../lib/components/meter/comments.md?raw';
+	import demos from '../../../lib/components/meter/demos.md?raw';
 
 	const DEMO_SIZES: readonly Size[] = ['h-xs', 'h-sm', 'h-md', 'h-bs'];
 
@@ -23,6 +24,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="values"
+		demos={demos}
 		title="Values"
 		description="Low, medium, and high scalar levels plus an interactive quota bar."
 		align="top"
@@ -80,6 +82,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="All five status tones: neutral, info, success, warning, and danger."
 		align="top"
@@ -96,6 +99,7 @@
 
 	<PreviewStage
 		demo="sizes-and-shapes"
+		demos={demos}
 		title="Sizes & Shapes"
 		description="Bar height steps from h-xs to h-bs and all five corner shapes."
 		align="top"

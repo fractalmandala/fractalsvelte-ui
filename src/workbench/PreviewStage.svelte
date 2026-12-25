@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
+	import { demo_snippets } from './demo-snippets.js';
 
 	interface Props {
 		demo: string;
@@ -10,6 +11,7 @@
 		controls?: Snippet;
 		children: Snippet;
 		logs?: string[];
+		demos?: string;
 	}
 
 	let {
@@ -20,8 +22,24 @@
 		stageHeight = 'auto',
 		controls,
 		children,
-		logs
+		logs,
+		demos
 	}: Props = $props();
+
+	let snippet = $derived(demos ? demo_snippets(demos).get(demo) : undefined);
+
+	let copied = $state(false);
+
+	async function copy_code() {
+		if (!snippet) return;
+		try {
+			await navigator.clipboard.writeText(snippet);
+		} catch {
+			return;
+		}
+		copied = true;
+		setTimeout(() => (copied = false), 1600);
+	}
 </script>
 
 <section class="elevated modern box overflow-hidden wfull min0" data-demo={demo}>
@@ -62,6 +80,22 @@
 			<div class="wfull row xcenter ta-l min0">
 				{@render children()}
 			</div>
+		</div>
+	{/if}
+
+	{#if snippet}
+		<div class="box bt-sub bg-surface ta-l min0">
+			<div class="row xbetween ycenter gap-xs pad-sm">
+				<span class="text-xs font-mono text-muted">Usage</span>
+				<button
+					type="button"
+					class="row ycenter gap-xs px-sm py-xs round text-xs font-mono bg-panel border-subtle text-secondary"
+					onclick={copy_code}
+				>
+					{copied ? 'Copied' : 'Copy'}
+				</button>
+			</div>
+			<pre class="pad-sm scroll-x font-mono text-xs text-primary">{snippet}</pre>
 		</div>
 	{/if}
 

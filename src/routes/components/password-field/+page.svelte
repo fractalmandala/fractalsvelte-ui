@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/password-field/api.md?raw';
 	import comments from '../../../lib/components/password-field/comments.md?raw';
+	import demos from '../../../lib/components/password-field/demos.md?raw';
 	import { CONTROL_SHAPES, type Size } from '@fractaldesign/fractalsvelte-ui/tokens';
 
 	const DEMO_SIZES: readonly Size[] = ['h-md', 'h-lg', 'h-xl'];
@@ -29,6 +30,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="reveal"
+		demos={demos}
 		title="Reveal Toggle"
 		description="The eye button flips the real input type; aria-pressed and the label track the state."
 		align="top"
@@ -43,6 +45,7 @@
 
 	<PreviewStage
 		demo="composed"
+		demos={demos}
 		title="Composed Change Password"
 		description="Field.Root with labels and hints; autocomplete hints differ for current versus new passwords."
 		align="top"
@@ -72,6 +75,7 @@
 
 	<PreviewStage
 		demo="bound-visibility"
+		demos={demos}
 		title="Global Reveal"
 		description="bind:visible wired to one Switch; the fields hide their own toggles with showToggle={false}."
 		align="top"
@@ -88,6 +92,7 @@
 
 	<PreviewStage
 		demo="sizes-states"
+		demos={demos}
 		title="Sizes & States"
 		description="Height rungs, corner shapes, and the disabled, readonly, and invalid treatments."
 		align="top"

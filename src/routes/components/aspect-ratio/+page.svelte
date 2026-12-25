@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/aspect-ratio/api.md?raw';
 	import comments from '../../../lib/components/aspect-ratio/comments.md?raw';
+	import demos from '../../../lib/components/aspect-ratio/demos.md?raw';
 
 	const RATIOS = [
 		{ label: '16 / 9', value: 16 / 9 },
@@ -25,6 +26,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="ratios"
+		demos={demos}
 		title="Ratios"
 		description="Frames locked to 16 / 9, 4 / 3, 1 / 1, and 3 / 4 inside matching widths."
 		align="top"
@@ -45,6 +47,7 @@
 
 	<PreviewStage
 		demo="shapes"
+		demos={demos}
 		title="Shapes"
 		description="Container corner shapes from rect to curved applied to 16 / 9 frames."
 		align="top"
@@ -64,6 +67,7 @@
 
 	<PreviewStage
 		demo="media-cover"
+		demos={demos}
 		title="Media Cover"
 		description="Cover-fit image cropped cleanly inside 16 / 9 and 1 / 1 frames."
 		align="top"

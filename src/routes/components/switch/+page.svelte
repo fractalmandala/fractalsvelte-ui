@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/switch/api.md?raw';
 	import comments from '../../../lib/components/switch/comments.md?raw';
+	import demos from '../../../lib/components/switch/demos.md?raw';
 
 	const uid = $props.id();
 	let offSwitch = $state(false);
@@ -26,6 +27,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="States"
 		description="Interactive off and on switches alongside disabled off and disabled on states."
 		align="top"
@@ -59,6 +61,7 @@
 
 	<PreviewStage
 		demo="settings-list"
+		demos={demos}
 		title="Settings List"
 		description="Switches aligned cleanly inside settings rows with live state indicators."
 		align="top"

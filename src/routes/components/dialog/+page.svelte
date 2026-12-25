@@ -14,6 +14,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/dialog/api.md?raw';
 	import comments from '../../../lib/components/dialog/comments.md?raw';
+	import demos from '../../../lib/components/dialog/demos.md?raw';
 
 	const DEMO_WIDTHS: readonly Width[] = [
 		'width-xs',
@@ -85,6 +86,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="surfaces"
+		demos={demos}
 		title="Surfaces"
 		description="Open each dialog to inspect elevated, overlayed, paneled, and glass surface treatments."
 		align="top"
@@ -125,6 +127,7 @@
 
 	<PreviewStage
 		demo="shapes-and-widths"
+		demos={demos}
 		title="Shapes & Widths"
 		description="Inspect every container corner shape and width step from width-xs to width-lg."
 		align="top"
@@ -186,6 +189,7 @@
 
 	<PreviewStage
 		demo="dismissal-guard"
+		demos={demos}
 		title="Dismissal Guard"
 		description="Unchecking dismissal locks Escape and backdrop clicks while notifying onDismissAttempt."
 		logs={guardLogs}
@@ -255,6 +259,7 @@
 
 	<PreviewStage
 		demo="nested"
+		demos={demos}
 		title="Nested Dialogs"
 		description="Opening a confirmation dialog inside another shifts and scales the parent back."
 		align="top"
@@ -303,6 +308,7 @@
 
 	<PreviewStage
 		demo="controller"
+		demos={demos}
 		title="Dialog Controller"
 		description="Opens a shared dialog with payload and awaits a typed return value."
 		logs={controllerLogs}

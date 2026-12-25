@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/rating-group/api.md?raw';
 	import comments from '../../../lib/components/rating-group/comments.md?raw';
+	import demos from '../../../lib/components/rating-group/demos.md?raw';
 
 	const DEMO_SIZES: readonly Size[] = ['h-sm', 'h-md', 'h-bs', 'h-lg'];
 
@@ -24,6 +25,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="interactive"
+		demos={demos}
 		title="Interactive"
 		description="Click stars or navigate with arrow keys and reset back to zero."
 		align="top"
@@ -41,6 +43,7 @@
 
 	<PreviewStage
 		demo="half-stars"
+		demos={demos}
 		title="Half Stars"
 		description="Setting allowHalf lets users pick 0.5 increments by clicking left or right halves."
 		align="top"
@@ -60,6 +63,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Star hit-area and icon scaling across h-sm, h-md, h-bs, and h-lg."
 		align="top"
@@ -76,6 +80,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="Active star tint across all five status tones."
 		align="top"
@@ -92,6 +97,7 @@
 
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="Readonly & Disabled"
 		description="Interactive control alongside readonly and disabled states."
 		align="top"

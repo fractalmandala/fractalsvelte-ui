@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/pagination/api.md?raw';
 	import comments from '../../../lib/components/pagination/comments.md?raw';
+	import demos from '../../../lib/components/pagination/demos.md?raw';
 
 	let basicPage = $state(1);
 	let compactSiblingPage = $state(6);
@@ -30,6 +31,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic Pagination"
 		description="Default auto-rendered bar showing Prev, Page numbers, Ellipsis, Next, and live range."
 		align="top"
@@ -45,6 +47,7 @@
 
 	<PreviewStage
 		demo="sibling-count"
+		demos={demos}
 		title="Sibling Window Comparison"
 		description="Compare narrow siblingCount={0} against wide siblingCount={2} windows around page 6."
 		align="top"
@@ -64,6 +67,7 @@
 
 	<PreviewStage
 		demo="custom-layout"
+		demos={demos}
 		title="Custom Layout Snippet"
 		description="Override the child snippet for text Prev/Next buttons and an inline range summary."
 		align="top"
@@ -90,6 +94,7 @@
 
 	<PreviewStage
 		demo="compact-and-boundaries"
+		demos={demos}
 		title="Boundary States"
 		description="First and last page states disable PrevButton and NextButton automatically."
 		align="top"

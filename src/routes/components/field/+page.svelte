@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/field/api.md?raw';
 	import comments from '../../../lib/components/field/comments.md?raw';
+	import demos from '../../../lib/components/field/demos.md?raw';
 
 	const uid = $props.id();
 	let handle = $state('');
@@ -18,7 +19,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="composed" title="Composed Field" description="Label, input, helper text, and live validation." align="top">
+	<PreviewStage demo="composed" demos={demos} title="Composed Field" description="Label, input, helper text, and live validation." align="top">
 		<div class="box gap-md wfull measure-md">
 			<Field.Root>
 				<Label.Root for={uid}>Handle</Label.Root>

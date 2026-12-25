@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/scroll-area/api.md?raw';
 	import comments from '../../../lib/components/scroll-area/comments.md?raw';
+	import demos from '../../../lib/components/scroll-area/demos.md?raw';
 
 	const TAGS = Array.from({ length: 24 }, (_, idx) => `v0.1.${idx} — Release tag`);
 	const VISIBILITY_TYPES: readonly NonNullable<ScrollAreaRootProps['type']>[] = [
@@ -26,6 +27,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="vertical"
+		demos={demos}
 		title="Vertical"
 		description="Fixed-height scrollable list with a custom vertical track and thumb."
 		align="top"
@@ -56,6 +58,7 @@
 
 	<PreviewStage
 		demo="horizontal"
+		demos={demos}
 		title="Horizontal"
 		description="Horizontally scrolling item strip with a custom bottom scrollbar."
 		align="top"
@@ -83,6 +86,7 @@
 
 	<PreviewStage
 		demo="both-axes"
+		demos={demos}
 		title="Both Axes"
 		description="Two-dimensional scrolling matrix using vertical, horizontal, and corner tracks."
 		align="top"
@@ -114,6 +118,7 @@
 
 	<PreviewStage
 		demo="visibility-types"
+		demos={demos}
 		title="Scrollbar Visibility Modes"
 		description="Compare hover, scroll, auto, and always scrollbar visibility behaviors."
 		align="top"

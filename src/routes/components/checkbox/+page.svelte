@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/checkbox/api.md?raw';
 	import comments from '../../../lib/components/checkbox/comments.md?raw';
+	import demos from '../../../lib/components/checkbox/demos.md?raw';
 
 	const DEMO_SIZES: readonly Size[] = ['h-sm', 'h-md', 'h-bs'];
 	const GROUP_ITEMS = [
@@ -33,6 +34,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="States"
 		description="Interactive unchecked, checked, indeterminate, and disabled checkboxes."
 		align="top"
@@ -71,6 +73,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Supported checkbox dimensions from h-sm to h-bs."
 		align="top"
@@ -87,6 +90,7 @@
 
 	<PreviewStage
 		demo="shapes"
+		demos={demos}
 		title="Shapes"
 		description="All five corner radius steps from sharp to round."
 		align="top"
@@ -103,6 +107,7 @@
 
 	<PreviewStage
 		demo="group-orientations"
+		demos={demos}
 		title="Group Orientations & Shared Array"
 		description="Vertical and non-wrapping horizontal Checkbox.Group synced to one shared string[] value."
 		align="top"
@@ -159,6 +164,7 @@
 
 	<PreviewStage
 		demo="group-disabled"
+		demos={demos}
 		title="Disabled Group"
 		description="Setting disabled on Checkbox.Group locks every checkbox in the group together."
 		align="top"

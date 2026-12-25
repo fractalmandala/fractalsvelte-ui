@@ -5,6 +5,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/copy-button/api.md?raw';
 	import comments from '../../../lib/components/copy-button/comments.md?raw';
+	import demos from '../../../lib/components/copy-button/demos.md?raw';
 
 	let lastCopied = $state('nothing yet');
 	let logs = $state<string[]>([]);
@@ -26,6 +27,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="icon-only"
+		demos={demos}
 		title="Icon Only"
 		description="Square buttons morph to a check while copied; the getter payload tracks live state."
 	>
@@ -44,6 +46,7 @@
 
 	<PreviewStage
 		demo="with-label"
+		demos={demos}
 		title="With Label"
 		description="Children content flips to the copied label, then reverts after one second."
 	>
@@ -68,6 +71,7 @@
 
 	<PreviewStage
 		demo="feedback-log"
+		demos={demos}
 		title="Copy Events"
 		description="onCopy fires once per successful write and fills the log below."
 		align="top"

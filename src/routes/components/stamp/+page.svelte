@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/stamp/api.md?raw';
 	import comments from '../../../lib/components/stamp/comments.md?raw';
+	import demos from '../../../lib/components/stamp/demos.md?raw';
 
 	const TONES = ['neutral', 'info', 'success', 'warning', 'danger'] as const;
 	const RATIOS: readonly StampRatio[] = ['1-1', '4-3', '16-9'];
@@ -19,7 +20,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="inline-status" title="Inline status" description="Icon and dot stamps in the five tones, flowing with text." align="top">
+	<PreviewStage demo="inline-status" demos={demos} title="Inline status" description="Icon and dot stamps in the five tones, flowing with text." align="top">
 		<div class="box gap-lg wfull">
 			<div class="row wrap ycenter gap-md">
 				{#each TONES as tone (tone)}
@@ -49,7 +50,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="pills" title="Date pills" description="Short labels become pills; a bare tile stays square." align="top">
+	<PreviewStage demo="pills" demos={demos} title="Date pills" description="Short labels become pills; a bare tile stays square." align="top">
 		<div class="box gap-md wfull">
 			<div class="row wrap ycenter gap-md">
 				<Stamp.Root tone="info" size="h-bs" text="3 days ago" />
@@ -73,7 +74,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="variants" title="Variants" description="solid, soft and plain over the same tone ladder." align="top">
+	<PreviewStage demo="variants" demos={demos} title="Variants" description="solid, soft and plain over the same tone ladder." align="top">
 		<div class="box gap-lg wfull">
 			{#each VARIANTS as variant (variant)}
 				<div class="box gap-sm min0">
@@ -88,7 +89,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="pinned" title="Pinned corners" description="Stamps pinned to the corners of a positioned Stamp.Frame." align="top">
+	<PreviewStage demo="pinned" demos={demos} title="Pinned corners" description="Stamps pinned to the corners of a positioned Stamp.Frame." align="top">
 		<div class="row wrap gap-lg">
 			{#each RATIOS as ratio (ratio)}
 				<Stamp.Frame {ratio} surface="panel" class="measure-sm">

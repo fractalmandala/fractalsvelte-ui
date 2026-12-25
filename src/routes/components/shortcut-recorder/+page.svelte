@@ -1,14 +1,15 @@
 <script lang="ts">
 	import { Icon } from '@fractaldesign/icons';
 	import { luCommand, luZap } from '@fractaldesign/icons/lucide';
-	import { ShortcutRecorder, detectShortcutPlatform } from '../../../lib/components/shortcut-recorder/index.js';
-	import type { ShortcutChord } from '../../../lib/components/shortcut-recorder/index.js';
+	import { ShortcutRecorder, detectShortcutPlatform } from '@fractaldesign/fractalsvelte-ui/shortcut-recorder';
+	import type { ShortcutChord } from '@fractaldesign/fractalsvelte-ui/shortcut-recorder';
 	import ApiReference from '../../../workbench/ApiReference.svelte';
 	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import Readout from '../../../workbench/Readout.svelte';
 	import api from '../../../lib/components/shortcut-recorder/api.md?raw';
 	import comments from '../../../lib/components/shortcut-recorder/comments.md?raw';
+	import demos from '../../../lib/components/shortcut-recorder/demos.md?raw';
 
 	let basicValue = $state('mod+k');
 	let basicDetail = $state<ShortcutChord | null>(null);
@@ -59,6 +60,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Record And Clear"
 		description="One bindable string holds the chord; Escape cancels, Backspace clears, and the structured detail carries ids and cap labels."
 		align="top"
@@ -93,6 +95,7 @@
 
 	<PreviewStage
 		demo="guardrails"
+		demos={demos}
 		title="Required Modifiers And Reserved Chords"
 		description="A bare key or a chord in the reserved list is refused with a danger hint, and the previous binding survives."
 		align="top"
@@ -127,6 +130,7 @@
 
 	<PreviewStage
 		demo="platform-glyphs"
+		demos={demos}
 		title="One Chord, Three Platforms"
 		description="All three fields are bound to the same stored string; only the rendered glyph set differs."
 		align="top"
@@ -181,6 +185,7 @@
 	{/snippet}
 	<PreviewStage
 		demo="custom-slots"
+		demos={demos}
 		title="Composed Parts"
 		description="showTrigger={false} plus a children snippet builds a custom button body, and Chord renders outside any recorder as a read-only cap set."
 		align="top"

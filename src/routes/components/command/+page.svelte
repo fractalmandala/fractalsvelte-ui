@@ -17,6 +17,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/command/api.md?raw';
 	import comments from '../../../lib/components/command/comments.md?raw';
+	import demos from '../../../lib/components/command/demos.md?raw';
 
 	let paletteQuery = $state('');
 	let lastCommand = $state('None executed');
@@ -39,6 +40,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="palette"
+		demos={demos}
 		title="Command Palette"
 		description="Type to filter suggestions across Actions and Navigation groups cleanly."
 		align="top"
@@ -115,6 +117,7 @@
 
 	<PreviewStage
 		demo="dialog-palette"
+		demos={demos}
 		title="Command Dialog"
 		description="Command.Root embedded directly inside Dialog.Content for modal launcher overlays."
 		align="top"
@@ -162,6 +165,7 @@
 
 	<PreviewStage
 		demo="groups-and-empty"
+		demos={demos}
 		title="Group Auto-Hide & Empty State"
 		description="Groups with zero matching items automatically hide while Command.Empty renders cleanly."
 		align="top"
@@ -200,6 +204,7 @@
 
 	<PreviewStage
 		demo="surfaces"
+		demos={demos}
 		title="Surfaces"
 		description="All five Fractalstyler inline surface recipes applied to Command.Root."
 		align="top"

@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/tabs/api.md?raw';
 	import comments from '../../../lib/components/tabs/comments.md?raw';
+	import demos from '../../../lib/components/tabs/demos.md?raw';
 
 	const TRIGGER_SIZES: readonly Size[] = ['h-sm', 'h-md', 'h-bs', 'h-lg'];
 
@@ -27,6 +28,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="orientations"
+		demos={demos}
 		title="Orientations"
 		description="Horizontal and vertical tab lists shown simultaneously."
 		align="top"
@@ -88,6 +90,7 @@
 
 	<PreviewStage
 		demo="sizes-and-shapes"
+		demos={demos}
 		title="Sizes & Shapes"
 		description="Trigger height steps and corner shapes shown directly on Tabs.Trigger."
 		align="top"
@@ -119,6 +122,7 @@
 
 	<PreviewStage
 		demo="activation-mode"
+		demos={demos}
 		title="Activation Mode"
 		description="Focus a trigger and press ArrowRight: automatic switches panels immediately, while manual waits for Enter or Space."
 		align="top"
@@ -168,6 +172,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Disabling an individual tab trigger compared with disabling the whole tab list."
 		align="top"

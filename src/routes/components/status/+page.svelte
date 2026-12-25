@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/status/api.md?raw';
 	import comments from '../../../lib/components/status/comments.md?raw';
+	import demos from '../../../lib/components/status/demos.md?raw';
 
 	const DOT_VARIANTS: Variant[] = ['primary', 'secondary', 'themed', 'info', 'success', 'warning', 'danger'];
 	const LIVE_TONES: Tone[] = ['info', 'success', 'warning', 'danger'];
@@ -17,7 +18,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="tones" title="Tones" description="A pill per semantic tone, labelled with text." align="top">
+	<PreviewStage demo="tones" demos={demos} title="Tones" description="A pill per semantic tone, labelled with text." align="top">
 		<div class="row wrap xcenter ycenter gap-sm">
 			{#each TONES as tone (tone)}
 				<Status.Root {tone} label={tone} />
@@ -25,7 +26,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="lite" title="Lite" description="Outline-only pills without the tinted surface." align="top">
+	<PreviewStage demo="lite" demos={demos} title="Lite" description="Outline-only pills without the tinted surface." align="top">
 		<div class="row wrap xcenter ycenter gap-sm">
 			{#each LIVE_TONES as tone (tone)}
 				<Status.Root {tone} lite>{tone}</Status.Root>
@@ -33,7 +34,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="animated" title="Animated" description="A live pill pulsing its dot next to a static one." align="top">
+	<PreviewStage demo="animated" demos={demos} title="Animated" description="A live pill pulsing its dot next to a static one." align="top">
 		<div class="row wrap xcenter ycenter gap-md">
 			<Status.Root tone="success" animated live label="Online" />
 			<Status.Root tone="success" label="Online" />
@@ -41,7 +42,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="dot" title="Dot" description="Standalone Status.Dot indicators across variants, each labelled for screen readers." align="top">
+	<PreviewStage demo="dot" demos={demos} title="Dot" description="Standalone Status.Dot indicators across variants, each labelled for screen readers." align="top">
 		<div class="row wrap xcenter ycenter gap-lg">
 			{#each DOT_VARIANTS as variant (variant)}
 				<div class="row ycenter gap-xs">

@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/empty-state/api.md?raw';
 	import comments from '../../../lib/components/empty-state/comments.md?raw';
+	import demos from '../../../lib/components/empty-state/demos.md?raw';
 
 	const catalogue = ['Asteroid', 'Basalt', 'Cinder', 'Drift', 'Ember'];
 
@@ -31,6 +32,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="classic"
+		demos={demos}
 		title="Classic"
 		description="Default centred stacked state with framed media, one heading and one action."
 	>
@@ -49,6 +51,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="sm, md and lg side by side: the pad, gap, media and type ladders move together."
 		align="top"
@@ -86,6 +89,7 @@
 
 	<PreviewStage
 		demo="inline"
+		demos={demos}
 		title="Inline"
 		description="Horizontal orientation: the copy grows and the action is pushed to the trailing edge."
 		align="top"
@@ -123,6 +127,7 @@
 
 	<PreviewStage
 		demo="search"
+		demos={demos}
 		title="Filtered List"
 		description="Custom Media children, an unframed glyph and a live region so the state is announced as the filter empties the list."
 		align="top"

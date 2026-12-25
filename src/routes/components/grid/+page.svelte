@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/grid/api.md?raw';
 	import comments from '../../../lib/components/grid/comments.md?raw';
+	import demos from '../../../lib/components/grid/demos.md?raw';
 
 	const COLUMNS: readonly GridCols[] = [2, 3, 4];
 	const GAPS: readonly Gap[] = ['gap-xs', 'gap-bs', 'gap-xl'];
@@ -18,7 +19,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="columns" title="Columns" description="Two, three and four track grids; each folds down on narrow viewports." align="top">
+	<PreviewStage demo="columns" demos={demos} title="Columns" description="Two, three and four track grids; each folds down on narrow viewports." align="top">
 		<div class="box gap-lg wfull">
 			{#each COLUMNS as cols (cols)}
 				<Grid.Root {cols}>
@@ -30,7 +31,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="spans" title="Spans" description="Grid.Cell spanning several tracks of a six column grid." align="top">
+	<PreviewStage demo="spans" demos={demos} title="Spans" description="Grid.Cell spanning several tracks of a six column grid." align="top">
 		<Grid.Root cols={6}>
 			<Grid.Cell span={4}>
 				<div class="elevated modern pad-md text-sm wfull">Span four</div>
@@ -47,7 +48,7 @@
 		</Grid.Root>
 	</PreviewStage>
 
-	<PreviewStage demo="gaps" title="Gaps" description="Gap steps between the cells of a four track grid." align="top">
+	<PreviewStage demo="gaps" demos={demos} title="Gaps" description="Gap steps between the cells of a four track grid." align="top">
 		<div class="box gap-lg wfull">
 			{#each GAPS as gap (gap)}
 				<Grid.Root cols={4} {gap}>

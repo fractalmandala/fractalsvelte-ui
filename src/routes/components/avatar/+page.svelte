@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/avatar/api.md?raw';
 	import comments from '../../../lib/components/avatar/comments.md?raw';
+	import demos from '../../../lib/components/avatar/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -18,6 +19,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="image-and-fallback"
+		demos={demos}
 		title="Image & Fallback"
 		description="Loaded portrait, delayed reveal with initial fallback, and broken-source initials fallback."
 		align="top"
@@ -51,6 +53,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Every height step from h-xs to h-3xl."
 		align="top"
@@ -71,6 +74,7 @@
 
 	<PreviewStage
 		demo="shapes"
+		demos={demos}
 		title="Shapes"
 		description="Every corner radius preset from rect to round."
 		align="top"
@@ -90,6 +94,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="Fallback initials rendered across all five status tones."
 		align="top"

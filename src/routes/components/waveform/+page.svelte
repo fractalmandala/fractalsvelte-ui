@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/waveform/api.md?raw';
 	import comments from '../../../lib/components/waveform/comments.md?raw';
+	import demos from '../../../lib/components/waveform/demos.md?raw';
 
 	let seekPos = $state(35);
 	const TONE_LIST: Tone[] = [...TONES];
@@ -22,6 +23,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="static"
+		demos={demos}
 		title="Static"
 		description="An amplitude array rendered as bottom-aligned bars quantised to the height rungs."
 		align="top"
@@ -33,6 +35,7 @@
 
 	<PreviewStage
 		demo="live"
+		demos={demos}
 		title="Live"
 		description="Equal bars pulsing with anim-stretch, each phased by its own --i index."
 		align="top"
@@ -44,6 +47,7 @@
 
 	<PreviewStage
 		demo="seek"
+		demos={demos}
 		title="Seek"
 		description="An interactive waveform with a bindable playhead, colour split, and time readout."
 		align="top"
@@ -67,6 +71,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones And Shapes"
 		description="The same peaks rendered across tones and bar shapes."
 		align="top"

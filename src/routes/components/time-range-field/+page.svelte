@@ -15,6 +15,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/time-range-field/api.md?raw';
 	import comments from '../../../lib/components/time-range-field/comments.md?raw';
+	import demos from '../../../lib/components/time-range-field/demos.md?raw';
 </script>
 
 <header class="page-header">
@@ -23,7 +24,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="basic-range" title="Basic Range" description="Edit the start and end times independently." align="top">
+	<PreviewStage demo="basic-range" demos={demos} title="Basic Range" description="Edit the start and end times independently." align="top">
 		<div class="box gap-md">
 			<TimeRangeField.Root bind:value={basic}>
 				<TimeRangeField.Label>Working hours</TimeRangeField.Label>
@@ -45,7 +46,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="hour-cycle-24" title="Hour Cycle 24" description="A 24 hour clock range." align="top">
+	<PreviewStage demo="hour-cycle-24" demos={demos} title="Hour Cycle 24" description="A 24 hour clock range." align="top">
 		<div class="box gap-md">
 			<TimeRangeField.Root bind:value={military} hourCycle={24}>
 				<TimeRangeField.Label>Shift</TimeRangeField.Label>
@@ -67,7 +68,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="disabled-and-readonly" title="Disabled And Readonly" description="Disabled and readonly time ranges." align="top">
+	<PreviewStage demo="disabled-and-readonly" demos={demos} title="Disabled And Readonly" description="Disabled and readonly time ranges." align="top">
 		<div class="box gap-md">
 			<TimeRangeField.Root value={{ start: new Time(9, 0), end: new Time(17, 30) }} disabled>
 				<div class="row wrap ycenter gap-sm">

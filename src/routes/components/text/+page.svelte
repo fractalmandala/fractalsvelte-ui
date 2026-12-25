@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/text/api.md?raw';
 	import comments from '../../../lib/components/text/comments.md?raw';
+	import demos from '../../../lib/components/text/demos.md?raw';
 
 	const TONES: readonly TextTone[] = [
 		'default',
@@ -38,7 +39,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="tones" title="Tones" description="Every semantic tone, including the accent ink." align="top">
+	<PreviewStage demo="tones" demos={demos} title="Tones" description="Every semantic tone, including the accent ink." align="top">
 		<div class="box gap-sm wfull">
 			{#each TONES as tone (tone)}
 				<div class="row wrap ycenter gap-md min0">
@@ -53,7 +54,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="sizes" title="Sizes" description="The full font size scale on one sentence." align="top">
+	<PreviewStage demo="sizes" demos={demos} title="Sizes" description="The full font size scale on one sentence." align="top">
 		<div class="box gap-sm wfull">
 			{#each SIZES as textSize (textSize)}
 				<div class="row wrap ybot gap-md min0">
@@ -64,7 +65,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="weights" title="Weights" description="Light, medium and bold against the inherited weight." align="top">
+	<PreviewStage demo="weights" demos={demos} title="Weights" description="Light, medium and bold against the inherited weight." align="top">
 		<div class="box gap-sm wfull">
 			{#each WEIGHTS as weight (weight)}
 				<Text.Root {weight} textSize="text-lg">{SAMPLE}</Text.Root>
@@ -73,7 +74,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="mono" title="Monospace" description="mono switch, beside a bare inline code element." align="top">
+	<PreviewStage demo="mono" demos={demos} title="Monospace" description="mono switch, beside a bare inline code element." align="top">
 		<div class="box gap-md wfull">
 			<Text.Root as="p">
 				Plain copy with a <Text.Root mono>{SAMPLE}</Text.Root> monospace run inside it.
@@ -85,7 +86,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="truncate" title="Truncate" description="One-line ellipsis inside a width-capped row." align="top">
+	<PreviewStage demo="truncate" demos={demos} title="Truncate" description="One-line ellipsis inside a width-capped row." align="top">
 		<div class="box gap-md wfull">
 			<div class="width-sm">
 				<Text.Root truncate weight="weight-600">{SAMPLE} {SAMPLE}</Text.Root>

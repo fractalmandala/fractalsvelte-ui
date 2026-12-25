@@ -1,13 +1,14 @@
 <script lang="ts">
 	import { Slider } from '@fractaldesign/fractalsvelte-ui/slider';
 	import { Switch } from '@fractaldesign/fractalsvelte-ui/switch';
-	import { BeforeAfter } from '../../../lib/components/before-after/index.js';
+	import { BeforeAfter } from '@fractaldesign/fractalsvelte-ui/before-after';
 	import ApiReference from '../../../workbench/ApiReference.svelte';
 	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/before-after/api.md?raw';
 	import comments from '../../../lib/components/before-after/comments.md?raw';
-	import type { BeforeAfterFrame } from '../../../lib/components/before-after/index.js';
+	import demos from '../../../lib/components/before-after/demos.md?raw';
+	import type { BeforeAfterFrame } from '@fractaldesign/fractalsvelte-ui/before-after';
 
 	let controlled = $state(38);
 	let locked = $state(false);
@@ -25,6 +26,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="images"
+		demos={demos}
 		title="Images"
 		description="Drag anywhere on the surface, click to jump, or step the handle with arrow keys."
 		align="top"
@@ -44,6 +46,7 @@
 
 	<PreviewStage
 		demo="content"
+		demos={demos}
 		title="Content Panes"
 		description="Styled text panes swapped at the split; content reflows inside the clipped pane."
 		align="top"
@@ -64,6 +67,7 @@
 
 	<PreviewStage
 		demo="controlled"
+		demos={demos}
 		title="Controlled & Disabled"
 		description="Bindable value synced to a Slider, with a disabled switch."
 		align="top"
@@ -87,6 +91,7 @@
 
 	<PreviewStage
 		demo="frames"
+		demos={demos}
 		title="Frames"
 		description="The same comparison in square, portrait, and wide aspect frames."
 		align="top"

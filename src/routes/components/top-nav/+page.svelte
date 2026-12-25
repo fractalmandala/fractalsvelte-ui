@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/top-nav/api.md?raw';
 	import comments from '../../../lib/components/top-nav/comments.md?raw';
+	import demos from '../../../lib/components/top-nav/demos.md?raw';
 
 	let pillActive = $state('projects');
 	let rovingActive = $state('home');
@@ -30,6 +31,7 @@
 
 	<PreviewStage
 		demo="underline"
+		demos={demos}
 		title="Underline Bar"
 		description="Default bar with a brand slot, a trailing actions slot and the underline current state."
 		align="top"
@@ -56,6 +58,7 @@
 
 	<PreviewStage
 		demo="pills"
+		demos={demos}
 		title="Pills, Icons & Uppercase"
 		description="Pill variant with leading icons, uppercase labels and a bindable active value readout."
 		align="top"
@@ -90,6 +93,7 @@
 
 	<PreviewStage
 		demo="keyboard"
+		demos={demos}
 		title="Roving Focus vs Tab-Through"
 		description="The top bar keeps one tab stop; arrows, Home and End move between links. The bottom bar sets roving to false so every link is a tab stop."
 		align="top"

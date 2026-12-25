@@ -16,6 +16,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/split-button/api.md?raw';
 	import comments from '../../../lib/components/split-button/comments.md?raw';
+	import demos from '../../../lib/components/split-button/demos.md?raw';
 
 	let lastAction = $state('Idle');
 	let exported = $state('Nothing yet');
@@ -31,6 +32,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic-save"
+		demos={demos}
 		title="Basic Save"
 		description="The left half runs the main action; the right half opens save variants."
 	>
@@ -64,6 +66,7 @@
 
 	<PreviewStage
 		demo="visual-axes"
+		demos={demos}
 		title="Variants, Tones & Sizes"
 		description="The root visual props apply to both halves; per-half overrides still work."
 		align="top"
@@ -125,6 +128,7 @@
 
 	<PreviewStage
 		demo="grouped-menu"
+		demos={demos}
 		title="Grouped Menu"
 		description="Headings, separators and a danger item inside the disclosure surface."
 	>

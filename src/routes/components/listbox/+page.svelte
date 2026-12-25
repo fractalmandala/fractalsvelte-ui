@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/listbox/api.md?raw';
 	import comments from '../../../lib/components/listbox/comments.md?raw';
+	import demos from '../../../lib/components/listbox/demos.md?raw';
 
 	const FRAMEWORKS = [
 		{ value: 'sveltekit', label: 'SvelteKit' },
@@ -78,6 +79,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="single"
+		demos={demos}
 		title="Single Selection"
 		description="Arrow keys move the highlight and commit it, typeahead jumps to a label, Escape clears the highlight."
 		align="top"
@@ -108,6 +110,7 @@
 
 	<PreviewStage
 		demo="multiple"
+		demos={demos}
 		title="Multiple Selection"
 		description="Click to replace, Ctrl or Cmd click to toggle, Shift+Arrow to extend, Ctrl+A to take all."
 		align="top"
@@ -146,6 +149,7 @@
 
 	<PreviewStage
 		demo="grouped"
+		demos={demos}
 		title="Groups & Headings"
 		description="Options nested under group headings, with a separator drawn between the two regions."
 		align="top"
@@ -178,6 +182,7 @@
 	{/snippet}
 	<PreviewStage
 		demo="custom-rows"
+		demos={demos}
 		title="Row Slots"
 		description="`leading` and `trailing` snippets for icons and meta text, plus a custom `children` body."
 		align="top"
@@ -204,6 +209,7 @@
 
 	<PreviewStage
 		demo="states"
+		demos={demos}
 		title="Disabled, Empty & Unbounded"
 		description="A disabled listbox, a filtered empty state with offline rows disabled, and a frameless list."
 		align="top"

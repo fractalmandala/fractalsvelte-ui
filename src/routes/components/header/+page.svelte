@@ -8,6 +8,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/header/api.md?raw';
 	import comments from '../../../lib/components/header/comments.md?raw';
+	import demos from '../../../lib/components/header/demos.md?raw';
 
 	const SURFACES = ['surface', 'panel', 'main', 'vacant'] as const;
 	const SIZES = ['h-sm', 'h-md', 'h-bs', 'h-lg'] as const;
@@ -19,7 +20,7 @@
 </header>
 
 <article class="page-content">
-	<PreviewStage demo="anatomy" title="Anatomy" description="Brand on the left, title in the middle, actions pushed to the far edge." align="top">
+	<PreviewStage demo="anatomy" demos={demos} title="Anatomy" description="Brand on the left, title in the middle, actions pushed to the far edge." align="top">
 		<div class="box gap-md wfull elevated modern overflow-hidden">
 			<Header.Root sticky={false}>
 				<Header.Leading>
@@ -40,7 +41,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="surfaces" title="Surfaces" description="The four surface recipes, each with and without the hairline." align="top">
+	<PreviewStage demo="surfaces" demos={demos} title="Surfaces" description="The four surface recipes, each with and without the hairline." align="top">
 		<div class="box gap-md wfull elevated overflow-hidden">
 			{#each SURFACES as surface (surface)}
 				<div class="box min0">
@@ -67,7 +68,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="sizes" title="Sizes" description="Height steps, with the title and zone gaps following." align="top">
+	<PreviewStage demo="sizes" demos={demos} title="Sizes" description="Height steps, with the title and zone gaps following." align="top">
 		<div class="box gap-md wfull elevated modern overflow-hidden">
 			{#each SIZES as size (size)}
 				<Header.Root {size} bordered={false} textSize="text-sm">
@@ -84,7 +85,7 @@
 		</div>
 	</PreviewStage>
 
-	<PreviewStage demo="rich-title" title="Rich title" description="A title body with an icon, a second meta line and a disclosure affordance." align="top">
+	<PreviewStage demo="rich-title" demos={demos} title="Rich title" description="A title body with an icon, a second meta line and a disclosure affordance." align="top">
 		<div class="box gap-md wfull elevated modern overflow-hidden">
 			<Header.Root sticky={false} pad="pad-none" align="center">
 				<Header.Leading class="pad-md">

@@ -4,6 +4,7 @@
 	import { Flow } from '@fractaldesign/fractalsvelte-ui/flow';
 	import api from '../../../lib/components/flow/api.md?raw';
 	import comments from '../../../lib/components/flow/comments.md?raw';
+	import demos from '../../../lib/components/flow/demos.md?raw';
 	import ApiReference from '../../../workbench/ApiReference.svelte';
 	import CommentsNotes from '../../../workbench/CommentsNotes.svelte';
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
@@ -36,6 +37,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="auto-placed"
+		demos={demos}
 		title="Auto Placed"
 		description="Nodes laid out by the grid plane, edges resolved between node ids, selection bound live."
 		align="top"
@@ -70,6 +72,7 @@
 
 	<PreviewStage
 		demo="placed"
+		demos={demos}
 		title="Authored Coordinates"
 		description="Passing x and y pins each card on the canvas, so the diagram keeps a hand-drawn shape. Drag any card and the connectors re-measure."
 		align="top"
@@ -115,6 +118,7 @@
 
 	<PreviewStage
 		demo="ports"
+		demos={demos}
 		title="Handles And Ports"
 		description="Edges address handle ids instead of nodes, so a fan out leaves one port and returns through another. One edge is dashed and labelled."
 		align="top"
@@ -165,6 +169,7 @@
 
 	<PreviewStage
 		demo="viewport"
+		demos={demos}
 		title="Viewport Controls"
 		description="Zoom, fit and reset in a pinned cluster. Drag the background to pan, Cmd or Ctrl click to add nodes to the selection, plus minus zero and f on the keyboard."
 		align="top"

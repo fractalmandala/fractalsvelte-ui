@@ -18,6 +18,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/toolbar/api.md?raw';
 	import comments from '../../../lib/components/toolbar/comments.md?raw';
+	import demos from '../../../lib/components/toolbar/demos.md?raw';
 
 	let textStyles = $state<string[]>(['bold']);
 	let alignment = $state('left');
@@ -34,6 +35,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="editor-bar"
+		demos={demos}
 		title="Editor Formatting Bar"
 		description="Combines a multiple-select style group, single-select alignment group, standalone buttons, and link."
 		align="top"
@@ -92,6 +94,7 @@
 
 	<PreviewStage
 		demo="orientations"
+		demos={demos}
 		title="Orientations"
 		description="Horizontal and vertical toolbars rendered together with axis-appropriate arrow navigation."
 		align="top"
@@ -125,6 +128,7 @@
 
 	<PreviewStage
 		demo="surfaces"
+		demos={demos}
 		title="Surfaces"
 		description="All five inline Fractalstyler container surfaces applied to Toolbar.Root."
 		align="top"
@@ -145,6 +149,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="Enabled toolbar compared against disabled action controls and disabled group."
 		align="top"

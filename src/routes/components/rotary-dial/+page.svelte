@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/rotary-dial/api.md?raw';
 	import comments from '../../../lib/components/rotary-dial/comments.md?raw';
+	import demos from '../../../lib/components/rotary-dial/demos.md?raw';
 
 	let volume = $state(64);
 	let fineValue = $state(38);
@@ -58,6 +59,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="basic"
+		demos={demos}
 		title="Basic Dial"
 		description="Drag the knob or focus it and use arrow keys, Page keys, Home and End."
 	>
@@ -81,6 +83,7 @@
 
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Six diameter presets and one explicit pixel diameter."
 	>
@@ -94,6 +97,7 @@
 
 	<PreviewStage
 		demo="arcs"
+		demos={demos}
 		title="Arc Sweeps"
 		description="The ring is rotated by startAngle so any arc from a narrow gauge to a full turn works."
 	>
@@ -106,6 +110,7 @@
 
 	<PreviewStage
 		demo="drag-modes"
+		demos={demos}
 		title="Drag Modes"
 		description="Bearing drag jumps to the pointer, vertical trim moves a fixed fraction per pixel."
 	>
@@ -117,6 +122,7 @@
 
 	<PreviewStage
 		demo="tones"
+		demos={demos}
 		title="Tones"
 		description="Arc and pointer take the same tone token as the rest of the library."
 	>
@@ -132,6 +138,7 @@
 
 	<PreviewStage
 		demo="custom-parts"
+		demos={demos}
 		title="Composed Parts"
 		description="Ring, Pointer and Readout are separate parts, so the face can be rebuilt entirely."
 	>
@@ -148,6 +155,7 @@
 
 	<PreviewStage
 		demo="disabled"
+		demos={demos}
 		title="Disabled"
 		description="A locked dial keeps its value but drops out of the tab order."
 	>

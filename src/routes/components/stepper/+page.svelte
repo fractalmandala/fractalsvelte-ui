@@ -6,6 +6,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/stepper/api.md?raw';
 	import comments from '../../../lib/components/stepper/comments.md?raw';
+	import demos from '../../../lib/components/stepper/demos.md?raw';
 
 	let wizard = $state(0);
 	let wizardLog = $state<string[]>([]);
@@ -55,6 +56,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="wizard"
+		demos={demos}
 		title="Checkout Wizard"
 		description="Four bound steps with content panels and real Back / Continue buttons."
 		align="top"
@@ -153,6 +155,7 @@
 
 	<PreviewStage
 		demo="vertical"
+		demos={demos}
 		title="Vertical"
 		description="Stacked steps with the connector rail above each trigger, per-step ink and a hand-placed lettered bead."
 		align="top"
@@ -206,6 +209,7 @@
 
 	<PreviewStage
 		demo="linear"
+		demos={demos}
 		title="Linear Gating"
 		description="linear blocks jumps past the next step, a disabled step is skipped by the arrows, and one step reports an error."
 		align="top"
@@ -283,6 +287,7 @@
 
 	<PreviewStage
 		demo="controlled"
+		demos={demos}
 		title="Controlled Index"
 		description="Externally bound value with jump buttons, a dense horizontal rail without connectors, and a live status readout."
 		align="top"

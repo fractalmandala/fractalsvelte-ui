@@ -10,6 +10,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/hover-card/api.md?raw';
 	import comments from '../../../lib/components/hover-card/comments.md?raw';
+	import demos from '../../../lib/components/hover-card/demos.md?raw';
 
 	const DEMO_WIDTHS: readonly Width[] = ['width-xs', 'width-sm', 'width-md'];
 
@@ -27,6 +28,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="inline-cards"
+		demos={demos}
 		title="Inline Preview Cards"
 		description="Hover or focus an inline trigger to reveal a profile or package card after a short delay."
 		align="top"
@@ -79,6 +81,7 @@
 
 	<PreviewStage
 		demo="sides"
+		demos={demos}
 		title="Sides"
 		description="Hover cards placed across top, right, bottom, and left anchor sides."
 		align="top"
@@ -101,6 +104,7 @@
 
 	<PreviewStage
 		demo="surfaces-and-widths"
+		demos={demos}
 		title="Surfaces & Widths"
 		description="Overlay surfaces and width-* rungs applied to hover cards."
 		align="top"
@@ -142,6 +146,7 @@
 
 	<PreviewStage
 		demo="pinned-and-controlled"
+		demos={demos}
 		title="Pinned & Controlled"
 		description="Press pins the card open; bind:open and HoverCard.Close drive the same state programmatically."
 		align="top"

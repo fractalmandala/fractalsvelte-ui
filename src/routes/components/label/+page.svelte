@@ -7,6 +7,7 @@
 	import PreviewStage from '../../../workbench/PreviewStage.svelte';
 	import api from '../../../lib/components/label/api.md?raw';
 	import comments from '../../../lib/components/label/comments.md?raw';
+	import demos from '../../../lib/components/label/demos.md?raw';
 
 	const SEMANTIC_COLORS: readonly TextColor[] = ['text-primary', 'text-secondary', 'text-muted'];
 	const TONE_COLORS: readonly TextColor[] = [
@@ -31,6 +32,7 @@
 <article class="page-content">
 	<PreviewStage
 		demo="sizes"
+		demos={demos}
 		title="Sizes"
 		description="Every font size rung from text-xs to text-3xl."
 		align="top"
@@ -44,6 +46,7 @@
 
 	<PreviewStage
 		demo="colors-and-tones"
+		demos={demos}
 		title="Colors & Tones"
 		description="Neutral surface colors paired with all five status text tones."
 		align="top"
@@ -64,6 +67,7 @@
 
 	<PreviewStage
 		demo="control-pairing"
+		demos={demos}
 		title="Control Pairing"
 		description="Clicking the label toggles its paired checkbox via for and id."
 		align="top"
