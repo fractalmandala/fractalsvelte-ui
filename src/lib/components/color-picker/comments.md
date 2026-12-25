@@ -26,6 +26,7 @@ Documentation text moved out of the source files. Each entry names the file and 
 - Renders `<input type="color">` one-way (`value=` plus `oninput`) so every OS picker tick flows
   into the shared context value. `normalizeHexColor` guards the DOM value: an invalid root value
   still renders a legal `#000000` swatch instead of a browser-reset input.
+- Chrome logs a `The specified value "" does not conform to the required format` warning once per `<input type="color">` as Svelte creates the element (the type is applied before the hex). Verified not to come from this component: a literal `value="#abcdef"` warns identically, and every input ends up holding the correct hex, so `tests/lib.ts` ignores that one line and `mount.spec.ts` asserts the final values instead.
 
 ## ColorPickerInput.svelte
 

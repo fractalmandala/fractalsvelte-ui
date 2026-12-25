@@ -39,6 +39,7 @@ Documentation text moved out of the source files. Each entry names the file and 
 - Selection, zoom, fit and reset announcements go to a polite `role="status"` live region outside the
   listbox, because a zoom percentage that is only visible on the control cluster is invisible to screen
   readers.
+- The frame observer effect calls `report()` once through `untrack` for the same reason as `FlowNode`: `invalidate` writes the `sizeTick` counter, and the measuring effect above reads it on purpose.
 
 ## FlowNode.svelte
 
@@ -55,6 +56,7 @@ Documentation text moved out of the source files. Each entry names the file and 
 - The header row renders `leading`, otherwise a tone `dot`, then a truncated title, then `trailing`, then
   the description. All of it is standard flow layout, so the measured box grows with content and edges
   re-anchor automatically.
+- The `ResizeObserver` effect calls `flow.invalidate()` through `untrack`: `invalidate` does `sizeTick += 1`, and a tracked call would make the effect read the counter it bumps.
 
 ## FlowHandle.svelte
 

@@ -48,6 +48,7 @@ described.
   the context registration wraps it in `() => ref` so the root always reads the live node.
 - Direction glyphs (`luArrowUp`, `luArrowDown`, `luArrowUpDown`) come from `@fractaldesign/icons`;
   the repository bans inline `<svg>` entirely.
+- Registration runs through `untrack`: `register` reads and writes the entry list, so an untracked call keeps the item's `$effect` from depending on state its own body mutates. Without it the effect self-invalidates into `effect_update_depth_exceeded` and the whole bar renders blank in the browser while prerender still emits healthy HTML.
 
 ## DataTableRow.svelte
 

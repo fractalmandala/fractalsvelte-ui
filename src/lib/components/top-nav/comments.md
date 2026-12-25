@@ -57,6 +57,7 @@ Documentation text moved out of the source files. Each entry names the file and 
   which is the desired announcement (`2 Inbox`), so no `aria-hidden` is applied.
 - `leading` is `aria-hidden="true"`: decorative icon next to a text label.
 - `truncate` plus `grow min0` on the label keeps long items from breaking the bar's single row.
+- Registration runs through `untrack`: `register` reads and writes the entry list, so an untracked call keeps the item's `$effect` from depending on state its own body mutates. Without it the effect self-invalidates into `effect_update_depth_exceeded` and the whole bar renders blank in the browser while prerender still emits healthy HTML.
 
 ## top-nav-tokens.ts
 

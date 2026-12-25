@@ -51,6 +51,7 @@ Documentation text moved out of the source files. Each entry names the file and 
   authored trees readable in markup without forcing the caller to mirror the id list.
 - Indentation is `tree.indentClass()` on the group element, so one Fractalstyler `pl-*` utility per
   level accumulates the depth; no width or padding is computed at runtime.
+- Registration runs through `untrack`: `register` reads and writes the entry list, so an untracked call keeps the item's `$effect` from depending on state its own body mutates. Without it the effect self-invalidates into `effect_update_depth_exceeded` and the whole bar renders blank in the browser while prerender still emits healthy HTML.
 
 ## TreeEmpty.svelte
 

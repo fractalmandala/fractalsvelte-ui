@@ -213,6 +213,7 @@
 	const isActive = $derived(route.isSegmentAt(0, 'shellkit'))
 
 	onMount(() => {
+		document.documentElement.dataset.hydrated = 'yes';
 		const savedMode = document.documentElement.dataset.mode;
 		if (savedMode === 'light' || savedMode === 'dark') {
 			mode = savedMode;

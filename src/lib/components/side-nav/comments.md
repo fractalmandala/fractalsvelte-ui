@@ -46,6 +46,7 @@ Documentation text moved out of the source files. Each entry names the file and 
   native `title`, so the icon rail stays announced on screen readers and hoverable on desktop.
 - Current item styling is a `.bg-panel .text-theme` fill — the DOM equivalent of the GPUI reference's
   ghost-to-secondary variant swap. `state-hover` is skipped while the item is inert.
+- Registration runs through `untrack`: `register` reads and writes the entry list, so an untracked call keeps the item's `$effect` from depending on state its own body mutates. Without it the effect self-invalidates into `effect_update_depth_exceeded` and the whole bar renders blank in the browser while prerender still emits healthy HTML.
 
 ## SideNavGroup.svelte
 

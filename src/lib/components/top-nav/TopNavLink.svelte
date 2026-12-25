@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Snippet } from 'svelte';
+	import { untrack, type Snippet } from 'svelte';
 	import type { ClassValue, HTMLAnchorAttributes, HTMLButtonAttributes } from 'svelte/elements';
 	import { TOP_NAV_CURRENT_CLASS } from './top-nav-tokens.js';
 	import { useTopNavContext, type TopNavEntry } from './context.js';
@@ -58,8 +58,8 @@
 	};
 
 	$effect(() => {
-		const unregister = nav.register(entry);
-		return unregister;
+		const unregister = untrack(() => nav.register(entry));
+		return () => untrack(unregister);
 	});
 
 	const inert = $derived(disabled || nav.rootDisabled());

@@ -20,6 +20,7 @@ Documentation text moved out of the source files. Each entry names the file and 
 - `side`: Preferred anchor side. @default 'top'
 - `sideOffset`: Pixel distance between trigger and tooltip. @default 6
 - `align`: Cross-axis alignment relative to trigger. @default 'center'
+- Bits UI links trigger to content with `aria-describedby` but emits no role, so the content carries `role="tooltip"` before `restProps` for screen readers and `getByRole('tooltip')`.
 
 ## TooltipPortal.svelte
 

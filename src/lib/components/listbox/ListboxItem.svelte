@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Icon } from '@fractaldesign/icons';
 	import { luCheck } from '@fractaldesign/icons/lucide';
-	import type { Snippet } from 'svelte';
+	import { untrack, type Snippet } from 'svelte';
 	import type { ClassValue, HTMLAttributes } from 'svelte/elements';
 	import type { TextColor, TextSize } from '../../tokens.js';
 	import { useListboxContext, type ListboxItemEntry } from './context.js';
@@ -53,7 +53,8 @@
 	});
 
 	$effect(() => {
-		return listbox.register(entry);
+		const unregister = untrack(() => listbox.register(entry));
+		return () => untrack(unregister);
 	});
 
 	const selected = $derived(listbox.isSelected(value));

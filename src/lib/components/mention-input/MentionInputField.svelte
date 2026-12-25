@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { untrack } from 'svelte';
 	import type { ClassValue } from 'svelte/elements';
 	import type {
 		ControlShape,
@@ -50,8 +51,8 @@
 	}
 
 	$effect(() => {
-		ctx.setFieldNode(ref);
-		return () => ctx.setFieldNode(null);
+		untrack(() => ctx.setFieldNode(ref));
+		return () => untrack(() => ctx.setFieldNode(null));
 	});
 
 	$effect(() => {

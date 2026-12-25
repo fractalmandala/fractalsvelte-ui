@@ -57,6 +57,7 @@
 	{align}
 	bind:ref
 	data-slot="tooltip-content"
+	role="tooltip"
 	data-shape={shape}
 	data-text-size={textSize}
 	class={[

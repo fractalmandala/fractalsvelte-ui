@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Snippet } from 'svelte';
+	import { untrack, type Snippet } from 'svelte';
 	import type { ClassValue, HTMLAttributes } from 'svelte/elements';
 	import { cssVars } from '../../internal/css-vars.svelte.ts';
 	import { TONE_TEXT_CLASS } from '../../internal/tone-classes.js';
@@ -90,7 +90,7 @@
 	$effect(() => {
 		const node = ref;
 		if (!node) return;
-		flow.invalidate();
+		untrack(() => flow.invalidate());
 		const observer = new ResizeObserver(() => flow.invalidate());
 		observer.observe(node);
 		return () => observer.disconnect();

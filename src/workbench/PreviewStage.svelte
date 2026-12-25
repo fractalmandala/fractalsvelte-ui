@@ -84,11 +84,12 @@
 	{/if}
 
 	{#if snippet}
-		<div class="box bt-sub bg-surface ta-l min0">
+		<div class="box bt-sub bg-surface ta-l min0" data-usage="">
 			<div class="row xbetween ycenter gap-xs pad-sm">
 				<span class="text-xs font-mono text-muted">Usage</span>
 				<button
 					type="button"
+					data-usage-copy=""
 					class="row ycenter gap-xs px-sm py-xs round text-xs font-mono bg-panel border-subtle text-secondary"
 					onclick={copy_code}
 				>

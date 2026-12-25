@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Snippet } from 'svelte';
+	import { untrack, type Snippet } from 'svelte';
 	import type { ClassValue, HTMLAnchorAttributes, HTMLButtonAttributes } from 'svelte/elements';
 	import { BOTTOM_NAV_BADGE_TONE_CLASS, type BottomNavBadgeTone } from './bottom-nav-tokens.js';
 	import { useBottomNavContext, type BottomNavEntry } from './context.js';
@@ -60,8 +60,8 @@
 	};
 
 	$effect(() => {
-		const unregister = nav.register(entry);
-		return unregister;
+		const unregister = untrack(() => nav.register(entry));
+		return () => untrack(unregister);
 	});
 
 	const inert = $derived(disabled || nav.rootDisabled());

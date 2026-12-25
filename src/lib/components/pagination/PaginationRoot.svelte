@@ -7,6 +7,7 @@
 	} from 'bits-ui';
 	import type { ClassValue } from 'svelte/elements';
 	import type { Gap } from '../../tokens.js';
+	import { setPaginationContext } from './context.js';
 	import PaginationNextButton from './PaginationNextButton.svelte';
 	import PaginationPage from './PaginationPage.svelte';
 	import PaginationPrevButton from './PaginationPrevButton.svelte';
@@ -31,6 +32,8 @@
 		child,
 		...restProps
 	}: PaginationRootProps = $props();
+
+	setPaginationContext({ currentPage: () => page });
 </script>
 
 <BitsPagination.Root

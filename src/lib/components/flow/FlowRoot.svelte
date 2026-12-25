@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { onDestroy } from 'svelte';
+	import { onDestroy, untrack } from 'svelte';
 	import type { Snippet } from 'svelte';
 	import type { ClassValue, HTMLAttributes } from 'svelte/elements';
 	import { cssVars } from '../../internal/css-vars.svelte.ts';
@@ -396,7 +396,7 @@
 		const frame = ref;
 		if (!frame) return;
 		const report = (): void => {
-			invalidate();
+			untrack(invalidate);
 		};
 		observer = new ResizeObserver(report);
 		observer.observe(frame);

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Icon } from '@fractaldesign/icons';
 	import { luArrowDown, luArrowUp, luArrowUpDown } from '@fractaldesign/icons/lucide';
-	import type { Snippet } from 'svelte';
+	import { untrack, type Snippet } from 'svelte';
 	import type { ClassValue, HTMLAttributes } from 'svelte/elements';
 	import type { Align } from '../../tokens.js';
 	import { Table } from '../table/index.js';
@@ -63,7 +63,8 @@
 
 	$effect(() => {
 		if (!isSortable) return;
-		return table.registerHeader({ columnId: column.id, node: () => ref });
+		const unregister = untrack(() => table.registerHeader({ columnId: column.id, node: () => ref }));
+		return () => untrack(unregister);
 	});
 
 	function activate() {

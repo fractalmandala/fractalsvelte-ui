@@ -51,6 +51,7 @@ Documentation text moved out of the source files. Each entry names the file and 
   (`BOTTOM_NAV_BADGE_TONE_CLASS`: `bg-panel text-secondary` vs `bg-danger text-white`, no raw
   colours). The badge is read as trailing link text on purpose ("3 Messages").
 - The icon slot is `aria-hidden="true"` — the caption carries the accessible name.
+- Registration runs through `untrack`: `register` reads and writes the entry list, so an untracked call keeps the item's `$effect` from depending on state its own body mutates. Without it the effect self-invalidates into `effect_update_depth_exceeded` and the whole bar renders blank in the browser while prerender still emits healthy HTML.
 
 ## context.ts
 

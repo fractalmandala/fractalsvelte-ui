@@ -108,7 +108,7 @@
 	>
 		<Carousel.Root label="Strip">
 			<Carousel.Track gap="gap-sm">
-				{#each ['wmin-sm wmax', 'wmin-md wmax', 'wmin-sm wmax', 'wmin-md wmax', 'wmin-sm wmax'] as width (width)}
+				{#each [['a', 'wmin-sm wmax'], ['b', 'wmin-md wmax'], ['c', 'wmin-sm wmax'], ['d', 'wmin-md wmax'], ['e', 'wmin-sm wmax']] as [name, width] (name)}
 					<Carousel.Slide width={width}>
 						<div class="h-lg wfull row xcenter ycenter modern border weight-500 bg-surface">
 							{width.split(' ')[0]}

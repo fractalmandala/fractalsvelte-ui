@@ -58,6 +58,7 @@ Documentation text moved out of the source files. Each entry names the file and 
   `select` (via `refresh`), covering arrow-walking, mouse placement and keyboard selection ranges.
 - `focusIn`/`focusOut` gate the trigger: an unfocused field never opens the popup.
 - `aria-describedby` chains the root's status live region first, then the consumer's `describedBy` ids.
+- `setFieldNode` bumps the root's `seq` read-modify-write, so the binding effect calls it through `untrack` in both directions; untracked, the effect depends on the signal it writes and the page dies in `effect_update_depth_exceeded` on hydration.
 
 ## MentionInputPopup.svelte
 

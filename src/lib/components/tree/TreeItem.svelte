@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Icon } from '@fractaldesign/icons';
 	import { luChevronDown, luChevronRight } from '@fractaldesign/icons/lucide';
-	import type { Snippet } from 'svelte';
+	import { untrack, type Snippet } from 'svelte';
 	import type { ClassValue, HTMLAttributes } from 'svelte/elements';
 	import {
 		useTreeContext,
@@ -73,8 +73,9 @@
 	});
 
 	$effect(() => {
-		if (defaultExpanded) tree.seedExpansion(value, true);
-		return tree.register(entry);
+		if (defaultExpanded) untrack(() => tree.seedExpansion(value, true));
+		const unregister = untrack(() => tree.register(entry));
+		return () => untrack(unregister);
 	});
 
 	const selected = $derived(tree.isSelected(value));
